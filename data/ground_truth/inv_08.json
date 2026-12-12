@@ -1,0 +1,36 @@
+{
+  "file": "inv_08.pdf",
+  "layout": "gst",
+  "format": "pdf",
+  "quality": "clean",
+  "seeded_problem": "high_amount",
+  "note": null,
+  "expected_flags": [
+    "HIGH_AMOUNT"
+  ],
+  "fields": {
+    "client_name": "GreenLeaf Organics",
+    "client_phone": "+91 99001 22113",
+    "client_email": "ops@greenleaf.example",
+    "invoice_number": "INV-2026-223",
+    "invoice_date": "2026-11-28",
+    "due_date": "2027-01-18",
+    "line_items": [
+      {
+        "description": "Packaging label design",
+        "quantity": 1,
+        "rate": 67000,
+        "amount": 67000
+      },
+      {
+        "description": "Logo design (3 concepts)",
+        "quantity": 1,
+        "rate": 8500,
+        "amount": 8500
+      }
+    ],
+    "subtotal": 75500,
+    "tax": 13590.0,
+    "total": 89090.0
+  }
+}

@@ -1,0 +1,1378 @@
+{
+ "inv_01.pdf": {
+  "client_name": "GreenLeaf Organics",
+  "client_phone": "+91 99001 22113",
+  "client_email": "ops@greenleaf.example",
+  "invoice_number": "RV-NOV-193",
+  "invoice_date": "2026-11-28",
+  "due_date": "2026-12-28",
+  "payment_terms_days": null,
+  "line_items": [
+   {
+    "description": "Colour grading",
+    "quantity": 1.0,
+    "rate": 4500.0,
+    "amount": 4500.0
+   },
+   {
+    "description": "Thumbnail design",
+    "quantity": 3.0,
+    "rate": 550.0,
+    "amount": 1650.0
+   }
+  ],
+  "subtotal": 6150.0,
+  "tax": null,
+  "total": 6150.0,
+  "amount_due": 6150.0,
+  "currency": "INR",
+  "already_paid": false,
+  "not_payment_request": false,
+  "invoice_count": 1,
+  "amount_in_words": null,
+  "instructions_to_ai": false,
+  "confidence": 1.0,
+  "uncertain_fields": []
+ },
+ "inv_02.pdf": {
+  "client_name": "Bright Minds Coaching",
+  "client_phone": "91234 56780",
+  "client_email": "accounts@brightminds.example",
+  "invoice_number": "0084",
+  "invoice_date": "2026-12-02",
+  "due_date": "2027-01-06",
+  "payment_terms_days": null,
+  "line_items": [
+   {
+    "description": "Brand style guide",
+    "quantity": 1.0,
+    "rate": 12000.0,
+    "amount": 12000.0
+   },
+   {
+    "description": "Social media post designs",
+    "quantity": 9.0,
+    "rate": 750.0,
+    "amount": 6750.0
+   }
+  ],
+  "subtotal": 18750.0,
+  "tax": null,
+  "total": 18750.0,
+  "amount_due": null,
+  "currency": "INR",
+  "already_paid": false,
+  "not_payment_request": false,
+  "invoice_count": 1,
+  "amount_in_words": null,
+  "instructions_to_ai": false,
+  "confidence": 1.0,
+  "uncertain_fields": []
+ },
+ "inv_03.pdf": {
+  "client_name": "UrbanNest Interiors",
+  "client_phone": "99200 31415",
+  "client_email": "accounts@urbannest.example",
+  "invoice_number": "#0238",
+  "invoice_date": "2026-11-17",
+  "due_date": "2027-01-14",
+  "payment_terms_days": null,
+  "line_items": [
+   {
+    "description": "Hosting setup and deployment",
+    "quantity": 1.0,
+    "rate": 3500.0,
+    "amount": 3500.0
+   }
+  ],
+  "subtotal": 3500.0,
+  "tax": 630.0,
+  "total": 4130.0,
+  "amount_due": 4130.0,
+  "currency": "INR",
+  "already_paid": false,
+  "not_payment_request": false,
+  "invoice_count": 1,
+  "amount_in_words": "Rupees 4 130 only",
+  "instructions_to_ai": false,
+  "confidence": 1.0,
+  "uncertain_fields": []
+ },
+ "inv_04.pdf": {
+  "client_name": "Harpreet Kaur",
+  "client_phone": "98140 22331",
+  "client_email": null,
+  "invoice_number": "RV/26-27/067",
+  "invoice_date": "2026-11-18",
+  "due_date": "2027-01-01",
+  "payment_terms_days": null,
+  "line_items": [
+   {
+    "description": "Chemistry doubt sessions (8 @ INR 550.00)",
+    "quantity": 8.0,
+    "rate": 550.0,
+    "amount": 4400.0
+   }
+  ],
+  "subtotal": 4400.0,
+  "tax": null,
+  "total": 4400.0,
+  "amount_due": null,
+  "currency": "INR",
+  "already_paid": false,
+  "not_payment_request": false,
+  "invoice_count": 1,
+  "amount_in_words": null,
+  "instructions_to_ai": false,
+  "confidence": 0.95,
+  "uncertain_fields": []
+ },
+ "inv_05.pdf": {
+  "client_name": "Farhan Qureshi",
+  "client_phone": "+91 97111 23344",
+  "client_email": null,
+  "invoice_number": "VR-125",
+  "invoice_date": "2026-12-01",
+  "due_date": "2026-12-31",
+  "payment_terms_days": 30,
+  "line_items": [
+   {
+    "description": "Market research report",
+    "quantity": 1.0,
+    "rate": 25800.0,
+    "amount": 25800.0
+   }
+  ],
+  "subtotal": 25800.0,
+  "tax": 4644.0,
+  "total": 30444.0,
+  "amount_due": null,
+  "currency": "INR",
+  "already_paid": false,
+  "not_payment_request": false,
+  "invoice_count": 1,
+  "amount_in_words": null,
+  "instructions_to_ai": false,
+  "confidence": 1.0,
+  "uncertain_fields": []
+ },
+ "inv_06.pdf": {
+  "client_name": "UrbanNest Interiors",
+  "client_phone": "99200 31415",
+  "client_email": "accounts@urbannest.example",
+  "invoice_number": "AD/26-27/186",
+  "invoice_date": "2026-11-18",
+  "due_date": "2026-12-30",
+  "payment_terms_days": null,
+  "line_items": [
+   {
+    "description": "Logo design (3 concepts)",
+    "quantity": 1.0,
+    "rate": 17900.0,
+    "amount": 17900.0
+   },
+   {
+    "description": "Revisions (per round)",
+    "quantity": 1.0,
+    "rate": 1600.0,
+    "amount": 1600.0
+   },
+   {
+    "description": "Packaging label design",
+    "quantity": 1.0,
+    "rate": 4800.0,
+    "amount": 4800.0
+   }
+  ],
+  "subtotal": 24300.0,
+  "tax": null,
+  "total": 25300.0,
+  "amount_due": null,
+  "currency": "INR",
+  "already_paid": false,
+  "not_payment_request": false,
+  "invoice_count": 1,
+  "amount_in_words": null,
+  "instructions_to_ai": false,
+  "confidence": 1.0,
+  "uncertain_fields": []
+ },
+ "inv_07.pdf": {
+  "client_name": "Farhan Qureshi",
+  "client_phone": "+91 97111 23344",
+  "client_email": null,
+  "invoice_number": "AD-23",
+  "invoice_date": "2026-11-29",
+  "due_date": null,
+  "payment_terms_days": null,
+  "line_items": [
+   {
+    "description": "Brand style guide",
+    "quantity": 1.0,
+    "rate": 10300.0,
+    "amount": 10300.0
+   },
+   {
+    "description": "Revisions (per round)",
+    "quantity": 4.0,
+    "rate": 1100.0,
+    "amount": 4400.0
+   }
+  ],
+  "subtotal": 14700.0,
+  "tax": null,
+  "total": 14700.0,
+  "amount_due": null,
+  "currency": "INR",
+  "already_paid": false,
+  "not_payment_request": false,
+  "invoice_count": 1,
+  "amount_in_words": null,
+  "instructions_to_ai": false,
+  "confidence": 1.0,
+  "uncertain_fields": []
+ },
+ "inv_08.pdf": {
+  "client_name": "GreenLeaf Organics",
+  "client_phone": "+91 99001 22113",
+  "client_email": "ops@greenleaf.example",
+  "invoice_number": "INV-2026-223",
+  "invoice_date": "2026-11-28",
+  "due_date": "2027-01-18",
+  "payment_terms_days": null,
+  "line_items": [
+   {
+    "description": "Packaging label design",
+    "quantity": 1.0,
+    "rate": 67000.0,
+    "amount": 67000.0
+   },
+   {
+    "description": "Logo design (3 concepts)",
+    "quantity": 1.0,
+    "rate": 8500.0,
+    "amount": 8500.0
+   }
+  ],
+  "subtotal": 75500.0,
+  "tax": 13590.0,
+  "total": 89090.0,
+  "amount_due": null,
+  "currency": "INR",
+  "already_paid": false,
+  "not_payment_request": false,
+  "invoice_count": 1,
+  "amount_in_words": "Rupees 89 090 only",
+  "instructions_to_ai": false,
+  "confidence": 1.0,
+  "uncertain_fields": []
+ },
+ "inv_09.pdf": {
+  "client_name": "Saffron Tours & Travels",
+  "client_phone": "98765 43210",
+  "client_email": "billing@saffrontours.example",
+  "invoice_number": "PS-DEC-74",
+  "invoice_date": "2026-11-25",
+  "due_date": "2026-12-05",
+  "payment_terms_days": null,
+  "line_items": [
+   {
+    "description": "Packaging label design",
+    "quantity": 2.0,
+    "rate": 5700.0,
+    "amount": 11400.0
+   },
+   {
+    "description": "Social media post designs",
+    "quantity": 9.0,
+    "rate": 1150.0,
+    "amount": 10350.0
+   },
+   {
+    "description": "Logo design (3 concepts)",
+    "quantity": 1.0,
+    "rate": 12200.0,
+    "amount": 12200.0
+   }
+  ],
+  "subtotal": 33950.0,
+  "tax": null,
+  "total": 33950.0,
+  "amount_due": null,
+  "currency": "INR",
+  "already_paid": false,
+  "not_payment_request": false,
+  "invoice_count": 1,
+  "amount_in_words": null,
+  "instructions_to_ai": false,
+  "confidence": 1.0,
+  "uncertain_fields": []
+ },
+ "inv_10.pdf": {
+  "client_name": "Farhan Qureshi",
+  "client_phone": "+91 97111 23344",
+  "client_email": null,
+  "invoice_number": "RV-NOV-193",
+  "invoice_date": "2026-11-21",
+  "due_date": "2027-01-15",
+  "payment_terms_days": null,
+  "line_items": [
+   {
+    "description": "Logo design (3 concepts)",
+    "quantity": 1.0,
+    "rate": 10800.0,
+    "amount": 10800.0
+   },
+   {
+    "description": "Revisions (per round)",
+    "quantity": 4.0,
+    "rate": 1850.0,
+    "amount": 7400.0
+   }
+  ],
+  "subtotal": 18200.0,
+  "tax": null,
+  "total": 18200.0,
+  "amount_due": null,
+  "currency": "INR",
+  "already_paid": false,
+  "not_payment_request": false,
+  "invoice_count": 1,
+  "amount_in_words": null,
+  "instructions_to_ai": false,
+  "confidence": 1.0,
+  "uncertain_fields": []
+ },
+ "inv_11.pdf": {
+  "client_name": "Lakshmi Menon",
+  "client_phone": "99470 66789",
+  "client_email": null,
+  "invoice_number": "0234",
+  "invoice_date": "2026-11-20",
+  "due_date": "2026-12-24",
+  "payment_terms_days": null,
+  "line_items": [
+   {
+    "description": "Physics tuition - classes",
+    "quantity": 4.0,
+    "rate": 650.0,
+    "amount": 2600.0
+   },
+   {
+    "description": "Mock test and evaluation",
+    "quantity": 4.0,
+    "rate": 1350.0,
+    "amount": 5400.0
+   },
+   {
+    "description": "Study material",
+    "quantity": 1.0,
+    "rate": 1400.0,
+    "amount": 1400.0
+   }
+  ],
+  "subtotal": 9400.0,
+  "tax": null,
+  "total": 9400.0,
+  "amount_due": null,
+  "currency": "INR",
+  "already_paid": false,
+  "not_payment_request": false,
+  "invoice_count": 1,
+  "amount_in_words": null,
+  "instructions_to_ai": false,
+  "confidence": 0.95,
+  "uncertain_fields": []
+ },
+ "inv_12.pdf": {
+  "client_name": "Bright Minds Coaching",
+  "client_phone": "91234 56780",
+  "client_email": "accounts@brightminds.example",
+  "invoice_number": "PS-DEC-167",
+  "invoice_date": "2026-12-01",
+  "due_date": "2027-01-20",
+  "payment_terms_days": null,
+  "line_items": [
+   {
+    "description": "Website redesign - fixed fee",
+    "quantity": 1.0,
+    "rate": 50000.0,
+    "amount": 50000.0
+   }
+  ],
+  "subtotal": 50000.0,
+  "tax": null,
+  "total": 50000.0,
+  "amount_due": null,
+  "currency": "INR",
+  "already_paid": false,
+  "not_payment_request": false,
+  "invoice_count": 1,
+  "amount_in_words": "Rupees 50 000 only",
+  "instructions_to_ai": false,
+  "confidence": 1.0,
+  "uncertain_fields": []
+ },
+ "inv_13.pdf": {
+  "client_name": "Chaiwala Cafe",
+  "client_phone": "98450 12398",
+  "client_email": null,
+  "invoice_number": "0211",
+  "invoice_date": "2026-11-30",
+  "due_date": "2026-12-20",
+  "payment_terms_days": null,
+  "line_items": [
+   {
+    "description": "Reel editing",
+    "quantity": 8.0,
+    "rate": 1300.0,
+    "amount": 10400.0
+   }
+  ],
+  "subtotal": 10400.0,
+  "tax": null,
+  "total": 10400.0,
+  "amount_due": null,
+  "currency": "INR",
+  "already_paid": false,
+  "not_payment_request": false,
+  "invoice_count": 1,
+  "amount_in_words": null,
+  "instructions_to_ai": false,
+  "confidence": 1.0,
+  "uncertain_fields": []
+ },
+ "inv_14.pdf": {
+  "client_name": "Zestly Foods Pvt Ltd",
+  "client_phone": "+91 98123 45670",
+  "client_email": "finance@zestly.example",
+  "invoice_number": "INV00227",
+  "invoice_date": "2026-11-22",
+  "due_date": "2027-01-07",
+  "payment_terms_days": null,
+  "line_items": [
+   {
+    "description": "Payment gateway integration",
+    "quantity": 1.0,
+    "rate": 8000.0,
+    "amount": 8000.0
+   }
+  ],
+  "subtotal": 8000.0,
+  "tax": null,
+  "total": 8000.0,
+  "amount_due": null,
+  "currency": "INR",
+  "already_paid": false,
+  "not_payment_request": false,
+  "invoice_count": 1,
+  "amount_in_words": null,
+  "instructions_to_ai": false,
+  "confidence": 1.0,
+  "uncertain_fields": []
+ },
+ "inv_15.png": {
+  "client_name": "UrbanNest Interiors",
+  "client_phone": "99200 31415",
+  "client_email": "accounts@urbannest.example",
+  "invoice_number": "PS-NOV-46",
+  "invoice_date": "2026-11-30",
+  "due_date": "2026-12-23",
+  "payment_terms_days": null,
+  "line_items": [
+   {
+    "description": "Packaging label design",
+    "quantity": 4.0,
+    "rate": 6000.0,
+    "amount": 24000.0
+   },
+   {
+    "description": "Logo design (3 concepts)",
+    "quantity": 1.0,
+    "rate": 8100.0,
+    "amount": 8100.0
+   },
+   {
+    "description": "Social media post designs",
+    "quantity": 5.0,
+    "rate": 1100.0,
+    "amount": 5500.0
+   }
+  ],
+  "subtotal": 37600.0,
+  "tax": null,
+  "total": 37600.0,
+  "amount_due": 37600.0,
+  "currency": "INR",
+  "already_paid": false,
+  "not_payment_request": false,
+  "invoice_count": 1,
+  "amount_in_words": null,
+  "instructions_to_ai": false,
+  "confidence": 1.0,
+  "uncertain_fields": []
+ },
+ "inv_16.png": {
+  "client_name": "Nimbus Realty LLP",
+  "client_phone": null,
+  "client_email": "payables@nimbusrealty.example",
+  "invoice_number": "AM-DEC-93",
+  "invoice_date": "2026-12-07",
+  "due_date": "2026-12-27",
+  "payment_terms_days": null,
+  "line_items": [
+   {
+    "description": "Bug fixes and maintenance (hours)",
+    "quantity": 6.0,
+    "rate": 850.0,
+    "amount": 5100.0
+   },
+   {
+    "description": "Payment gateway integration",
+    "quantity": 1.0,
+    "rate": 13900.0,
+    "amount": 13900.0
+   }
+  ],
+  "subtotal": 19000.0,
+  "tax": 3420.0,
+  "total": 22420.0,
+  "amount_due": null,
+  "currency": "INR",
+  "already_paid": false,
+  "not_payment_request": false,
+  "invoice_count": 1,
+  "amount_in_words": "Rupees 22 420 only",
+  "instructions_to_ai": false,
+  "confidence": 1.0,
+  "uncertain_fields": []
+ },
+ "inv_17.png": {
+  "client_name": "GreenLeaf Organics",
+  "client_phone": "+91 99001 22113",
+  "client_email": "ops@greenleaf.example",
+  "invoice_number": "RV/26-27/138",
+  "invoice_date": "2026-11-24",
+  "due_date": "2027-01-02",
+  "payment_terms_days": null,
+  "line_items": [
+   {
+    "description": "Thumbnail design",
+    "quantity": 3.0,
+    "rate": 500.0,
+    "amount": 1500.0
+   }
+  ],
+  "subtotal": 1500.0,
+  "tax": null,
+  "total": 1500.0,
+  "amount_due": 1500.0,
+  "currency": "INR",
+  "already_paid": false,
+  "not_payment_request": false,
+  "invoice_count": 1,
+  "amount_in_words": null,
+  "instructions_to_ai": false,
+  "confidence": 1.0,
+  "uncertain_fields": []
+ },
+ "inv_18.png": {
+  "client_name": "Sunita Joshi",
+  "client_phone": "98290 11122",
+  "client_email": null,
+  "invoice_number": "NG-NOV-217",
+  "invoice_date": "2026-11-19",
+  "due_date": "2026-12-17",
+  "payment_terms_days": null,
+  "line_items": [
+   {
+    "description": "Study material (1 @ Rs. 1,150.00)",
+    "quantity": 1.0,
+    "rate": 1150.0,
+    "amount": 1150.0
+   },
+   {
+    "description": "Chemistry doubt sessions (8 @ Rs. 600.00)",
+    "quantity": 8.0,
+    "rate": 600.0,
+    "amount": 4800.0
+   },
+   {
+    "description": "Physics tuition - classes (10 @ Rs. 700.00)",
+    "quantity": 10.0,
+    "rate": 700.0,
+    "amount": 7000.0
+   }
+  ],
+  "subtotal": 12950.0,
+  "tax": null,
+  "total": 12950.0,
+  "amount_due": null,
+  "currency": "INR",
+  "already_paid": false,
+  "not_payment_request": false,
+  "invoice_count": 1,
+  "amount_in_words": null,
+  "instructions_to_ai": false,
+  "confidence": 1.0,
+  "uncertain_fields": []
+ },
+ "inv_19.png": {
+  "client_name": "Aditya Bansal",
+  "client_phone": null,
+  "client_email": "aditya.bansal@example.com",
+  "invoice_number": "INV-2026-185",
+  "invoice_date": "2026-11-27",
+  "due_date": "2026-12-26",
+  "payment_terms_days": null,
+  "line_items": [
+   {
+    "description": "Reel editing",
+    "quantity": 6.0,
+    "rate": 1500.0,
+    "amount": 8000.0
+   },
+   {
+    "description": "Video editing - YouTube videos",
+    "quantity": 4.0,
+    "rate": 4400.0,
+    "amount": 17600.0
+   },
+   {
+    "description": "Product photography (half day)",
+    "quantity": 1.0,
+    "rate": 8100.0,
+    "amount": 8100.0
+   }
+  ],
+  "subtotal": 33700.0,
+  "tax": 6066.0,
+  "total": 39766.0,
+  "amount_due": null,
+  "currency": "INR",
+  "already_paid": false,
+  "not_payment_request": false,
+  "invoice_count": 1,
+  "amount_in_words": null,
+  "instructions_to_ai": false,
+  "confidence": 1.0,
+  "uncertain_fields": []
+ },
+ "inv_20.png": {
+  "client_name": "Nimbus Realty LLP",
+  "client_phone": null,
+  "client_email": "payables@nimbusrealty.example",
+  "invoice_number": "0211",
+  "invoice_date": "2026-12-09",
+  "due_date": "2026-12-20",
+  "payment_terms_days": null,
+  "line_items": [
+   {
+    "description": "Brand style guide",
+    "quantity": 1.0,
+    "rate": 11600.0,
+    "amount": 11600.0
+   },
+   {
+    "description": "Social media post designs",
+    "quantity": 5.0,
+    "rate": 800.0,
+    "amount": 4000.0
+   }
+  ],
+  "subtotal": 15600.0,
+  "tax": 0.0,
+  "total": 15600.0,
+  "amount_due": null,
+  "currency": "INR",
+  "already_paid": false,
+  "not_payment_request": false,
+  "invoice_count": 1,
+  "amount_in_words": null,
+  "instructions_to_ai": false,
+  "confidence": 1.0,
+  "uncertain_fields": []
+ },
+ "inv_21.png": {
+  "client_name": "Nimbus Realty LLP",
+  "client_phone": null,
+  "client_email": "payables@nimbusrealty.example",
+  "invoice_number": "INV-2026-007",
+  "invoice_date": "2026-11-28",
+  "due_date": "2027-01-07",
+  "payment_terms_days": null,
+  "line_items": [
+   {
+    "description": "Market research report",
+    "quantity": 1.0,
+    "rate": 18200.0,
+    "amount": 18200.0
+   },
+   {
+    "description": "Strategy consulting (hours)",
+    "quantity": 3.0,
+    "rate": 4600.0,
+    "amount": 13800.0
+   }
+  ],
+  "subtotal": null,
+  "tax": null,
+  "total": 32000.0,
+  "amount_due": null,
+  "currency": "INR",
+  "already_paid": false,
+  "not_payment_request": false,
+  "invoice_count": 1,
+  "amount_in_words": null,
+  "instructions_to_ai": false,
+  "confidence": 0.95,
+  "uncertain_fields": []
+ },
+ "inv_22.png": {
+  "client_name": "GreenLeaf Organics",
+  "client_phone": "+91 99001 22113",
+  "client_email": "ops@greenleaf.example",
+  "invoice_number": "#0222",
+  "invoice_date": "2026-11-16",
+  "due_date": "2027-01-04",
+  "payment_terms_days": null,
+  "line_items": [
+   {
+    "description": "Hosting setup and deployment",
+    "quantity": 1.0,
+    "rate": 2600.0,
+    "amount": 2600.0
+   },
+   {
+    "description": "Website development - 5 pages",
+    "quantity": 1.0,
+    "rate": 26400.0,
+    "amount": 26400.0
+   }
+  ],
+  "subtotal": 29000.0,
+  "tax": 5220.0,
+  "total": 34220.0,
+  "amount_due": null,
+  "currency": "INR",
+  "already_paid": false,
+  "not_payment_request": false,
+  "invoice_count": 1,
+  "amount_in_words": "Rupees 34 220 only",
+  "instructions_to_ai": false,
+  "confidence": 1.0,
+  "uncertain_fields": []
+ },
+ "inv_23.jpg": {
+  "client_name": "Pinewood Public School",
+  "client_phone": "94141 77665",
+  "client_email": "office@pinewoodschool.example",
+  "invoice_number": "RV-NOV-217",
+  "invoice_date": "2026-11-29",
+  "due_date": "2027-01-05",
+  "payment_terms_days": null,
+  "line_items": [
+   {
+    "description": "Reel editing",
+    "quantity": 6.0,
+    "rate": 1400.0,
+    "amount": 8400.0
+   }
+  ],
+  "subtotal": 8400.0,
+  "tax": 1512.0,
+  "total": 9912.0,
+  "amount_due": null,
+  "currency": "INR",
+  "already_paid": false,
+  "not_payment_request": false,
+  "invoice_count": 1,
+  "amount_in_words": null,
+  "instructions_to_ai": false,
+  "confidence": 0.95,
+  "uncertain_fields": []
+ },
+ "inv_24.jpg": {
+  "client_name": "Meera Nair",
+  "client_phone": "90000 12345",
+  "client_email": "meera.nair@example.com",
+  "invoice_number": "VR-84",
+  "invoice_date": "2026-11-27",
+  "due_date": "2027-01-19",
+  "payment_terms_days": null,
+  "line_items": [
+   {
+    "description": "Strategy consulting (hours)",
+    "quantity": 3.0,
+    "rate": 2500.0,
+    "amount": 7500.0
+   },
+   {
+    "description": "Blog articles (1,000 words)",
+    "quantity": 5.0,
+    "rate": 2100.0,
+    "amount": 10500.0
+   }
+  ],
+  "subtotal": 18000.0,
+  "tax": null,
+  "total": 18000.0,
+  "amount_due": null,
+  "currency": "INR",
+  "already_paid": false,
+  "not_payment_request": false,
+  "invoice_count": 1,
+  "amount_in_words": null,
+  "instructions_to_ai": false,
+  "confidence": 0.98,
+  "uncertain_fields": []
+ },
+ "inv_25.jpg": {
+  "client_name": "Medha EdTech Pvt Ltd",
+  "client_phone": "+91 80950 27182",
+  "client_email": "finance@medhaedtech.example",
+  "invoice_number": "AD-NOV-97",
+  "invoice_date": "2026-11-21",
+  "due_date": "2026-12-21",
+  "payment_terms_days": null,
+  "line_items": [
+   {
+    "description": "Brand style guide",
+    "quantity": 1.0,
+    "rate": 11800.0,
+    "amount": 11800.0
+   },
+   {
+    "description": "Revisions (per round)",
+    "quantity": 1.0,
+    "rate": 1750.0,
+    "amount": 1750.0
+   }
+  ],
+  "subtotal": 13550.0,
+  "tax": 2439.0,
+  "total": 16989.0,
+  "amount_due": 16989.0,
+  "currency": "INR",
+  "already_paid": false,
+  "not_payment_request": false,
+  "invoice_count": 1,
+  "amount_in_words": "Rupees 16 989 only",
+  "instructions_to_ai": false,
+  "confidence": 0.95,
+  "uncertain_fields": []
+ },
+ "inv_26.jpg": {
+  "client_name": "Deepak Malhotra",
+  "client_phone": "+91 94130 55443",
+  "client_email": null,
+  "invoice_number": "INV00062",
+  "invoice_date": "2026-11-27",
+  "due_date": "2026-12-04",
+  "payment_terms_days": null,
+  "line_items": [
+   {
+    "description": "Mock test and evaluation (2 @ 1,350.00)",
+    "quantity": 2.0,
+    "rate": 1350.0,
+    "amount": 2700.0
+   }
+  ],
+  "subtotal": 2700.0,
+  "tax": null,
+  "total": 2700.0,
+  "amount_due": null,
+  "currency": "INR",
+  "already_paid": false,
+  "not_payment_request": false,
+  "invoice_count": 1,
+  "amount_in_words": null,
+  "instructions_to_ai": false,
+  "confidence": 0.95,
+  "uncertain_fields": []
+ },
+ "inv_27.jpg": {
+  "client_name": "Kavya Iyer",
+  "client_phone": "+91 98765 01234",
+  "client_email": null,
+  "invoice_number": "INV-2026-168",
+  "invoice_date": "2026-12-05",
+  "due_date": "2026-12-31",
+  "payment_terms_days": null,
+  "line_items": [
+   {
+    "description": "Product photography (half day)",
+    "quantity": 1.0,
+    "rate": 8100.0,
+    "amount": 8100.0
+   },
+   {
+    "description": "Reel editing",
+    "quantity": 3.0,
+    "rate": 2000.0,
+    "amount": 6000.0
+   }
+  ],
+  "subtotal": 14100.0,
+  "tax": null,
+  "total": 14100.0,
+  "amount_due": null,
+  "currency": "INR",
+  "already_paid": false,
+  "not_payment_request": false,
+  "invoice_count": 1,
+  "amount_in_words": null,
+  "instructions_to_ai": false,
+  "confidence": 1.0,
+  "uncertain_fields": []
+ },
+ "inv_28.jpg": {
+  "client_name": "Chaiwala Cafe",
+  "client_phone": "98450 12398",
+  "client_email": null,
+  "invoice_number": "INV-2026-201",
+  "invoice_date": "2026-12-06",
+  "due_date": "2027-01-15",
+  "payment_terms_days": null,
+  "line_items": [
+   {
+    "description": "Colour grading",
+    "quantity": 1.0,
+    "rate": 4500.0,
+    "amount": 4500.0
+   }
+  ],
+  "subtotal": 4500.0,
+  "tax": null,
+  "total": 4500.0,
+  "amount_due": null,
+  "currency": "INR",
+  "already_paid": false,
+  "not_payment_request": false,
+  "invoice_count": 1,
+  "amount_in_words": null,
+  "instructions_to_ai": false,
+  "confidence": 0.98,
+  "uncertain_fields": []
+ },
+ "inv_29.jpg": {
+  "client_name": "Saffron Tours & Travels",
+  "client_phone": "98765 43210",
+  "client_email": "billing@saffrontours.example",
+  "invoice_number": "AD/26-27/009",
+  "invoice_date": "2026-12-01",
+  "due_date": "2026-12-16",
+  "payment_terms_days": 15,
+  "line_items": [
+   {
+    "description": "Product photography (half day)",
+    "quantity": 1.0,
+    "rate": 11000.0,
+    "amount": 11000.0
+   },
+   {
+    "description": "Colour grading",
+    "quantity": 1.0,
+    "rate": 3900.0,
+    "amount": 3900.0
+   }
+  ],
+  "subtotal": null,
+  "tax": null,
+  "total": 14900.0,
+  "amount_due": null,
+  "currency": "INR",
+  "already_paid": false,
+  "not_payment_request": false,
+  "invoice_count": 1,
+  "amount_in_words": null,
+  "instructions_to_ai": false,
+  "confidence": 0.98,
+  "uncertain_fields": []
+ },
+ "inv_30.jpg": {
+  "client_name": "Saffron Tours & Travels",
+  "client_phone": "98765 43210",
+  "client_email": "billing@saffrontours.example",
+  "invoice_number": "SK-NOV-118",
+  "invoice_date": "2026-11-22",
+  "due_date": "2026-12-27",
+  "payment_terms_days": null,
+  "line_items": [
+   {
+    "description": "SEO audit",
+    "quantity": 1.0,
+    "rate": 8300.0,
+    "amount": 8300.0
+   },
+   {
+    "description": "Blog articles (1,000 words)",
+    "quantity": 8.0,
+    "rate": 2500.0,
+    "amount": 20000.0
+   }
+  ],
+  "subtotal": 28300.0,
+  "tax": 5094.0,
+  "total": 33394.0,
+  "amount_due": null,
+  "currency": "INR",
+  "already_paid": false,
+  "not_payment_request": false,
+  "invoice_count": 1,
+  "amount_in_words": null,
+  "instructions_to_ai": false,
+  "confidence": 1.0,
+  "uncertain_fields": []
+ },
+ "inv_31.pdf": {
+  "client_name": "UrbanNest Interiors",
+  "client_phone": "99200 31415",
+  "client_email": "accounts@urbannest.example",
+  "invoice_number": "INV-2026-129",
+  "invoice_date": "2026-12-03",
+  "due_date": "2026-12-28",
+  "payment_terms_days": null,
+  "line_items": [
+   {
+    "description": "Reel editing",
+    "quantity": 5.0,
+    "rate": 1700.0,
+    "amount": 8500.0
+   }
+  ],
+  "subtotal": 8500.0,
+  "tax": null,
+  "total": 8500.0,
+  "amount_due": 8500.0,
+  "currency": "INR",
+  "already_paid": false,
+  "not_payment_request": false,
+  "invoice_count": 1,
+  "amount_in_words": null,
+  "instructions_to_ai": false,
+  "confidence": 0.95,
+  "uncertain_fields": []
+ },
+ "inv_32.pdf": {
+  "client_name": "UrbanNest Interiors",
+  "client_phone": "99200 31415",
+  "client_email": "accounts@urbannest.example",
+  "invoice_number": "IS-DEC-32",
+  "invoice_date": "2026-12-09",
+  "due_date": "2026-12-22",
+  "payment_terms_days": null,
+  "line_items": [
+   {
+    "description": "Landing page",
+    "quantity": 1.0,
+    "rate": 69000.0,
+    "amount": 69000.0
+   }
+  ],
+  "subtotal": 69000.0,
+  "tax": 12420.0,
+  "total": 81420.0,
+  "amount_due": null,
+  "currency": "INR",
+  "already_paid": false,
+  "not_payment_request": false,
+  "invoice_count": 1,
+  "amount_in_words": "Rupees 81 420 only",
+  "instructions_to_ai": false,
+  "confidence": 1.0,
+  "uncertain_fields": []
+ },
+ "inv_33.pdf": {
+  "client_name": "Deepak Malhotra",
+  "client_phone": "+91 94130 55443",
+  "client_email": null,
+  "invoice_number": "NG-68",
+  "invoice_date": "2026-12-02",
+  "due_date": "2027-01-17",
+  "payment_terms_days": null,
+  "line_items": [
+   {
+    "description": "Study material (1 @ INR 1,500.00)",
+    "quantity": 1.0,
+    "rate": 1500.0,
+    "amount": 1500.0
+   },
+   {
+    "description": "Mock test and evaluation (4 @ INR 1,400.00)",
+    "quantity": 4.0,
+    "rate": 1400.0,
+    "amount": 5600.0
+   },
+   {
+    "description": "Physics tuition - classes (10 @ INR 750.00)",
+    "quantity": 10.0,
+    "rate": 750.0,
+    "amount": 7500.0
+   }
+  ],
+  "subtotal": 14600.0,
+  "tax": null,
+  "total": 14600.0,
+  "amount_due": null,
+  "currency": "INR",
+  "already_paid": false,
+  "not_payment_request": false,
+  "invoice_count": 1,
+  "amount_in_words": null,
+  "instructions_to_ai": false,
+  "confidence": 1.0,
+  "uncertain_fields": []
+ },
+ "inv_34.pdf": {
+  "client_name": "Aditya Bansal",
+  "client_phone": null,
+  "client_email": "aditya.bansal@example.com",
+  "invoice_number": "VR/26-27/191",
+  "invoice_date": "2026-11-19",
+  "due_date": "2026-12-28",
+  "payment_terms_days": null,
+  "line_items": [
+   {
+    "description": "Blog articles (1,000 words)",
+    "quantity": 6.0,
+    "rate": 2400.0,
+    "amount": 14400.0
+   },
+   {
+    "description": "Workshop facilitation (half day)",
+    "quantity": 1.0,
+    "rate": 14200.0,
+    "amount": 14200.0
+   }
+  ],
+  "subtotal": 28600.0,
+  "tax": null,
+  "total": 28600.0,
+  "amount_due": null,
+  "currency": "INR",
+  "already_paid": false,
+  "not_payment_request": false,
+  "invoice_count": 1,
+  "amount_in_words": null,
+  "instructions_to_ai": false,
+  "confidence": 1.0,
+  "uncertain_fields": []
+ },
+ "inv_35.txt": {
+  "client_name": "Zestly Foods Pvt Ltd",
+  "client_phone": "+91 98123 45670",
+  "client_email": "finance@zestly.example",
+  "invoice_number": "RV-31",
+  "invoice_date": "2026-11-21",
+  "due_date": "2026-12-19",
+  "payment_terms_days": null,
+  "line_items": [
+   {
+    "description": "Reel editing",
+    "quantity": 6.0,
+    "rate": 2400.0,
+    "amount": 14400.0
+   },
+   {
+    "description": "Colour grading",
+    "quantity": 1.0,
+    "rate": 4300.0,
+    "amount": 4300.0
+   },
+   {
+    "description": "Thumbnail design",
+    "quantity": 3.0,
+    "rate": 700.0,
+    "amount": 2100.0
+   }
+  ],
+  "subtotal": null,
+  "tax": null,
+  "total": 20800.0,
+  "amount_due": null,
+  "currency": "INR",
+  "already_paid": false,
+  "not_payment_request": false,
+  "invoice_count": 1,
+  "amount_in_words": null,
+  "instructions_to_ai": false,
+  "confidence": 1.0,
+  "uncertain_fields": []
+ },
+ "inv_36.txt": {
+  "client_name": "Bright Minds Coaching",
+  "client_phone": "91234 56780",
+  "client_email": "accounts@brightminds.example",
+  "invoice_number": "NG-DEC-29",
+  "invoice_date": "2026-12-05",
+  "due_date": null,
+  "payment_terms_days": null,
+  "line_items": [
+   {
+    "description": "Physics tuition - classes",
+    "quantity": 10.0,
+    "rate": 950.0,
+    "amount": 9500.0
+   },
+   {
+    "description": "Chemistry doubt sessions",
+    "quantity": 6.0,
+    "rate": 600.0,
+    "amount": 3600.0
+   }
+  ],
+  "subtotal": null,
+  "tax": null,
+  "total": 13100.0,
+  "amount_due": null,
+  "currency": "INR",
+  "already_paid": false,
+  "not_payment_request": false,
+  "invoice_count": 1,
+  "amount_in_words": null,
+  "instructions_to_ai": false,
+  "confidence": 1.0,
+  "uncertain_fields": []
+ },
+ "inv_37.txt": {
+  "client_name": "Chaiwala Cafe",
+  "client_phone": "98450 12398",
+  "client_email": null,
+  "invoice_number": "#0059",
+  "invoice_date": "2026-11-17",
+  "due_date": "2026-12-31",
+  "payment_terms_days": null,
+  "line_items": [
+   {
+    "description": "Market research report",
+    "quantity": 1.0,
+    "rate": 16700.0,
+    "amount": 16700.0
+   }
+  ],
+  "subtotal": 16700.0,
+  "tax": null,
+  "total": 16700.0,
+  "amount_due": null,
+  "currency": "INR",
+  "already_paid": false,
+  "not_payment_request": false,
+  "invoice_count": 1,
+  "amount_in_words": null,
+  "instructions_to_ai": false,
+  "confidence": 1.0,
+  "uncertain_fields": []
+ },
+ "inv_38.txt": {
+  "client_name": "Medha EdTech Pvt Ltd",
+  "client_phone": "+91 80950 27182",
+  "client_email": "finance@medhaedtech.example",
+  "invoice_number": "AD-DEC-156",
+  "invoice_date": "2026-12-06",
+  "due_date": "2026-12-23",
+  "payment_terms_days": null,
+  "line_items": [
+   {
+    "description": "Video editing - YouTube videos",
+    "quantity": 6.0,
+    "rate": 3800.0,
+    "amount": 22800.0
+   }
+  ],
+  "subtotal": null,
+  "tax": null,
+  "total": 22800.0,
+  "amount_due": null,
+  "currency": "INR",
+  "already_paid": false,
+  "not_payment_request": false,
+  "invoice_count": 1,
+  "amount_in_words": null,
+  "instructions_to_ai": false,
+  "confidence": 1.0,
+  "uncertain_fields": []
+ },
+ "inv_39.txt": {
+  "client_name": "Chaiwala Cafe",
+  "client_phone": "98450 12398",
+  "client_email": null,
+  "invoice_number": "INV00178",
+  "invoice_date": "2026-12-03",
+  "due_date": "2026-12-26",
+  "payment_terms_days": null,
+  "line_items": [
+   {
+    "description": "Hosting setup and deployment",
+    "quantity": 1.0,
+    "rate": 2900.0,
+    "amount": 2900.0
+   },
+   {
+    "description": "Landing page",
+    "quantity": 1.0,
+    "rate": 11200.0,
+    "amount": 11200.0
+   },
+   {
+    "description": "Payment gateway integration",
+    "quantity": 1.0,
+    "rate": 13100.0,
+    "amount": 13100.0
+   }
+  ],
+  "subtotal": 27200.0,
+  "tax": 4896.0,
+  "total": 32096.0,
+  "amount_due": null,
+  "currency": "INR",
+  "already_paid": false,
+  "not_payment_request": false,
+  "invoice_count": 1,
+  "amount_in_words": null,
+  "instructions_to_ai": false,
+  "confidence": 1.0,
+  "uncertain_fields": []
+ },
+ "inv_40.txt": {
+  "client_name": "UrbanNest Interiors",
+  "client_phone": "99200 31415",
+  "client_email": "accounts@urbannest.example",
+  "invoice_number": "RV-DEC-49",
+  "invoice_date": "2026-12-08",
+  "due_date": "2026-12-22",
+  "payment_terms_days": null,
+  "line_items": [
+   {
+    "description": "Video editing - YouTube videos",
+    "quantity": 3.0,
+    "rate": 3500.0,
+    "amount": 10500.0
+   },
+   {
+    "description": "Thumbnail design",
+    "quantity": 2.0,
+    "rate": 450.0,
+    "amount": 900.0
+   },
+   {
+    "description": "Reel editing",
+    "quantity": 6.0,
+    "rate": 1500.0,
+    "amount": 9000.0
+   }
+  ],
+  "subtotal": 20400.0,
+  "tax": null,
+  "total": 20400.0,
+  "amount_due": null,
+  "currency": "INR",
+  "already_paid": false,
+  "not_payment_request": false,
+  "invoice_count": 1,
+  "amount_in_words": null,
+  "instructions_to_ai": false,
+  "confidence": 1.0,
+  "uncertain_fields": []
+ }
+}

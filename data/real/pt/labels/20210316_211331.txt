@@ -1,0 +1,1 @@
+{"company": "eurotropico pizzaria", "date": "2021-03-05", "address": "rua antonio jose de almeida , 277 3000-045 coimbra", "total": "12,50", "invoice_number": "FS 2/89013", "nif_buyer": "", "iva_amount": "", "nif_seller": "503156221"}

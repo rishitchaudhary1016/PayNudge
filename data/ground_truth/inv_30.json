@@ -1,0 +1,34 @@
+{
+  "file": "inv_30.jpg",
+  "layout": "classic",
+  "format": "photo",
+  "quality": "low",
+  "seeded_problem": null,
+  "note": null,
+  "expected_flags": [],
+  "fields": {
+    "client_name": "Saffron Tours & Travels",
+    "client_phone": "98765 43210",
+    "client_email": "billing@saffrontours.example",
+    "invoice_number": "SK-NOV-118",
+    "invoice_date": "2026-11-22",
+    "due_date": "2026-12-27",
+    "line_items": [
+      {
+        "description": "SEO audit",
+        "quantity": 1,
+        "rate": 8300,
+        "amount": 8300
+      },
+      {
+        "description": "Blog articles (1,000 words)",
+        "quantity": 8,
+        "rate": 2500,
+        "amount": 20000
+      }
+    ],
+    "subtotal": 28300,
+    "tax": 5094.0,
+    "total": 33394.0
+  }
+}

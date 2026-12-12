@@ -1,0 +1,28 @@
+{
+  "file": "inv_17.png",
+  "layout": "minimal",
+  "format": "png",
+  "quality": "clean",
+  "seeded_problem": null,
+  "note": null,
+  "expected_flags": [],
+  "fields": {
+    "client_name": "GreenLeaf Organics",
+    "client_phone": "+91 99001 22113",
+    "client_email": "ops@greenleaf.example",
+    "invoice_number": "RV/26-27/138",
+    "invoice_date": "2026-11-24",
+    "due_date": "2027-01-02",
+    "line_items": [
+      {
+        "description": "Thumbnail design",
+        "quantity": 3,
+        "rate": 500,
+        "amount": 1500
+      }
+    ],
+    "subtotal": 1500,
+    "tax": null,
+    "total": 1500
+  }
+}

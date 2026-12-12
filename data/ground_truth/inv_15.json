@@ -1,0 +1,40 @@
+{
+  "file": "inv_15.png",
+  "layout": "classic",
+  "format": "png",
+  "quality": "clean",
+  "seeded_problem": null,
+  "note": null,
+  "expected_flags": [],
+  "fields": {
+    "client_name": "UrbanNest Interiors",
+    "client_phone": "99200 31415",
+    "client_email": "accounts@urbannest.example",
+    "invoice_number": "PS-NOV-46",
+    "invoice_date": "2026-11-30",
+    "due_date": "2026-12-23",
+    "line_items": [
+      {
+        "description": "Packaging label design",
+        "quantity": 4,
+        "rate": 6000,
+        "amount": 24000
+      },
+      {
+        "description": "Logo design (3 concepts)",
+        "quantity": 1,
+        "rate": 8100,
+        "amount": 8100
+      },
+      {
+        "description": "Social media post designs",
+        "quantity": 5,
+        "rate": 1100,
+        "amount": 5500
+      }
+    ],
+    "subtotal": 37600,
+    "tax": null,
+    "total": 37600
+  }
+}

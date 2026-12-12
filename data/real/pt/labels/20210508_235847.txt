@@ -1,0 +1,1 @@
+{"company": "tozeli - comercio de carnes lda", "date": "2021/04/14", "address": "rua carlos seixas , 127 - a 3030-177 coimbra", "total": "18,99", "invoice_number": "B / 1439", "nif_buyer": "121653897", "iva_amount": "1,07", "nif_seller": "506 390 276"}

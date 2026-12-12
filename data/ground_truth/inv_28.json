@@ -1,0 +1,28 @@
+{
+  "file": "inv_28.jpg",
+  "layout": "handwritten",
+  "format": "photo",
+  "quality": "low",
+  "seeded_problem": null,
+  "note": null,
+  "expected_flags": [],
+  "fields": {
+    "client_name": "Chaiwala Cafe",
+    "client_phone": "98450 12398",
+    "client_email": null,
+    "invoice_number": "INV-2026-201",
+    "invoice_date": "2026-12-06",
+    "due_date": "2027-01-15",
+    "line_items": [
+      {
+        "description": "Colour grading",
+        "quantity": 1,
+        "rate": 4500,
+        "amount": 4500
+      }
+    ],
+    "subtotal": 4500,
+    "tax": null,
+    "total": 4500
+  }
+}

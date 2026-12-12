@@ -1,0 +1,1 @@
+{"company": "h", "date": "02-12-2020", "address": "avenida fontes pereira de melo , n949 29 esq - 1050-120 lisboa", "total": "7.99", "invoice_number": "FS 001715012020/016320", "nif_buyer": "121653897", "iva_amount": "149", "nif_seller": "506648117"}

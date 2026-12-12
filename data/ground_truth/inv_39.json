@@ -1,0 +1,40 @@
+{
+  "file": "inv_39.txt",
+  "layout": "email",
+  "format": "txt",
+  "quality": "clean",
+  "seeded_problem": null,
+  "note": null,
+  "expected_flags": [],
+  "fields": {
+    "client_name": "Chaiwala Cafe",
+    "client_phone": "98450 12398",
+    "client_email": null,
+    "invoice_number": "INV00178",
+    "invoice_date": "2026-12-03",
+    "due_date": "2026-12-26",
+    "line_items": [
+      {
+        "description": "Hosting setup and deployment",
+        "quantity": 1,
+        "rate": 2900,
+        "amount": 2900
+      },
+      {
+        "description": "Landing page",
+        "quantity": 1,
+        "rate": 11200,
+        "amount": 11200
+      },
+      {
+        "description": "Payment gateway integration",
+        "quantity": 1,
+        "rate": 13100,
+        "amount": 13100
+      }
+    ],
+    "subtotal": 27200,
+    "tax": 4896.0,
+    "total": 32096.0
+  }
+}

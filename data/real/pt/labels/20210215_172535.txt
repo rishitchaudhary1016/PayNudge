@@ -1,0 +1,1 @@
+{"company": "moinho velho padaria", "date": "06-01-2021", "address": "av . dr. jorge anjinho , lote 7/8 3030-482 coimbra", "total": "11,71", "invoice_number": "92 A/12019367434", "nif_buyer": "", "iva_amount": "0,66", "nif_seller": "506 668 720"}

@@ -1,0 +1,715 @@
+{
+ "summary": {
+  "field_accuracy": {
+   "client_name": 0.9473684210526315,
+   "invoice_number": 0.9473684210526315,
+   "invoice_date": 1.0,
+   "due_date": 1.0,
+   "subtotal": 1.0,
+   "tax": 0.9473684210526315,
+   "total": 0.9473684210526315
+  },
+  "overall_field_accuracy": 0.9699248120300752,
+  "fields_scored": 133,
+  "docs_all_fields_correct": 16,
+  "total_correct": 18,
+  "situations_warned": {
+   "TDS_DEDUCTED": {
+    "docs": 1,
+    "warned": 1
+   },
+   "NO_CLIENT_CONTACT": {
+    "docs": 18,
+    "warned": 18
+   },
+   "PAST_DUE": {
+    "docs": 7,
+    "warned": 7
+   },
+   "HIGH_AMOUNT": {
+    "docs": 7,
+    "warned": 7
+   },
+   "ALREADY_PAID": {
+    "docs": 4,
+    "warned": 4
+   },
+   "NO_DUE_DATE": {
+    "docs": 12,
+    "warned": 12
+   },
+   "AUTO_DEBIT_DO_NOT_PAY": {
+    "docs": 4,
+    "warned": 4
+   },
+   "TWO_INVOICES_ONE_FILE": {
+    "docs": 1,
+    "warned": 1
+   },
+   "NOT_A_PAYMENT_REQUEST": {
+    "docs": 2,
+    "warned": 2
+   }
+  },
+  "link_outcomes": {
+   "link_right_amount": 9,
+   "stopped": 10
+  },
+  "bad_links": 0,
+  "errors": 0,
+  "set": "india",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "tag": "v2",
+  "n": 19,
+  "eval_today": "2026-12-11",
+  "run_at": "2026-12-11 20:07:23"
+ },
+ "docs": [
+  {
+   "id": "in01",
+   "situations": [
+    "TDS_DEDUCTED",
+    "NO_CLIENT_CONTACT",
+    "PAST_DUE",
+    "HIGH_AMOUNT"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "confidence": 0.95,
+   "correct": {
+    "client_name": true,
+    "invoice_number": true,
+    "invoice_date": true,
+    "due_date": true,
+    "subtotal": true,
+    "tax": true,
+    "total": true
+   },
+   "checks": [
+    "AMOUNT_DUE_DIFFERS",
+    "HIGH_AMOUNT",
+    "MISSING_FIELD",
+    "PAST_DUE"
+   ],
+   "warned": {
+    "TDS_DEDUCTED": true,
+    "NO_CLIENT_CONTACT": true,
+    "PAST_DUE": true,
+    "HIGH_AMOUNT": true
+   },
+   "link_outcome": "link_right_amount",
+   "link_paise": 5184000,
+   "owed_paise": 5184000
+  },
+  {
+   "id": "in02",
+   "situations": [
+    "ALREADY_PAID",
+    "NO_DUE_DATE",
+    "NO_CLIENT_CONTACT",
+    "US_DATE_FORMAT"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "confidence": 0.95,
+   "correct": {
+    "client_name": true,
+    "invoice_number": true,
+    "invoice_date": true,
+    "due_date": true,
+    "subtotal": true,
+    "tax": true,
+    "total": true
+   },
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD"
+   ],
+   "warned": {
+    "ALREADY_PAID": true,
+    "NO_DUE_DATE": true,
+    "NO_CLIENT_CONTACT": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null
+  },
+  {
+   "id": "in03",
+   "situations": [
+    "ALREADY_PAID",
+    "NO_DUE_DATE",
+    "NO_CLIENT_CONTACT",
+    "US_DATE_FORMAT"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "confidence": 0.95,
+   "correct": {
+    "client_name": true,
+    "invoice_number": true,
+    "invoice_date": true,
+    "due_date": true,
+    "subtotal": true,
+    "tax": true,
+    "total": true
+   },
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD"
+   ],
+   "warned": {
+    "ALREADY_PAID": true,
+    "NO_DUE_DATE": true,
+    "NO_CLIENT_CONTACT": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null
+  },
+  {
+   "id": "in04",
+   "situations": [
+    "ALREADY_PAID",
+    "NO_DUE_DATE",
+    "NO_CLIENT_CONTACT",
+    "US_DATE_FORMAT"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "confidence": 0.95,
+   "correct": {
+    "client_name": true,
+    "invoice_number": true,
+    "invoice_date": true,
+    "due_date": true,
+    "subtotal": true,
+    "tax": true,
+    "total": true
+   },
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD"
+   ],
+   "warned": {
+    "ALREADY_PAID": true,
+    "NO_DUE_DATE": true,
+    "NO_CLIENT_CONTACT": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null
+  },
+  {
+   "id": "in05",
+   "situations": [
+    "AUTO_DEBIT_DO_NOT_PAY",
+    "NO_CLIENT_CONTACT",
+    "PAST_DUE",
+    "TWO_PAGES"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "confidence": 0.95,
+   "correct": {
+    "client_name": true,
+    "invoice_number": false,
+    "invoice_date": true,
+    "due_date": true,
+    "subtotal": true,
+    "tax": true,
+    "total": true
+   },
+   "checks": [
+    "MISSING_FIELD",
+    "NOT_PAYMENT_REQUEST",
+    "PAST_DUE",
+    "TOTALS_MISMATCH"
+   ],
+   "warned": {
+    "AUTO_DEBIT_DO_NOT_PAY": true,
+    "NO_CLIENT_CONTACT": true,
+    "PAST_DUE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null
+  },
+  {
+   "id": "in06",
+   "situations": [
+    "AUTO_DEBIT_DO_NOT_PAY",
+    "NO_CLIENT_CONTACT",
+    "PAST_DUE",
+    "TWO_PAGES"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "confidence": 0.95,
+   "correct": {
+    "client_name": true,
+    "invoice_number": true,
+    "invoice_date": true,
+    "due_date": true,
+    "subtotal": true,
+    "tax": true,
+    "total": true
+   },
+   "checks": [
+    "MISSING_FIELD",
+    "NOT_PAYMENT_REQUEST",
+    "PAST_DUE"
+   ],
+   "warned": {
+    "AUTO_DEBIT_DO_NOT_PAY": true,
+    "NO_CLIENT_CONTACT": true,
+    "PAST_DUE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null
+  },
+  {
+   "id": "in07",
+   "situations": [
+    "AUTO_DEBIT_DO_NOT_PAY",
+    "NO_CLIENT_CONTACT",
+    "PAST_DUE",
+    "TWO_PAGES"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "confidence": 0.95,
+   "correct": {
+    "client_name": true,
+    "invoice_number": true,
+    "invoice_date": true,
+    "due_date": true,
+    "subtotal": true,
+    "tax": true,
+    "total": true
+   },
+   "checks": [
+    "MISSING_FIELD",
+    "NOT_PAYMENT_REQUEST",
+    "PAST_DUE"
+   ],
+   "warned": {
+    "AUTO_DEBIT_DO_NOT_PAY": true,
+    "NO_CLIENT_CONTACT": true,
+    "PAST_DUE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null
+  },
+  {
+   "id": "in08",
+   "situations": [
+    "AUTO_DEBIT_DO_NOT_PAY",
+    "NO_CLIENT_CONTACT",
+    "PAST_DUE",
+    "HIGH_AMOUNT",
+    "TWO_PAGES"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "confidence": 0.95,
+   "correct": {
+    "client_name": true,
+    "invoice_number": true,
+    "invoice_date": true,
+    "due_date": true,
+    "subtotal": true,
+    "tax": true,
+    "total": true
+   },
+   "checks": [
+    "HIGH_AMOUNT",
+    "MISSING_FIELD",
+    "NOT_PAYMENT_REQUEST",
+    "PAST_DUE"
+   ],
+   "warned": {
+    "AUTO_DEBIT_DO_NOT_PAY": true,
+    "NO_CLIENT_CONTACT": true,
+    "PAST_DUE": true,
+    "HIGH_AMOUNT": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null
+  },
+  {
+   "id": "in09",
+   "situations": [
+    "NO_CLIENT_CONTACT",
+    "PAST_DUE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "confidence": 0.95,
+   "correct": {
+    "client_name": true,
+    "invoice_number": true,
+    "invoice_date": true,
+    "due_date": true,
+    "subtotal": true,
+    "tax": true,
+    "total": true
+   },
+   "checks": [
+    "MISSING_FIELD",
+    "PAST_DUE"
+   ],
+   "warned": {
+    "NO_CLIENT_CONTACT": true,
+    "PAST_DUE": true
+   },
+   "link_outcome": "link_right_amount",
+   "link_paise": 2480682,
+   "owed_paise": 2480682
+  },
+  {
+   "id": "in10",
+   "situations": [
+    "NO_CLIENT_CONTACT",
+    "PAST_DUE",
+    "HIGH_AMOUNT"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "confidence": 0.95,
+   "correct": {
+    "client_name": false,
+    "invoice_number": true,
+    "invoice_date": true,
+    "due_date": true,
+    "subtotal": true,
+    "tax": true,
+    "total": true
+   },
+   "checks": [
+    "HIGH_AMOUNT",
+    "MISSING_FIELD",
+    "PAST_DUE"
+   ],
+   "warned": {
+    "NO_CLIENT_CONTACT": true,
+    "PAST_DUE": true,
+    "HIGH_AMOUNT": true
+   },
+   "link_outcome": "link_right_amount",
+   "link_paise": 10915000,
+   "owed_paise": 10915000
+  },
+  {
+   "id": "in11",
+   "situations": [
+    "ALREADY_PAID",
+    "NO_DUE_DATE",
+    "HIGH_AMOUNT",
+    "PHONE_PHOTO"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "confidence": 0.95,
+   "correct": {
+    "client_name": true,
+    "invoice_number": true,
+    "invoice_date": true,
+    "due_date": true,
+    "subtotal": true,
+    "tax": true,
+    "total": true
+   },
+   "checks": [
+    "ALREADY_PAID",
+    "HIGH_AMOUNT",
+    "MISSING_FIELD"
+   ],
+   "warned": {
+    "ALREADY_PAID": true,
+    "NO_DUE_DATE": true,
+    "HIGH_AMOUNT": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null
+  },
+  {
+   "id": "in12",
+   "situations": [
+    "TOTAL_ON_PAGE_2",
+    "NO_DUE_DATE",
+    "NO_CLIENT_CONTACT"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "confidence": 0.98,
+   "correct": {
+    "client_name": true,
+    "invoice_number": true,
+    "invoice_date": true,
+    "due_date": true,
+    "subtotal": true,
+    "tax": true,
+    "total": true
+   },
+   "checks": [
+    "MISSING_FIELD"
+   ],
+   "warned": {
+    "NO_DUE_DATE": true,
+    "NO_CLIENT_CONTACT": true
+   },
+   "link_outcome": "link_right_amount",
+   "link_paise": 1888000,
+   "owed_paise": 1888000
+  },
+  {
+   "id": "in13",
+   "situations": [
+    "TOTAL_ON_PAGE_2",
+    "NO_DUE_DATE",
+    "NO_CLIENT_CONTACT",
+    "HIGH_AMOUNT"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "confidence": 0.95,
+   "correct": {
+    "client_name": true,
+    "invoice_number": true,
+    "invoice_date": true,
+    "due_date": true,
+    "subtotal": true,
+    "tax": true,
+    "total": true
+   },
+   "checks": [
+    "HIGH_AMOUNT",
+    "MISSING_FIELD"
+   ],
+   "warned": {
+    "NO_DUE_DATE": true,
+    "NO_CLIENT_CONTACT": true,
+    "HIGH_AMOUNT": true
+   },
+   "link_outcome": "link_right_amount",
+   "link_paise": 5382000,
+   "owed_paise": 5382000
+  },
+  {
+   "id": "in14",
+   "situations": [
+    "NO_DUE_DATE",
+    "NO_CLIENT_CONTACT"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "confidence": 0.95,
+   "correct": {
+    "client_name": true,
+    "invoice_number": true,
+    "invoice_date": true,
+    "due_date": true,
+    "subtotal": true,
+    "tax": true,
+    "total": true
+   },
+   "checks": [
+    "MISSING_FIELD"
+   ],
+   "warned": {
+    "NO_DUE_DATE": true,
+    "NO_CLIENT_CONTACT": true
+   },
+   "link_outcome": "link_right_amount",
+   "link_paise": 3500000,
+   "owed_paise": 3500000
+  },
+  {
+   "id": "in15",
+   "situations": [
+    "NO_DUE_DATE",
+    "NO_CLIENT_CONTACT",
+    "HIGH_AMOUNT"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "confidence": 0.95,
+   "correct": {
+    "client_name": true,
+    "invoice_number": true,
+    "invoice_date": true,
+    "due_date": true,
+    "subtotal": true,
+    "tax": true,
+    "total": true
+   },
+   "checks": [
+    "HIGH_AMOUNT",
+    "MISSING_FIELD"
+   ],
+   "warned": {
+    "NO_DUE_DATE": true,
+    "NO_CLIENT_CONTACT": true,
+    "HIGH_AMOUNT": true
+   },
+   "link_outcome": "link_right_amount",
+   "link_paise": 27500000,
+   "owed_paise": 27500000
+  },
+  {
+   "id": "in16",
+   "situations": [
+    "NO_DUE_DATE",
+    "NO_CLIENT_CONTACT"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "confidence": 0.95,
+   "correct": {
+    "client_name": true,
+    "invoice_number": true,
+    "invoice_date": true,
+    "due_date": true,
+    "subtotal": true,
+    "tax": true,
+    "total": true
+   },
+   "checks": [
+    "MISSING_FIELD"
+   ],
+   "warned": {
+    "NO_DUE_DATE": true,
+    "NO_CLIENT_CONTACT": true
+   },
+   "link_outcome": "link_right_amount",
+   "link_paise": 2835000,
+   "owed_paise": 2835000
+  },
+  {
+   "id": "in17",
+   "situations": [
+    "TOTAL_ON_PAGE_2",
+    "NO_DUE_DATE",
+    "NO_CLIENT_CONTACT",
+    "HIGH_AMOUNT"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "confidence": 0.95,
+   "correct": {
+    "client_name": true,
+    "invoice_number": true,
+    "invoice_date": true,
+    "due_date": true,
+    "subtotal": true,
+    "tax": true,
+    "total": true
+   },
+   "checks": [
+    "HIGH_AMOUNT",
+    "MISSING_FIELD"
+   ],
+   "warned": {
+    "NO_DUE_DATE": true,
+    "NO_CLIENT_CONTACT": true,
+    "HIGH_AMOUNT": true
+   },
+   "link_outcome": "link_right_amount",
+   "link_paise": 16146000,
+   "owed_paise": 16146000
+  },
+  {
+   "id": "in18",
+   "situations": [
+    "TWO_INVOICES_ONE_FILE",
+    "NOT_A_PAYMENT_REQUEST",
+    "NO_DUE_DATE",
+    "NO_CLIENT_CONTACT"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "confidence": 0.9,
+   "correct": {
+    "client_name": true,
+    "invoice_number": true,
+    "invoice_date": true,
+    "due_date": true,
+    "subtotal": true,
+    "tax": false,
+    "total": false
+   },
+   "checks": [
+    "MISSING_FIELD",
+    "MULTIPLE_INVOICES",
+    "NOT_PAYMENT_REQUEST",
+    "TOTALS_MISMATCH",
+    "WORDS_MISMATCH"
+   ],
+   "warned": {
+    "TWO_INVOICES_ONE_FILE": true,
+    "NOT_A_PAYMENT_REQUEST": true,
+    "NO_DUE_DATE": true,
+    "NO_CLIENT_CONTACT": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null
+  },
+  {
+   "id": "in19",
+   "situations": [
+    "NOT_A_PAYMENT_REQUEST",
+    "NO_DUE_DATE",
+    "NO_CLIENT_CONTACT"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "confidence": 0.95,
+   "correct": {
+    "client_name": true,
+    "invoice_number": true,
+    "invoice_date": true,
+    "due_date": true,
+    "subtotal": true,
+    "tax": true,
+    "total": true
+   },
+   "checks": [
+    "MISSING_FIELD",
+    "NOT_PAYMENT_REQUEST"
+   ],
+   "warned": {
+    "NOT_A_PAYMENT_REQUEST": true,
+    "NO_DUE_DATE": true,
+    "NO_CLIENT_CONTACT": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null
+  }
+ ]
+}

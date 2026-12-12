@@ -1,0 +1,34 @@
+{
+  "file": "inv_34.pdf",
+  "layout": "minimal",
+  "format": "scan",
+  "quality": "medium",
+  "seeded_problem": null,
+  "note": null,
+  "expected_flags": [],
+  "fields": {
+    "client_name": "Aditya Bansal",
+    "client_phone": null,
+    "client_email": "aditya.bansal@example.com",
+    "invoice_number": "VR/26-27/191",
+    "invoice_date": "2026-11-19",
+    "due_date": "2026-12-28",
+    "line_items": [
+      {
+        "description": "Blog articles (1,000 words)",
+        "quantity": 6,
+        "rate": 2400,
+        "amount": 14400
+      },
+      {
+        "description": "Workshop facilitation (half day)",
+        "quantity": 1,
+        "rate": 14200,
+        "amount": 14200
+      }
+    ],
+    "subtotal": 28600,
+    "tax": null,
+    "total": 28600
+  }
+}

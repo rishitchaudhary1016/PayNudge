@@ -1,0 +1,36 @@
+{
+  "file": "inv_25.jpg",
+  "layout": "gst",
+  "format": "photo",
+  "quality": "low",
+  "seeded_problem": "total_mismatch",
+  "note": null,
+  "expected_flags": [
+    "TOTALS_MISMATCH"
+  ],
+  "fields": {
+    "client_name": "Medha EdTech Pvt Ltd",
+    "client_phone": "+91 80950 27182",
+    "client_email": "finance@medhaedtech.example",
+    "invoice_number": "AD-NOV-97",
+    "invoice_date": "2026-11-21",
+    "due_date": "2026-12-21",
+    "line_items": [
+      {
+        "description": "Brand style guide",
+        "quantity": 1,
+        "rate": 11800,
+        "amount": 11800
+      },
+      {
+        "description": "Revisions (per round)",
+        "quantity": 1,
+        "rate": 1750,
+        "amount": 1750
+      }
+    ],
+    "subtotal": 13550,
+    "tax": 2439.0,
+    "total": 16989.0
+  }
+}

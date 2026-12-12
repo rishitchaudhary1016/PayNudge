@@ -1,0 +1,1 @@
+{"company": "nova gama gourmet sa", "date": "2021-01-14", "address": "bairro norton de matos , 56 a 58 3030-017 coimbra", "total": "17,36", "invoice_number": "FS B05 / 199165", "nif_buyer": "121653897", "iva_amount": "3,12", "nif_seller": "501419926"}

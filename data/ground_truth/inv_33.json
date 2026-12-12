@@ -1,0 +1,40 @@
+{
+  "file": "inv_33.pdf",
+  "layout": "tutor",
+  "format": "scan",
+  "quality": "medium",
+  "seeded_problem": null,
+  "note": null,
+  "expected_flags": [],
+  "fields": {
+    "client_name": "Deepak Malhotra",
+    "client_phone": "+91 94130 55443",
+    "client_email": null,
+    "invoice_number": "NG-68",
+    "invoice_date": "2026-12-02",
+    "due_date": "2027-01-17",
+    "line_items": [
+      {
+        "description": "Study material",
+        "quantity": 1,
+        "rate": 1500,
+        "amount": 1500
+      },
+      {
+        "description": "Mock test and evaluation",
+        "quantity": 4,
+        "rate": 1400,
+        "amount": 5600
+      },
+      {
+        "description": "Physics tuition - classes",
+        "quantity": 10,
+        "rate": 750,
+        "amount": 7500
+      }
+    ],
+    "subtotal": 14600,
+    "tax": null,
+    "total": 14600
+  }
+}

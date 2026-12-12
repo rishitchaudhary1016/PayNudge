@@ -1,0 +1,28 @@
+{
+  "file": "inv_37.txt",
+  "layout": "email",
+  "format": "txt",
+  "quality": "clean",
+  "seeded_problem": null,
+  "note": null,
+  "expected_flags": [],
+  "fields": {
+    "client_name": "Chaiwala Cafe",
+    "client_phone": "98450 12398",
+    "client_email": null,
+    "invoice_number": "#0059",
+    "invoice_date": "2026-11-17",
+    "due_date": "2026-12-31",
+    "line_items": [
+      {
+        "description": "Market research report",
+        "quantity": 1,
+        "rate": 16700,
+        "amount": 16700
+      }
+    ],
+    "subtotal": 16700,
+    "tax": null,
+    "total": 16700
+  }
+}

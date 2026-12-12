@@ -1,0 +1,1 @@
+{"company": "daily mercearia jp", "date": "2021-02-27", "address": "rua carlos seixas , 233 3030-177 coimbra", "total": "36,22", "invoice_number": "FT 1A2101 / 3509", "nif_buyer": "121653897", "iva_amount": "4,29", "nif_seller": "515465763"}

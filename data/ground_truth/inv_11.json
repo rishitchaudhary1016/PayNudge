@@ -1,0 +1,40 @@
+{
+  "file": "inv_11.pdf",
+  "layout": "tutor",
+  "format": "pdf",
+  "quality": "clean",
+  "seeded_problem": null,
+  "note": null,
+  "expected_flags": [],
+  "fields": {
+    "client_name": "Lakshmi Menon",
+    "client_phone": "99470 66789",
+    "client_email": null,
+    "invoice_number": "#0234",
+    "invoice_date": "2026-11-20",
+    "due_date": "2026-12-24",
+    "line_items": [
+      {
+        "description": "Physics tuition - classes",
+        "quantity": 4,
+        "rate": 650,
+        "amount": 2600
+      },
+      {
+        "description": "Mock test and evaluation",
+        "quantity": 4,
+        "rate": 1350,
+        "amount": 5400
+      },
+      {
+        "description": "Study material",
+        "quantity": 1,
+        "rate": 1400,
+        "amount": 1400
+      }
+    ],
+    "subtotal": 9400,
+    "tax": null,
+    "total": 9400
+  }
+}

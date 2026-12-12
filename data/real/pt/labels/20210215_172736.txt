@@ -1,0 +1,1 @@
+{"company": "leroy merlin - coimbra", "date": "07/11/2020", "address": "rua luis a. duarte santos 3030 - 191 coimbra", "total": "24.45", "invoice_number": "FS 20200090 37069105", "nif_buyer": "", "iva_amount": "4.58", "nif_seller": "506848558"}

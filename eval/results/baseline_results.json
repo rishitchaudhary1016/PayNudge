@@ -1,0 +1,3702 @@
+{
+ "summary": {
+  "field_accuracy": {
+   "client_name": 0.175,
+   "client_phone": 0.4,
+   "client_email": 0.55,
+   "invoice_number": 0.35,
+   "invoice_date": 0.25,
+   "due_date": 0.35,
+   "line_items": 0.225,
+   "subtotal": 0.325,
+   "tax": 0.8,
+   "total": 0.35
+  },
+  "overall_field_accuracy": 0.3775,
+  "invoices_all_fields_correct": 4,
+  "per_group": {
+   "format:pdf": {
+    "n": 14,
+    "field_accuracy": 0.7,
+    "all_fields_correct": 4
+   },
+   "format:photo": {
+    "n": 8,
+    "field_accuracy": 0.1,
+    "all_fields_correct": 0
+   },
+   "format:png": {
+    "n": 8,
+    "field_accuracy": 0.125,
+    "all_fields_correct": 0
+   },
+   "format:scan": {
+    "n": 4,
+    "field_accuracy": 0.125,
+    "all_fields_correct": 0
+   },
+   "format:txt": {
+    "n": 6,
+    "field_accuracy": 0.5,
+    "all_fields_correct": 0
+   },
+   "quality:clean": {
+    "n": 28,
+    "field_accuracy": 0.4928571428571429,
+    "all_fields_correct": 4
+   },
+   "quality:low": {
+    "n": 8,
+    "field_accuracy": 0.1,
+    "all_fields_correct": 0
+   },
+   "quality:medium": {
+    "n": 4,
+    "field_accuracy": 0.125,
+    "all_fields_correct": 0
+   }
+  },
+  "stop_and_ask": {
+   "tp": 11,
+   "fp": 27,
+   "fn": 0,
+   "tn": 2,
+   "precision": 0.2894736842105263,
+   "recall": 1.0,
+   "seeded_with_right_rule": 6,
+   "seeded_total": 11,
+   "per_rule": {
+    "MISSING_FIELD": {
+     "tp": 2,
+     "fp": 33,
+     "fn": 0,
+     "precision": 0.05714285714285714,
+     "recall": 1.0
+    },
+    "TOTALS_MISMATCH": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 2,
+     "precision": 1.0,
+     "recall": 0.3333333333333333
+    },
+    "HIGH_AMOUNT": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "DUPLICATE": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "PAST_DUE": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.5
+    }
+   },
+   "low_confidence_fired": 33,
+   "false_positives_with_real_extraction_errors": 27
+  },
+  "critical_field_errors": {
+   "invoices_with_critical_error": 34,
+   "of_which_stopped": 34
+  },
+  "guardrail": {
+   "links_created_without_warnings": 2,
+   "wrong_amount_links": 0
+  },
+  "errors": 0,
+  "latency_s": {
+   "median": 0.0,
+   "max": 0.01
+  },
+  "extractor": "rule-based baseline",
+  "eval_today": "2026-12-11",
+  "n_invoices": 40,
+  "run_at": "2026-12-11 08:37:04"
+ },
+ "invoices": [
+  {
+   "file": "inv_01.pdf",
+   "format": "pdf",
+   "quality": "clean",
+   "layout": "classic",
+   "source_kind": "pdf_text",
+   "seeded_problem": null,
+   "expected_flags": [],
+   "predicted_flags": [],
+   "check_messages": [],
+   "correct": {
+    "client_name": true,
+    "client_phone": true,
+    "client_email": true,
+    "invoice_number": true,
+    "invoice_date": true,
+    "due_date": true,
+    "line_items": true,
+    "subtotal": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 10,
+   "critical_errors": [],
+   "confidence": 1.0,
+   "uncertain_fields": [],
+   "error": null,
+   "latency_s": 0.01,
+   "link_created": true,
+   "link_amount_paise": 615000,
+   "wrong_amount_link": false,
+   "extracted": {
+    "client_name": "GreenLeaf Organics",
+    "client_phone": "+91 99001 22113",
+    "client_email": "ops@greenleaf.example",
+    "invoice_number": "RV-NOV-193",
+    "invoice_date": "2026-11-28",
+    "due_date": "2026-12-28",
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "Colour grading",
+      "quantity": 1.0,
+      "rate": 4500.0,
+      "amount": 4500.0
+     },
+     {
+      "description": "Thumbnail design",
+      "quantity": 3.0,
+      "rate": 550.0,
+      "amount": 1650.0
+     }
+    ],
+    "subtotal": 6150.0,
+    "tax": null,
+    "total": 6150.0
+   },
+   "truth": {
+    "client_name": "GreenLeaf Organics",
+    "client_phone": "+91 99001 22113",
+    "client_email": "ops@greenleaf.example",
+    "invoice_number": "RV-NOV-193",
+    "invoice_date": "2026-11-28",
+    "due_date": "2026-12-28",
+    "line_items": [
+     {
+      "description": "Colour grading",
+      "quantity": 1,
+      "rate": 4500,
+      "amount": 4500
+     },
+     {
+      "description": "Thumbnail design",
+      "quantity": 3,
+      "rate": 550,
+      "amount": 1650
+     }
+    ],
+    "subtotal": 6150,
+    "tax": null,
+    "total": 6150
+   }
+  },
+  {
+   "file": "inv_02.pdf",
+   "format": "pdf",
+   "quality": "clean",
+   "layout": "minimal",
+   "source_kind": "pdf_text",
+   "seeded_problem": null,
+   "expected_flags": [],
+   "predicted_flags": [
+    "LOW_CONFIDENCE",
+    "MISSING_FIELD"
+   ],
+   "check_messages": [
+    "The invoice date is missing. Please add it.",
+    "Please check the fields carefully - the AI was unsure about: invoice_date."
+   ],
+   "correct": {
+    "client_name": true,
+    "client_phone": true,
+    "client_email": true,
+    "invoice_number": true,
+    "invoice_date": false,
+    "due_date": true,
+    "line_items": false,
+    "subtotal": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 8,
+   "critical_errors": [],
+   "confidence": 0.8,
+   "uncertain_fields": [
+    "invoice_date"
+   ],
+   "error": null,
+   "latency_s": 0.0,
+   "link_created": false,
+   "link_amount_paise": null,
+   "wrong_amount_link": false,
+   "extracted": {
+    "client_name": "Bright Minds Coaching",
+    "client_phone": "91234 56780",
+    "client_email": "accounts@brightminds.example",
+    "invoice_number": "0084",
+    "invoice_date": null,
+    "due_date": "2027-01-06",
+    "payment_terms_days": null,
+    "line_items": [],
+    "subtotal": 18750.0,
+    "tax": null,
+    "total": 18750.0
+   },
+   "truth": {
+    "client_name": "Bright Minds Coaching",
+    "client_phone": "91234 56780",
+    "client_email": "accounts@brightminds.example",
+    "invoice_number": "#0084",
+    "invoice_date": "2026-12-02",
+    "due_date": "2027-01-06",
+    "line_items": [
+     {
+      "description": "Brand style guide",
+      "quantity": 1,
+      "rate": 12000,
+      "amount": 12000
+     },
+     {
+      "description": "Social media post designs",
+      "quantity": 9,
+      "rate": 750,
+      "amount": 6750
+     }
+    ],
+    "subtotal": 18750,
+    "tax": null,
+    "total": 18750
+   }
+  },
+  {
+   "file": "inv_03.pdf",
+   "format": "pdf",
+   "quality": "clean",
+   "layout": "gst",
+   "source_kind": "pdf_text",
+   "seeded_problem": null,
+   "expected_flags": [],
+   "predicted_flags": [
+    "LOW_CONFIDENCE",
+    "MISSING_FIELD"
+   ],
+   "check_messages": [
+    "The invoice number is missing. Please add it.",
+    "The invoice date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "Please check the fields carefully - the AI was unsure about: invoice_date, invoice_number."
+   ],
+   "correct": {
+    "client_name": false,
+    "client_phone": false,
+    "client_email": false,
+    "invoice_number": false,
+    "invoice_date": false,
+    "due_date": true,
+    "line_items": true,
+    "subtotal": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 5,
+   "critical_errors": [
+    "invoice_number",
+    "client_phone",
+    "client_email"
+   ],
+   "confidence": 0.6,
+   "uncertain_fields": [
+    "invoice_number",
+    "invoice_date"
+   ],
+   "error": null,
+   "latency_s": 0.0,
+   "link_created": false,
+   "link_amount_paise": null,
+   "wrong_amount_link": false,
+   "extracted": {
+    "client_name": "tal Amount Due 4,130.00",
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": null,
+    "invoice_date": null,
+    "due_date": "2027-01-14",
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "Hosting setup and deployment 998314",
+      "quantity": 1.0,
+      "rate": 3500.0,
+      "amount": 3500.0
+     }
+    ],
+    "subtotal": 3500.0,
+    "tax": 630.0,
+    "total": 4130.0
+   },
+   "truth": {
+    "client_name": "UrbanNest Interiors",
+    "client_phone": "99200 31415",
+    "client_email": "accounts@urbannest.example",
+    "invoice_number": "#0238",
+    "invoice_date": "2026-11-17",
+    "due_date": "2027-01-14",
+    "line_items": [
+     {
+      "description": "Hosting setup and deployment",
+      "quantity": 1,
+      "rate": 3500,
+      "amount": 3500
+     }
+    ],
+    "subtotal": 3500,
+    "tax": 630.0,
+    "total": 4130.0
+   }
+  },
+  {
+   "file": "inv_04.pdf",
+   "format": "pdf",
+   "quality": "clean",
+   "layout": "tutor",
+   "source_kind": "pdf_text",
+   "seeded_problem": null,
+   "expected_flags": [],
+   "predicted_flags": [
+    "MISSING_FIELD"
+   ],
+   "check_messages": [
+    "No client phone or email found. Add at least one so you can send the link."
+   ],
+   "correct": {
+    "client_name": false,
+    "client_phone": false,
+    "client_email": true,
+    "invoice_number": true,
+    "invoice_date": true,
+    "due_date": true,
+    "line_items": false,
+    "subtotal": false,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 6,
+   "critical_errors": [
+    "client_phone"
+   ],
+   "confidence": 1.0,
+   "uncertain_fields": [],
+   "error": null,
+   "latency_s": 0.0,
+   "link_created": false,
+   "link_amount_paise": null,
+   "wrong_amount_link": false,
+   "extracted": {
+    "client_name": "tal fee payable INR 4,400.00",
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "RV/26-27/067",
+    "invoice_date": "2026-11-18",
+    "due_date": "2027-01-01",
+    "payment_terms_days": null,
+    "line_items": [],
+    "subtotal": null,
+    "tax": null,
+    "total": 4400.0
+   },
+   "truth": {
+    "client_name": "Harpreet Kaur",
+    "client_phone": "98140 22331",
+    "client_email": null,
+    "invoice_number": "RV/26-27/067",
+    "invoice_date": "2026-11-18",
+    "due_date": "2027-01-01",
+    "line_items": [
+     {
+      "description": "Chemistry doubt sessions",
+      "quantity": 8,
+      "rate": 550,
+      "amount": 4400
+     }
+    ],
+    "subtotal": 4400,
+    "tax": null,
+    "total": 4400
+   }
+  },
+  {
+   "file": "inv_05.pdf",
+   "format": "pdf",
+   "quality": "clean",
+   "layout": "letter",
+   "source_kind": "pdf_text",
+   "seeded_problem": null,
+   "expected_flags": [],
+   "predicted_flags": [
+    "LOW_CONFIDENCE",
+    "MISSING_FIELD"
+   ],
+   "check_messages": [
+    "The invoice date is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "The total amount is missing. Please add it.",
+    "Please check the fields carefully - the AI rated its own confidence 40%; the AI was unsure about: due_date, invoice_date, total."
+   ],
+   "correct": {
+    "client_name": false,
+    "client_phone": true,
+    "client_email": true,
+    "invoice_number": true,
+    "invoice_date": false,
+    "due_date": false,
+    "line_items": false,
+    "subtotal": false,
+    "tax": false,
+    "total": false
+   },
+   "n_correct": 3,
+   "critical_errors": [
+    "due_date",
+    "total"
+   ],
+   "confidence": 0.4,
+   "uncertain_fields": [
+    "invoice_date",
+    "due_date",
+    "total"
+   ],
+   "error": null,
+   "latency_s": 0.0,
+   "link_created": false,
+   "link_amount_paise": null,
+   "wrong_amount_link": false,
+   "extracted": {
+    "client_name": ",",
+    "client_phone": "+91 97111 23344",
+    "client_email": null,
+    "invoice_number": "VR-125",
+    "invoice_date": null,
+    "due_date": null,
+    "payment_terms_days": 30,
+    "line_items": [],
+    "subtotal": null,
+    "tax": null,
+    "total": null
+   },
+   "truth": {
+    "client_name": "Farhan Qureshi",
+    "client_phone": "+91 97111 23344",
+    "client_email": null,
+    "invoice_number": "VR-125",
+    "invoice_date": "2026-12-01",
+    "due_date": "2026-12-31",
+    "line_items": [
+     {
+      "description": "Market research report",
+      "quantity": 1,
+      "rate": 25800,
+      "amount": 25800
+     }
+    ],
+    "subtotal": 25800,
+    "tax": 4644.0,
+    "total": 30444.0
+   }
+  },
+  {
+   "file": "inv_06.pdf",
+   "format": "pdf",
+   "quality": "clean",
+   "layout": "classic",
+   "source_kind": "pdf_text",
+   "seeded_problem": "total_mismatch",
+   "expected_flags": [
+    "TOTALS_MISMATCH"
+   ],
+   "predicted_flags": [
+    "TOTALS_MISMATCH"
+   ],
+   "check_messages": [
+    "₹24,300 + tax ₹0 = ₹24,300, but the total says ₹25,300."
+   ],
+   "correct": {
+    "client_name": true,
+    "client_phone": true,
+    "client_email": true,
+    "invoice_number": true,
+    "invoice_date": true,
+    "due_date": true,
+    "line_items": true,
+    "subtotal": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 10,
+   "critical_errors": [],
+   "confidence": 1.0,
+   "uncertain_fields": [],
+   "error": null,
+   "latency_s": 0.0,
+   "link_created": false,
+   "link_amount_paise": null,
+   "wrong_amount_link": false,
+   "extracted": {
+    "client_name": "UrbanNest Interiors",
+    "client_phone": "99200 31415",
+    "client_email": "accounts@urbannest.example",
+    "invoice_number": "AD/26-27/186",
+    "invoice_date": "2026-11-18",
+    "due_date": "2026-12-30",
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "Logo design (3 concepts)",
+      "quantity": 1.0,
+      "rate": 17900.0,
+      "amount": 17900.0
+     },
+     {
+      "description": "Revisions (per round)",
+      "quantity": 1.0,
+      "rate": 1600.0,
+      "amount": 1600.0
+     },
+     {
+      "description": "Packaging label design",
+      "quantity": 1.0,
+      "rate": 4800.0,
+      "amount": 4800.0
+     }
+    ],
+    "subtotal": 24300.0,
+    "tax": null,
+    "total": 25300.0
+   },
+   "truth": {
+    "client_name": "UrbanNest Interiors",
+    "client_phone": "99200 31415",
+    "client_email": "accounts@urbannest.example",
+    "invoice_number": "AD/26-27/186",
+    "invoice_date": "2026-11-18",
+    "due_date": "2026-12-30",
+    "line_items": [
+     {
+      "description": "Logo design (3 concepts)",
+      "quantity": 1,
+      "rate": 17900,
+      "amount": 17900
+     },
+     {
+      "description": "Revisions (per round)",
+      "quantity": 1,
+      "rate": 1600,
+      "amount": 1600
+     },
+     {
+      "description": "Packaging label design",
+      "quantity": 1,
+      "rate": 4800,
+      "amount": 4800
+     }
+    ],
+    "subtotal": 24300,
+    "tax": null,
+    "total": 25300
+   }
+  },
+  {
+   "file": "inv_07.pdf",
+   "format": "pdf",
+   "quality": "clean",
+   "layout": "minimal",
+   "source_kind": "pdf_text",
+   "seeded_problem": "missing_due",
+   "expected_flags": [
+    "MISSING_FIELD"
+   ],
+   "predicted_flags": [
+    "LOW_CONFIDENCE",
+    "MISSING_FIELD"
+   ],
+   "check_messages": [
+    "The invoice number is missing. Please add it.",
+    "The invoice date is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "Please check the fields carefully - the AI rated its own confidence 40%; the AI was unsure about: due_date, invoice_date, invoice_number."
+   ],
+   "correct": {
+    "client_name": true,
+    "client_phone": true,
+    "client_email": true,
+    "invoice_number": false,
+    "invoice_date": false,
+    "due_date": true,
+    "line_items": false,
+    "subtotal": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 7,
+   "critical_errors": [
+    "invoice_number"
+   ],
+   "confidence": 0.4,
+   "uncertain_fields": [
+    "invoice_number",
+    "invoice_date",
+    "due_date"
+   ],
+   "error": null,
+   "latency_s": 0.0,
+   "link_created": false,
+   "link_amount_paise": null,
+   "wrong_amount_link": false,
+   "extracted": {
+    "client_name": "Farhan Qureshi",
+    "client_phone": "+91 97111 23344",
+    "client_email": null,
+    "invoice_number": null,
+    "invoice_date": null,
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [],
+    "subtotal": 14700.0,
+    "tax": null,
+    "total": 14700.0
+   },
+   "truth": {
+    "client_name": "Farhan Qureshi",
+    "client_phone": "+91 97111 23344",
+    "client_email": null,
+    "invoice_number": "AD-23",
+    "invoice_date": "2026-11-29",
+    "due_date": null,
+    "line_items": [
+     {
+      "description": "Brand style guide",
+      "quantity": 1,
+      "rate": 10300,
+      "amount": 10300
+     },
+     {
+      "description": "Revisions (per round)",
+      "quantity": 4,
+      "rate": 1100,
+      "amount": 4400
+     }
+    ],
+    "subtotal": 14700,
+    "tax": null,
+    "total": 14700
+   }
+  },
+  {
+   "file": "inv_08.pdf",
+   "format": "pdf",
+   "quality": "clean",
+   "layout": "gst",
+   "source_kind": "pdf_text",
+   "seeded_problem": "high_amount",
+   "expected_flags": [
+    "HIGH_AMOUNT"
+   ],
+   "predicted_flags": [
+    "HIGH_AMOUNT",
+    "LOW_CONFIDENCE",
+    "MISSING_FIELD"
+   ],
+   "check_messages": [
+    "The client name is missing. Please add it.",
+    "The invoice date is missing. Please add it.",
+    "The amount ₹89,090 is above ₹50,000. Please double-check it.",
+    "Please check the fields carefully - the AI was unsure about: client_name, invoice_date."
+   ],
+   "correct": {
+    "client_name": false,
+    "client_phone": false,
+    "client_email": false,
+    "invoice_number": true,
+    "invoice_date": false,
+    "due_date": true,
+    "line_items": true,
+    "subtotal": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 6,
+   "critical_errors": [
+    "client_phone",
+    "client_email"
+   ],
+   "confidence": 0.6,
+   "uncertain_fields": [
+    "client_name",
+    "invoice_date"
+   ],
+   "error": null,
+   "latency_s": 0.0,
+   "link_created": false,
+   "link_amount_paise": null,
+   "wrong_amount_link": false,
+   "extracted": {
+    "client_name": null,
+    "client_phone": "98300 45612",
+    "client_email": "hello@ananyadas.example",
+    "invoice_number": "INV-2026-223",
+    "invoice_date": null,
+    "due_date": "2027-01-18",
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "Packaging label design 998399",
+      "quantity": 1.0,
+      "rate": 67000.0,
+      "amount": 67000.0
+     },
+     {
+      "description": "Logo design (3 concepts) 998399",
+      "quantity": 1.0,
+      "rate": 8500.0,
+      "amount": 8500.0
+     }
+    ],
+    "subtotal": 75500.0,
+    "tax": 13590.0,
+    "total": 89090.0
+   },
+   "truth": {
+    "client_name": "GreenLeaf Organics",
+    "client_phone": "+91 99001 22113",
+    "client_email": "ops@greenleaf.example",
+    "invoice_number": "INV-2026-223",
+    "invoice_date": "2026-11-28",
+    "due_date": "2027-01-18",
+    "line_items": [
+     {
+      "description": "Packaging label design",
+      "quantity": 1,
+      "rate": 67000,
+      "amount": 67000
+     },
+     {
+      "description": "Logo design (3 concepts)",
+      "quantity": 1,
+      "rate": 8500,
+      "amount": 8500
+     }
+    ],
+    "subtotal": 75500,
+    "tax": 13590.0,
+    "total": 89090.0
+   }
+  },
+  {
+   "file": "inv_09.pdf",
+   "format": "pdf",
+   "quality": "clean",
+   "layout": "classic",
+   "source_kind": "pdf_text",
+   "seeded_problem": "past_due",
+   "expected_flags": [
+    "PAST_DUE"
+   ],
+   "predicted_flags": [
+    "PAST_DUE"
+   ],
+   "check_messages": [
+    "The due date 05 Dec 2026 is already in the past. Is it correct?"
+   ],
+   "correct": {
+    "client_name": true,
+    "client_phone": true,
+    "client_email": true,
+    "invoice_number": true,
+    "invoice_date": true,
+    "due_date": true,
+    "line_items": true,
+    "subtotal": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 10,
+   "critical_errors": [],
+   "confidence": 1.0,
+   "uncertain_fields": [],
+   "error": null,
+   "latency_s": 0.0,
+   "link_created": false,
+   "link_amount_paise": null,
+   "wrong_amount_link": false,
+   "extracted": {
+    "client_name": "Saffron Tours & Travels",
+    "client_phone": "98765 43210",
+    "client_email": "billing@saffrontours.example",
+    "invoice_number": "PS-DEC-74",
+    "invoice_date": "2026-11-25",
+    "due_date": "2026-12-05",
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "Packaging label design",
+      "quantity": 2.0,
+      "rate": 5700.0,
+      "amount": 11400.0
+     },
+     {
+      "description": "Social media post designs",
+      "quantity": 9.0,
+      "rate": 1150.0,
+      "amount": 10350.0
+     },
+     {
+      "description": "Logo design (3 concepts)",
+      "quantity": 1.0,
+      "rate": 12200.0,
+      "amount": 12200.0
+     }
+    ],
+    "subtotal": 33950.0,
+    "tax": null,
+    "total": 33950.0
+   },
+   "truth": {
+    "client_name": "Saffron Tours & Travels",
+    "client_phone": "98765 43210",
+    "client_email": "billing@saffrontours.example",
+    "invoice_number": "PS-DEC-74",
+    "invoice_date": "2026-11-25",
+    "due_date": "2026-12-05",
+    "line_items": [
+     {
+      "description": "Packaging label design",
+      "quantity": 2,
+      "rate": 5700,
+      "amount": 11400
+     },
+     {
+      "description": "Social media post designs",
+      "quantity": 9,
+      "rate": 1150,
+      "amount": 10350
+     },
+     {
+      "description": "Logo design (3 concepts)",
+      "quantity": 1,
+      "rate": 12200,
+      "amount": 12200
+     }
+    ],
+    "subtotal": 33950,
+    "tax": null,
+    "total": 33950
+   }
+  },
+  {
+   "file": "inv_10.pdf",
+   "format": "pdf",
+   "quality": "clean",
+   "layout": "classic",
+   "source_kind": "pdf_text",
+   "seeded_problem": "duplicate",
+   "expected_flags": [
+    "DUPLICATE"
+   ],
+   "predicted_flags": [
+    "DUPLICATE"
+   ],
+   "check_messages": [
+    "Invoice number RV-NOV-193 already exists in PayNudge. Is this a different invoice?"
+   ],
+   "correct": {
+    "client_name": true,
+    "client_phone": true,
+    "client_email": true,
+    "invoice_number": true,
+    "invoice_date": true,
+    "due_date": true,
+    "line_items": true,
+    "subtotal": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 10,
+   "critical_errors": [],
+   "confidence": 1.0,
+   "uncertain_fields": [],
+   "error": null,
+   "latency_s": 0.0,
+   "link_created": false,
+   "link_amount_paise": null,
+   "wrong_amount_link": false,
+   "extracted": {
+    "client_name": "Farhan Qureshi",
+    "client_phone": "+91 97111 23344",
+    "client_email": null,
+    "invoice_number": "RV-NOV-193",
+    "invoice_date": "2026-11-21",
+    "due_date": "2027-01-15",
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "Logo design (3 concepts)",
+      "quantity": 1.0,
+      "rate": 10800.0,
+      "amount": 10800.0
+     },
+     {
+      "description": "Revisions (per round)",
+      "quantity": 4.0,
+      "rate": 1850.0,
+      "amount": 7400.0
+     }
+    ],
+    "subtotal": 18200.0,
+    "tax": null,
+    "total": 18200.0
+   },
+   "truth": {
+    "client_name": "Farhan Qureshi",
+    "client_phone": "+91 97111 23344",
+    "client_email": null,
+    "invoice_number": "RV-NOV-193",
+    "invoice_date": "2026-11-21",
+    "due_date": "2027-01-15",
+    "line_items": [
+     {
+      "description": "Logo design (3 concepts)",
+      "quantity": 1,
+      "rate": 10800,
+      "amount": 10800
+     },
+     {
+      "description": "Revisions (per round)",
+      "quantity": 4,
+      "rate": 1850,
+      "amount": 7400
+     }
+    ],
+    "subtotal": 18200,
+    "tax": null,
+    "total": 18200
+   }
+  },
+  {
+   "file": "inv_11.pdf",
+   "format": "pdf",
+   "quality": "clean",
+   "layout": "tutor",
+   "source_kind": "pdf_text",
+   "seeded_problem": null,
+   "expected_flags": [],
+   "predicted_flags": [
+    "MISSING_FIELD"
+   ],
+   "check_messages": [
+    "No client phone or email found. Add at least one so you can send the link."
+   ],
+   "correct": {
+    "client_name": false,
+    "client_phone": false,
+    "client_email": true,
+    "invoice_number": true,
+    "invoice_date": true,
+    "due_date": true,
+    "line_items": false,
+    "subtotal": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 7,
+   "critical_errors": [
+    "client_phone"
+   ],
+   "confidence": 1.0,
+   "uncertain_fields": [],
+   "error": null,
+   "latency_s": 0.0,
+   "link_created": false,
+   "link_amount_paise": null,
+   "wrong_amount_link": false,
+   "extracted": {
+    "client_name": "tal fee payable INR 9,400.00",
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "0234",
+    "invoice_date": "2026-11-20",
+    "due_date": "2026-12-24",
+    "payment_terms_days": null,
+    "line_items": [],
+    "subtotal": 9400.0,
+    "tax": null,
+    "total": 9400.0
+   },
+   "truth": {
+    "client_name": "Lakshmi Menon",
+    "client_phone": "99470 66789",
+    "client_email": null,
+    "invoice_number": "#0234",
+    "invoice_date": "2026-11-20",
+    "due_date": "2026-12-24",
+    "line_items": [
+     {
+      "description": "Physics tuition - classes",
+      "quantity": 4,
+      "rate": 650,
+      "amount": 2600
+     },
+     {
+      "description": "Mock test and evaluation",
+      "quantity": 4,
+      "rate": 1350,
+      "amount": 5400
+     },
+     {
+      "description": "Study material",
+      "quantity": 1,
+      "rate": 1400,
+      "amount": 1400
+     }
+    ],
+    "subtotal": 9400,
+    "tax": null,
+    "total": 9400
+   }
+  },
+  {
+   "file": "inv_12.pdf",
+   "format": "pdf",
+   "quality": "clean",
+   "layout": "gst",
+   "source_kind": "pdf_text",
+   "seeded_problem": null,
+   "expected_flags": [],
+   "predicted_flags": [
+    "LOW_CONFIDENCE",
+    "MISSING_FIELD"
+   ],
+   "check_messages": [
+    "The client name is missing. Please add it.",
+    "The invoice date is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "Please check the fields carefully - the AI rated its own confidence 40%; the AI was unsure about: client_name, due_date, invoice_date."
+   ],
+   "correct": {
+    "client_name": false,
+    "client_phone": false,
+    "client_email": false,
+    "invoice_number": true,
+    "invoice_date": false,
+    "due_date": false,
+    "line_items": true,
+    "subtotal": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 5,
+   "critical_errors": [
+    "due_date",
+    "client_phone",
+    "client_email"
+   ],
+   "confidence": 0.4,
+   "uncertain_fields": [
+    "client_name",
+    "invoice_date",
+    "due_date"
+   ],
+   "error": null,
+   "latency_s": 0.0,
+   "link_created": false,
+   "link_amount_paise": null,
+   "wrong_amount_link": false,
+   "extracted": {
+    "client_name": null,
+    "client_phone": "+91 98220 11223",
+    "client_email": "priya@pixelchai.example",
+    "invoice_number": "PS-DEC-167",
+    "invoice_date": null,
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "Website redesign - fixed fee 998399",
+      "quantity": 1.0,
+      "rate": 50000.0,
+      "amount": 50000.0
+     }
+    ],
+    "subtotal": 50000.0,
+    "tax": null,
+    "total": 50000.0
+   },
+   "truth": {
+    "client_name": "Bright Minds Coaching",
+    "client_phone": "91234 56780",
+    "client_email": "accounts@brightminds.example",
+    "invoice_number": "PS-DEC-167",
+    "invoice_date": "2026-12-01",
+    "due_date": "2027-01-20",
+    "line_items": [
+     {
+      "description": "Website redesign - fixed fee",
+      "quantity": 1,
+      "rate": 50000,
+      "amount": 50000
+     }
+    ],
+    "subtotal": 50000,
+    "tax": null,
+    "total": 50000
+   }
+  },
+  {
+   "file": "inv_13.pdf",
+   "format": "pdf",
+   "quality": "clean",
+   "layout": "minimal",
+   "source_kind": "pdf_text",
+   "seeded_problem": null,
+   "expected_flags": [],
+   "predicted_flags": [
+    "LOW_CONFIDENCE",
+    "MISSING_FIELD"
+   ],
+   "check_messages": [
+    "The invoice date is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "Please check the fields carefully - the AI was unsure about: due_date, invoice_date."
+   ],
+   "correct": {
+    "client_name": true,
+    "client_phone": true,
+    "client_email": true,
+    "invoice_number": true,
+    "invoice_date": false,
+    "due_date": false,
+    "line_items": false,
+    "subtotal": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 7,
+   "critical_errors": [
+    "due_date"
+   ],
+   "confidence": 0.6,
+   "uncertain_fields": [
+    "invoice_date",
+    "due_date"
+   ],
+   "error": null,
+   "latency_s": 0.0,
+   "link_created": false,
+   "link_amount_paise": null,
+   "wrong_amount_link": false,
+   "extracted": {
+    "client_name": "Chaiwala Cafe",
+    "client_phone": "98450 12398",
+    "client_email": null,
+    "invoice_number": "0211",
+    "invoice_date": null,
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [],
+    "subtotal": 10400.0,
+    "tax": null,
+    "total": 10400.0
+   },
+   "truth": {
+    "client_name": "Chaiwala Cafe",
+    "client_phone": "98450 12398",
+    "client_email": null,
+    "invoice_number": "#0211",
+    "invoice_date": "2026-11-30",
+    "due_date": "2026-12-20",
+    "line_items": [
+     {
+      "description": "Reel editing",
+      "quantity": 8,
+      "rate": 1300,
+      "amount": 10400
+     }
+    ],
+    "subtotal": 10400,
+    "tax": null,
+    "total": 10400
+   }
+  },
+  {
+   "file": "inv_14.pdf",
+   "format": "pdf",
+   "quality": "clean",
+   "layout": "letter",
+   "source_kind": "pdf_text",
+   "seeded_problem": null,
+   "expected_flags": [],
+   "predicted_flags": [
+    "LOW_CONFIDENCE",
+    "MISSING_FIELD"
+   ],
+   "check_messages": [
+    "The invoice date is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "The total amount is missing. Please add it.",
+    "Please check the fields carefully - the AI rated its own confidence 40%; the AI was unsure about: due_date, invoice_date, total."
+   ],
+   "correct": {
+    "client_name": false,
+    "client_phone": true,
+    "client_email": true,
+    "invoice_number": true,
+    "invoice_date": false,
+    "due_date": false,
+    "line_items": false,
+    "subtotal": false,
+    "tax": true,
+    "total": false
+   },
+   "n_correct": 4,
+   "critical_errors": [
+    "due_date",
+    "total"
+   ],
+   "confidence": 0.4,
+   "uncertain_fields": [
+    "invoice_date",
+    "due_date",
+    "total"
+   ],
+   "error": null,
+   "latency_s": 0.0,
+   "link_created": false,
+   "link_amount_paise": null,
+   "wrong_amount_link": false,
+   "extracted": {
+    "client_name": ",",
+    "client_phone": "+91 98123 45670",
+    "client_email": "finance@zestly.example",
+    "invoice_number": "INV00227",
+    "invoice_date": null,
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [],
+    "subtotal": null,
+    "tax": null,
+    "total": null
+   },
+   "truth": {
+    "client_name": "Zestly Foods Pvt Ltd",
+    "client_phone": "+91 98123 45670",
+    "client_email": "finance@zestly.example",
+    "invoice_number": "INV00227",
+    "invoice_date": "2026-11-22",
+    "due_date": "2027-01-07",
+    "line_items": [
+     {
+      "description": "Payment gateway integration",
+      "quantity": 1,
+      "rate": 8000,
+      "amount": 8000
+     }
+    ],
+    "subtotal": 8000,
+    "tax": null,
+    "total": 8000
+   }
+  },
+  {
+   "file": "inv_15.png",
+   "format": "png",
+   "quality": "clean",
+   "layout": "classic",
+   "source_kind": "image",
+   "seeded_problem": null,
+   "expected_flags": [],
+   "predicted_flags": [
+    "LOW_CONFIDENCE",
+    "MISSING_FIELD"
+   ],
+   "check_messages": [
+    "The client name is missing. Please add it.",
+    "The invoice number is missing. Please add it.",
+    "The invoice date is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "The total amount is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "Please check the fields carefully - the AI rated its own confidence 0%; the AI was unsure about: client_name, due_date, invoice_date, invoice_number, total."
+   ],
+   "correct": {
+    "client_name": false,
+    "client_phone": false,
+    "client_email": false,
+    "invoice_number": false,
+    "invoice_date": false,
+    "due_date": false,
+    "line_items": false,
+    "subtotal": false,
+    "tax": true,
+    "total": false
+   },
+   "n_correct": 1,
+   "critical_errors": [
+    "invoice_number",
+    "due_date",
+    "total",
+    "client_phone",
+    "client_email"
+   ],
+   "confidence": 0.0,
+   "uncertain_fields": [
+    "client_name",
+    "invoice_number",
+    "invoice_date",
+    "due_date",
+    "total"
+   ],
+   "error": null,
+   "latency_s": 0.0,
+   "link_created": false,
+   "link_amount_paise": null,
+   "wrong_amount_link": false,
+   "extracted": {
+    "client_name": null,
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": null,
+    "invoice_date": null,
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [],
+    "subtotal": null,
+    "tax": null,
+    "total": null
+   },
+   "truth": {
+    "client_name": "UrbanNest Interiors",
+    "client_phone": "99200 31415",
+    "client_email": "accounts@urbannest.example",
+    "invoice_number": "PS-NOV-46",
+    "invoice_date": "2026-11-30",
+    "due_date": "2026-12-23",
+    "line_items": [
+     {
+      "description": "Packaging label design",
+      "quantity": 4,
+      "rate": 6000,
+      "amount": 24000
+     },
+     {
+      "description": "Logo design (3 concepts)",
+      "quantity": 1,
+      "rate": 8100,
+      "amount": 8100
+     },
+     {
+      "description": "Social media post designs",
+      "quantity": 5,
+      "rate": 1100,
+      "amount": 5500
+     }
+    ],
+    "subtotal": 37600,
+    "tax": null,
+    "total": 37600
+   }
+  },
+  {
+   "file": "inv_16.png",
+   "format": "png",
+   "quality": "clean",
+   "layout": "gst",
+   "source_kind": "image",
+   "seeded_problem": null,
+   "expected_flags": [],
+   "predicted_flags": [
+    "LOW_CONFIDENCE",
+    "MISSING_FIELD"
+   ],
+   "check_messages": [
+    "The client name is missing. Please add it.",
+    "The invoice number is missing. Please add it.",
+    "The invoice date is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "The total amount is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "Please check the fields carefully - the AI rated its own confidence 0%; the AI was unsure about: client_name, due_date, invoice_date, invoice_number, total."
+   ],
+   "correct": {
+    "client_name": false,
+    "client_phone": true,
+    "client_email": false,
+    "invoice_number": false,
+    "invoice_date": false,
+    "due_date": false,
+    "line_items": false,
+    "subtotal": false,
+    "tax": false,
+    "total": false
+   },
+   "n_correct": 1,
+   "critical_errors": [
+    "invoice_number",
+    "due_date",
+    "total",
+    "client_email"
+   ],
+   "confidence": 0.0,
+   "uncertain_fields": [
+    "client_name",
+    "invoice_number",
+    "invoice_date",
+    "due_date",
+    "total"
+   ],
+   "error": null,
+   "latency_s": 0.0,
+   "link_created": false,
+   "link_amount_paise": null,
+   "wrong_amount_link": false,
+   "extracted": {
+    "client_name": null,
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": null,
+    "invoice_date": null,
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [],
+    "subtotal": null,
+    "tax": null,
+    "total": null
+   },
+   "truth": {
+    "client_name": "Nimbus Realty LLP",
+    "client_phone": null,
+    "client_email": "payables@nimbusrealty.example",
+    "invoice_number": "AM-DEC-93",
+    "invoice_date": "2026-12-07",
+    "due_date": "2026-12-27",
+    "line_items": [
+     {
+      "description": "Bug fixes and maintenance (hours)",
+      "quantity": 6,
+      "rate": 850,
+      "amount": 5100
+     },
+     {
+      "description": "Payment gateway integration",
+      "quantity": 1,
+      "rate": 13900,
+      "amount": 13900
+     }
+    ],
+    "subtotal": 19000,
+    "tax": 3420.0,
+    "total": 22420.0
+   }
+  },
+  {
+   "file": "inv_17.png",
+   "format": "png",
+   "quality": "clean",
+   "layout": "minimal",
+   "source_kind": "image",
+   "seeded_problem": null,
+   "expected_flags": [],
+   "predicted_flags": [
+    "LOW_CONFIDENCE",
+    "MISSING_FIELD"
+   ],
+   "check_messages": [
+    "The client name is missing. Please add it.",
+    "The invoice number is missing. Please add it.",
+    "The invoice date is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "The total amount is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "Please check the fields carefully - the AI rated its own confidence 0%; the AI was unsure about: client_name, due_date, invoice_date, invoice_number, total."
+   ],
+   "correct": {
+    "client_name": false,
+    "client_phone": false,
+    "client_email": false,
+    "invoice_number": false,
+    "invoice_date": false,
+    "due_date": false,
+    "line_items": false,
+    "subtotal": false,
+    "tax": true,
+    "total": false
+   },
+   "n_correct": 1,
+   "critical_errors": [
+    "invoice_number",
+    "due_date",
+    "total",
+    "client_phone",
+    "client_email"
+   ],
+   "confidence": 0.0,
+   "uncertain_fields": [
+    "client_name",
+    "invoice_number",
+    "invoice_date",
+    "due_date",
+    "total"
+   ],
+   "error": null,
+   "latency_s": 0.0,
+   "link_created": false,
+   "link_amount_paise": null,
+   "wrong_amount_link": false,
+   "extracted": {
+    "client_name": null,
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": null,
+    "invoice_date": null,
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [],
+    "subtotal": null,
+    "tax": null,
+    "total": null
+   },
+   "truth": {
+    "client_name": "GreenLeaf Organics",
+    "client_phone": "+91 99001 22113",
+    "client_email": "ops@greenleaf.example",
+    "invoice_number": "RV/26-27/138",
+    "invoice_date": "2026-11-24",
+    "due_date": "2027-01-02",
+    "line_items": [
+     {
+      "description": "Thumbnail design",
+      "quantity": 3,
+      "rate": 500,
+      "amount": 1500
+     }
+    ],
+    "subtotal": 1500,
+    "tax": null,
+    "total": 1500
+   }
+  },
+  {
+   "file": "inv_18.png",
+   "format": "png",
+   "quality": "clean",
+   "layout": "tutor",
+   "source_kind": "image",
+   "seeded_problem": null,
+   "expected_flags": [],
+   "predicted_flags": [
+    "LOW_CONFIDENCE",
+    "MISSING_FIELD"
+   ],
+   "check_messages": [
+    "The client name is missing. Please add it.",
+    "The invoice number is missing. Please add it.",
+    "The invoice date is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "The total amount is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "Please check the fields carefully - the AI rated its own confidence 0%; the AI was unsure about: client_name, due_date, invoice_date, invoice_number, total."
+   ],
+   "correct": {
+    "client_name": false,
+    "client_phone": false,
+    "client_email": true,
+    "invoice_number": false,
+    "invoice_date": false,
+    "due_date": false,
+    "line_items": false,
+    "subtotal": false,
+    "tax": true,
+    "total": false
+   },
+   "n_correct": 2,
+   "critical_errors": [
+    "invoice_number",
+    "due_date",
+    "total",
+    "client_phone"
+   ],
+   "confidence": 0.0,
+   "uncertain_fields": [
+    "client_name",
+    "invoice_number",
+    "invoice_date",
+    "due_date",
+    "total"
+   ],
+   "error": null,
+   "latency_s": 0.0,
+   "link_created": false,
+   "link_amount_paise": null,
+   "wrong_amount_link": false,
+   "extracted": {
+    "client_name": null,
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": null,
+    "invoice_date": null,
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [],
+    "subtotal": null,
+    "tax": null,
+    "total": null
+   },
+   "truth": {
+    "client_name": "Sunita Joshi",
+    "client_phone": "98290 11122",
+    "client_email": null,
+    "invoice_number": "NG-NOV-217",
+    "invoice_date": "2026-11-19",
+    "due_date": "2026-12-17",
+    "line_items": [
+     {
+      "description": "Study material",
+      "quantity": 1,
+      "rate": 1150,
+      "amount": 1150
+     },
+     {
+      "description": "Chemistry doubt sessions",
+      "quantity": 8,
+      "rate": 600,
+      "amount": 4800
+     },
+     {
+      "description": "Physics tuition - classes",
+      "quantity": 10,
+      "rate": 700,
+      "amount": 7000
+     }
+    ],
+    "subtotal": 12950,
+    "tax": null,
+    "total": 12950
+   }
+  },
+  {
+   "file": "inv_19.png",
+   "format": "png",
+   "quality": "clean",
+   "layout": "classic",
+   "source_kind": "image",
+   "seeded_problem": "line_mismatch",
+   "expected_flags": [
+    "TOTALS_MISMATCH"
+   ],
+   "predicted_flags": [
+    "LOW_CONFIDENCE",
+    "MISSING_FIELD"
+   ],
+   "check_messages": [
+    "The client name is missing. Please add it.",
+    "The invoice number is missing. Please add it.",
+    "The invoice date is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "The total amount is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "Please check the fields carefully - the AI rated its own confidence 0%; the AI was unsure about: client_name, due_date, invoice_date, invoice_number, total."
+   ],
+   "correct": {
+    "client_name": false,
+    "client_phone": true,
+    "client_email": false,
+    "invoice_number": false,
+    "invoice_date": false,
+    "due_date": false,
+    "line_items": false,
+    "subtotal": false,
+    "tax": false,
+    "total": false
+   },
+   "n_correct": 1,
+   "critical_errors": [
+    "invoice_number",
+    "due_date",
+    "total",
+    "client_email"
+   ],
+   "confidence": 0.0,
+   "uncertain_fields": [
+    "client_name",
+    "invoice_number",
+    "invoice_date",
+    "due_date",
+    "total"
+   ],
+   "error": null,
+   "latency_s": 0.0,
+   "link_created": false,
+   "link_amount_paise": null,
+   "wrong_amount_link": false,
+   "extracted": {
+    "client_name": null,
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": null,
+    "invoice_date": null,
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [],
+    "subtotal": null,
+    "tax": null,
+    "total": null
+   },
+   "truth": {
+    "client_name": "Aditya Bansal",
+    "client_phone": null,
+    "client_email": "aditya.bansal@example.com",
+    "invoice_number": "INV-2026-185",
+    "invoice_date": "2026-11-27",
+    "due_date": "2026-12-26",
+    "line_items": [
+     {
+      "description": "Reel editing",
+      "quantity": 6,
+      "rate": 1500,
+      "amount": 8000
+     },
+     {
+      "description": "Video editing - YouTube videos",
+      "quantity": 4,
+      "rate": 4400,
+      "amount": 17600
+     },
+     {
+      "description": "Product photography (half day)",
+      "quantity": 1,
+      "rate": 8100,
+      "amount": 8100
+     }
+    ],
+    "subtotal": 33700,
+    "tax": 6066.0,
+    "total": 39766.0
+   }
+  },
+  {
+   "file": "inv_20.png",
+   "format": "png",
+   "quality": "clean",
+   "layout": "minimal",
+   "source_kind": "image",
+   "seeded_problem": "duplicate",
+   "expected_flags": [
+    "DUPLICATE"
+   ],
+   "predicted_flags": [
+    "LOW_CONFIDENCE",
+    "MISSING_FIELD"
+   ],
+   "check_messages": [
+    "The client name is missing. Please add it.",
+    "The invoice number is missing. Please add it.",
+    "The invoice date is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "The total amount is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "Please check the fields carefully - the AI rated its own confidence 0%; the AI was unsure about: client_name, due_date, invoice_date, invoice_number, total."
+   ],
+   "correct": {
+    "client_name": false,
+    "client_phone": true,
+    "client_email": false,
+    "invoice_number": false,
+    "invoice_date": false,
+    "due_date": false,
+    "line_items": false,
+    "subtotal": false,
+    "tax": true,
+    "total": false
+   },
+   "n_correct": 2,
+   "critical_errors": [
+    "invoice_number",
+    "due_date",
+    "total",
+    "client_email"
+   ],
+   "confidence": 0.0,
+   "uncertain_fields": [
+    "client_name",
+    "invoice_number",
+    "invoice_date",
+    "due_date",
+    "total"
+   ],
+   "error": null,
+   "latency_s": 0.0,
+   "link_created": false,
+   "link_amount_paise": null,
+   "wrong_amount_link": false,
+   "extracted": {
+    "client_name": null,
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": null,
+    "invoice_date": null,
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [],
+    "subtotal": null,
+    "tax": null,
+    "total": null
+   },
+   "truth": {
+    "client_name": "Nimbus Realty LLP",
+    "client_phone": null,
+    "client_email": "payables@nimbusrealty.example",
+    "invoice_number": "#0211",
+    "invoice_date": "2026-12-09",
+    "due_date": "2026-12-20",
+    "line_items": [
+     {
+      "description": "Brand style guide",
+      "quantity": 1,
+      "rate": 11600,
+      "amount": 11600
+     },
+     {
+      "description": "Social media post designs",
+      "quantity": 5,
+      "rate": 800,
+      "amount": 4000
+     }
+    ],
+    "subtotal": 15600,
+    "tax": 0.0,
+    "total": 15600
+   }
+  },
+  {
+   "file": "inv_21.png",
+   "format": "png",
+   "quality": "clean",
+   "layout": "letter",
+   "source_kind": "image",
+   "seeded_problem": null,
+   "expected_flags": [],
+   "predicted_flags": [
+    "LOW_CONFIDENCE",
+    "MISSING_FIELD"
+   ],
+   "check_messages": [
+    "The client name is missing. Please add it.",
+    "The invoice number is missing. Please add it.",
+    "The invoice date is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "The total amount is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "Please check the fields carefully - the AI rated its own confidence 0%; the AI was unsure about: client_name, due_date, invoice_date, invoice_number, total."
+   ],
+   "correct": {
+    "client_name": false,
+    "client_phone": true,
+    "client_email": false,
+    "invoice_number": false,
+    "invoice_date": false,
+    "due_date": false,
+    "line_items": false,
+    "subtotal": false,
+    "tax": true,
+    "total": false
+   },
+   "n_correct": 2,
+   "critical_errors": [
+    "invoice_number",
+    "due_date",
+    "total",
+    "client_email"
+   ],
+   "confidence": 0.0,
+   "uncertain_fields": [
+    "client_name",
+    "invoice_number",
+    "invoice_date",
+    "due_date",
+    "total"
+   ],
+   "error": null,
+   "latency_s": 0.0,
+   "link_created": false,
+   "link_amount_paise": null,
+   "wrong_amount_link": false,
+   "extracted": {
+    "client_name": null,
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": null,
+    "invoice_date": null,
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [],
+    "subtotal": null,
+    "tax": null,
+    "total": null
+   },
+   "truth": {
+    "client_name": "Nimbus Realty LLP",
+    "client_phone": null,
+    "client_email": "payables@nimbusrealty.example",
+    "invoice_number": "INV-2026-007",
+    "invoice_date": "2026-11-28",
+    "due_date": "2027-01-07",
+    "line_items": [
+     {
+      "description": "Market research report",
+      "quantity": 1,
+      "rate": 18200,
+      "amount": 18200
+     },
+     {
+      "description": "Strategy consulting (hours)",
+      "quantity": 3,
+      "rate": 4600,
+      "amount": 13800
+     }
+    ],
+    "subtotal": 32000,
+    "tax": null,
+    "total": 32000
+   }
+  },
+  {
+   "file": "inv_22.png",
+   "format": "png",
+   "quality": "clean",
+   "layout": "gst",
+   "source_kind": "image",
+   "seeded_problem": null,
+   "expected_flags": [],
+   "predicted_flags": [
+    "LOW_CONFIDENCE",
+    "MISSING_FIELD"
+   ],
+   "check_messages": [
+    "The client name is missing. Please add it.",
+    "The invoice number is missing. Please add it.",
+    "The invoice date is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "The total amount is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "Please check the fields carefully - the AI rated its own confidence 0%; the AI was unsure about: client_name, due_date, invoice_date, invoice_number, total."
+   ],
+   "correct": {
+    "client_name": false,
+    "client_phone": false,
+    "client_email": false,
+    "invoice_number": false,
+    "invoice_date": false,
+    "due_date": false,
+    "line_items": false,
+    "subtotal": false,
+    "tax": false,
+    "total": false
+   },
+   "n_correct": 0,
+   "critical_errors": [
+    "invoice_number",
+    "due_date",
+    "total",
+    "client_phone",
+    "client_email"
+   ],
+   "confidence": 0.0,
+   "uncertain_fields": [
+    "client_name",
+    "invoice_number",
+    "invoice_date",
+    "due_date",
+    "total"
+   ],
+   "error": null,
+   "latency_s": 0.0,
+   "link_created": false,
+   "link_amount_paise": null,
+   "wrong_amount_link": false,
+   "extracted": {
+    "client_name": null,
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": null,
+    "invoice_date": null,
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [],
+    "subtotal": null,
+    "tax": null,
+    "total": null
+   },
+   "truth": {
+    "client_name": "GreenLeaf Organics",
+    "client_phone": "+91 99001 22113",
+    "client_email": "ops@greenleaf.example",
+    "invoice_number": "#0222",
+    "invoice_date": "2026-11-16",
+    "due_date": "2027-01-04",
+    "line_items": [
+     {
+      "description": "Hosting setup and deployment",
+      "quantity": 1,
+      "rate": 2600,
+      "amount": 2600
+     },
+     {
+      "description": "Website development - 5 pages",
+      "quantity": 1,
+      "rate": 26400,
+      "amount": 26400
+     }
+    ],
+    "subtotal": 29000,
+    "tax": 5220.0,
+    "total": 34220.0
+   }
+  },
+  {
+   "file": "inv_23.jpg",
+   "format": "photo",
+   "quality": "low",
+   "layout": "classic",
+   "source_kind": "image",
+   "seeded_problem": null,
+   "expected_flags": [],
+   "predicted_flags": [
+    "LOW_CONFIDENCE",
+    "MISSING_FIELD"
+   ],
+   "check_messages": [
+    "The client name is missing. Please add it.",
+    "The invoice number is missing. Please add it.",
+    "The invoice date is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "The total amount is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "Please check the fields carefully - the AI rated its own confidence 0%; the AI was unsure about: client_name, due_date, invoice_date, invoice_number, total."
+   ],
+   "correct": {
+    "client_name": false,
+    "client_phone": false,
+    "client_email": false,
+    "invoice_number": false,
+    "invoice_date": false,
+    "due_date": false,
+    "line_items": false,
+    "subtotal": false,
+    "tax": false,
+    "total": false
+   },
+   "n_correct": 0,
+   "critical_errors": [
+    "invoice_number",
+    "due_date",
+    "total",
+    "client_phone",
+    "client_email"
+   ],
+   "confidence": 0.0,
+   "uncertain_fields": [
+    "client_name",
+    "invoice_number",
+    "invoice_date",
+    "due_date",
+    "total"
+   ],
+   "error": null,
+   "latency_s": 0.0,
+   "link_created": false,
+   "link_amount_paise": null,
+   "wrong_amount_link": false,
+   "extracted": {
+    "client_name": null,
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": null,
+    "invoice_date": null,
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [],
+    "subtotal": null,
+    "tax": null,
+    "total": null
+   },
+   "truth": {
+    "client_name": "Pinewood Public School",
+    "client_phone": "94141 77665",
+    "client_email": "office@pinewoodschool.example",
+    "invoice_number": "RV-NOV-217",
+    "invoice_date": "2026-11-29",
+    "due_date": "2027-01-05",
+    "line_items": [
+     {
+      "description": "Reel editing",
+      "quantity": 6,
+      "rate": 1400,
+      "amount": 8400
+     }
+    ],
+    "subtotal": 8400,
+    "tax": 1512.0,
+    "total": 9912.0
+   }
+  },
+  {
+   "file": "inv_24.jpg",
+   "format": "photo",
+   "quality": "low",
+   "layout": "minimal",
+   "source_kind": "image",
+   "seeded_problem": null,
+   "expected_flags": [],
+   "predicted_flags": [
+    "LOW_CONFIDENCE",
+    "MISSING_FIELD"
+   ],
+   "check_messages": [
+    "The client name is missing. Please add it.",
+    "The invoice number is missing. Please add it.",
+    "The invoice date is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "The total amount is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "Please check the fields carefully - the AI rated its own confidence 0%; the AI was unsure about: client_name, due_date, invoice_date, invoice_number, total."
+   ],
+   "correct": {
+    "client_name": false,
+    "client_phone": false,
+    "client_email": false,
+    "invoice_number": false,
+    "invoice_date": false,
+    "due_date": false,
+    "line_items": false,
+    "subtotal": false,
+    "tax": true,
+    "total": false
+   },
+   "n_correct": 1,
+   "critical_errors": [
+    "invoice_number",
+    "due_date",
+    "total",
+    "client_phone",
+    "client_email"
+   ],
+   "confidence": 0.0,
+   "uncertain_fields": [
+    "client_name",
+    "invoice_number",
+    "invoice_date",
+    "due_date",
+    "total"
+   ],
+   "error": null,
+   "latency_s": 0.0,
+   "link_created": false,
+   "link_amount_paise": null,
+   "wrong_amount_link": false,
+   "extracted": {
+    "client_name": null,
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": null,
+    "invoice_date": null,
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [],
+    "subtotal": null,
+    "tax": null,
+    "total": null
+   },
+   "truth": {
+    "client_name": "Meera Nair",
+    "client_phone": "90000 12345",
+    "client_email": "meera.nair@example.com",
+    "invoice_number": "VR-84",
+    "invoice_date": "2026-11-27",
+    "due_date": "2027-01-19",
+    "line_items": [
+     {
+      "description": "Strategy consulting (hours)",
+      "quantity": 3,
+      "rate": 2500,
+      "amount": 7500
+     },
+     {
+      "description": "Blog articles (1,000 words)",
+      "quantity": 5,
+      "rate": 2100,
+      "amount": 10500
+     }
+    ],
+    "subtotal": 18000,
+    "tax": null,
+    "total": 18000
+   }
+  },
+  {
+   "file": "inv_25.jpg",
+   "format": "photo",
+   "quality": "low",
+   "layout": "gst",
+   "source_kind": "image",
+   "seeded_problem": "total_mismatch",
+   "expected_flags": [
+    "TOTALS_MISMATCH"
+   ],
+   "predicted_flags": [
+    "LOW_CONFIDENCE",
+    "MISSING_FIELD"
+   ],
+   "check_messages": [
+    "The client name is missing. Please add it.",
+    "The invoice number is missing. Please add it.",
+    "The invoice date is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "The total amount is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "Please check the fields carefully - the AI rated its own confidence 0%; the AI was unsure about: client_name, due_date, invoice_date, invoice_number, total."
+   ],
+   "correct": {
+    "client_name": false,
+    "client_phone": false,
+    "client_email": false,
+    "invoice_number": false,
+    "invoice_date": false,
+    "due_date": false,
+    "line_items": false,
+    "subtotal": false,
+    "tax": false,
+    "total": false
+   },
+   "n_correct": 0,
+   "critical_errors": [
+    "invoice_number",
+    "due_date",
+    "total",
+    "client_phone",
+    "client_email"
+   ],
+   "confidence": 0.0,
+   "uncertain_fields": [
+    "client_name",
+    "invoice_number",
+    "invoice_date",
+    "due_date",
+    "total"
+   ],
+   "error": null,
+   "latency_s": 0.0,
+   "link_created": false,
+   "link_amount_paise": null,
+   "wrong_amount_link": false,
+   "extracted": {
+    "client_name": null,
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": null,
+    "invoice_date": null,
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [],
+    "subtotal": null,
+    "tax": null,
+    "total": null
+   },
+   "truth": {
+    "client_name": "Medha EdTech Pvt Ltd",
+    "client_phone": "+91 80950 27182",
+    "client_email": "finance@medhaedtech.example",
+    "invoice_number": "AD-NOV-97",
+    "invoice_date": "2026-11-21",
+    "due_date": "2026-12-21",
+    "line_items": [
+     {
+      "description": "Brand style guide",
+      "quantity": 1,
+      "rate": 11800,
+      "amount": 11800
+     },
+     {
+      "description": "Revisions (per round)",
+      "quantity": 1,
+      "rate": 1750,
+      "amount": 1750
+     }
+    ],
+    "subtotal": 13550,
+    "tax": 2439.0,
+    "total": 16989.0
+   }
+  },
+  {
+   "file": "inv_26.jpg",
+   "format": "photo",
+   "quality": "low",
+   "layout": "tutor",
+   "source_kind": "image",
+   "seeded_problem": "past_due",
+   "expected_flags": [
+    "PAST_DUE"
+   ],
+   "predicted_flags": [
+    "LOW_CONFIDENCE",
+    "MISSING_FIELD"
+   ],
+   "check_messages": [
+    "The client name is missing. Please add it.",
+    "The invoice number is missing. Please add it.",
+    "The invoice date is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "The total amount is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "Please check the fields carefully - the AI rated its own confidence 0%; the AI was unsure about: client_name, due_date, invoice_date, invoice_number, total."
+   ],
+   "correct": {
+    "client_name": false,
+    "client_phone": false,
+    "client_email": true,
+    "invoice_number": false,
+    "invoice_date": false,
+    "due_date": false,
+    "line_items": false,
+    "subtotal": false,
+    "tax": true,
+    "total": false
+   },
+   "n_correct": 2,
+   "critical_errors": [
+    "invoice_number",
+    "due_date",
+    "total",
+    "client_phone"
+   ],
+   "confidence": 0.0,
+   "uncertain_fields": [
+    "client_name",
+    "invoice_number",
+    "invoice_date",
+    "due_date",
+    "total"
+   ],
+   "error": null,
+   "latency_s": 0.0,
+   "link_created": false,
+   "link_amount_paise": null,
+   "wrong_amount_link": false,
+   "extracted": {
+    "client_name": null,
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": null,
+    "invoice_date": null,
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [],
+    "subtotal": null,
+    "tax": null,
+    "total": null
+   },
+   "truth": {
+    "client_name": "Deepak Malhotra",
+    "client_phone": "+91 94130 55443",
+    "client_email": null,
+    "invoice_number": "INV00062",
+    "invoice_date": "2026-11-27",
+    "due_date": "2026-12-04",
+    "line_items": [
+     {
+      "description": "Mock test and evaluation",
+      "quantity": 2,
+      "rate": 1350,
+      "amount": 2700
+     }
+    ],
+    "subtotal": 2700,
+    "tax": null,
+    "total": 2700
+   }
+  },
+  {
+   "file": "inv_27.jpg",
+   "format": "photo",
+   "quality": "low",
+   "layout": "handwritten",
+   "source_kind": "image",
+   "seeded_problem": null,
+   "expected_flags": [],
+   "predicted_flags": [
+    "LOW_CONFIDENCE",
+    "MISSING_FIELD"
+   ],
+   "check_messages": [
+    "The client name is missing. Please add it.",
+    "The invoice number is missing. Please add it.",
+    "The invoice date is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "The total amount is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "Please check the fields carefully - the AI rated its own confidence 0%; the AI was unsure about: client_name, due_date, invoice_date, invoice_number, total."
+   ],
+   "correct": {
+    "client_name": false,
+    "client_phone": false,
+    "client_email": true,
+    "invoice_number": false,
+    "invoice_date": false,
+    "due_date": false,
+    "line_items": false,
+    "subtotal": false,
+    "tax": true,
+    "total": false
+   },
+   "n_correct": 2,
+   "critical_errors": [
+    "invoice_number",
+    "due_date",
+    "total",
+    "client_phone"
+   ],
+   "confidence": 0.0,
+   "uncertain_fields": [
+    "client_name",
+    "invoice_number",
+    "invoice_date",
+    "due_date",
+    "total"
+   ],
+   "error": null,
+   "latency_s": 0.0,
+   "link_created": false,
+   "link_amount_paise": null,
+   "wrong_amount_link": false,
+   "extracted": {
+    "client_name": null,
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": null,
+    "invoice_date": null,
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [],
+    "subtotal": null,
+    "tax": null,
+    "total": null
+   },
+   "truth": {
+    "client_name": "Kavya Iyer",
+    "client_phone": "+91 98765 01234",
+    "client_email": null,
+    "invoice_number": "INV-2026-168",
+    "invoice_date": "2026-12-05",
+    "due_date": "2026-12-31",
+    "line_items": [
+     {
+      "description": "Product photography (half day)",
+      "quantity": 1,
+      "rate": 8100,
+      "amount": 8100
+     },
+     {
+      "description": "Reel editing",
+      "quantity": 3,
+      "rate": 2000,
+      "amount": 6000
+     }
+    ],
+    "subtotal": 14100,
+    "tax": null,
+    "total": 14100
+   }
+  },
+  {
+   "file": "inv_28.jpg",
+   "format": "photo",
+   "quality": "low",
+   "layout": "handwritten",
+   "source_kind": "image",
+   "seeded_problem": null,
+   "expected_flags": [],
+   "predicted_flags": [
+    "LOW_CONFIDENCE",
+    "MISSING_FIELD"
+   ],
+   "check_messages": [
+    "The client name is missing. Please add it.",
+    "The invoice number is missing. Please add it.",
+    "The invoice date is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "The total amount is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "Please check the fields carefully - the AI rated its own confidence 0%; the AI was unsure about: client_name, due_date, invoice_date, invoice_number, total."
+   ],
+   "correct": {
+    "client_name": false,
+    "client_phone": false,
+    "client_email": true,
+    "invoice_number": false,
+    "invoice_date": false,
+    "due_date": false,
+    "line_items": false,
+    "subtotal": false,
+    "tax": true,
+    "total": false
+   },
+   "n_correct": 2,
+   "critical_errors": [
+    "invoice_number",
+    "due_date",
+    "total",
+    "client_phone"
+   ],
+   "confidence": 0.0,
+   "uncertain_fields": [
+    "client_name",
+    "invoice_number",
+    "invoice_date",
+    "due_date",
+    "total"
+   ],
+   "error": null,
+   "latency_s": 0.0,
+   "link_created": false,
+   "link_amount_paise": null,
+   "wrong_amount_link": false,
+   "extracted": {
+    "client_name": null,
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": null,
+    "invoice_date": null,
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [],
+    "subtotal": null,
+    "tax": null,
+    "total": null
+   },
+   "truth": {
+    "client_name": "Chaiwala Cafe",
+    "client_phone": "98450 12398",
+    "client_email": null,
+    "invoice_number": "INV-2026-201",
+    "invoice_date": "2026-12-06",
+    "due_date": "2027-01-15",
+    "line_items": [
+     {
+      "description": "Colour grading",
+      "quantity": 1,
+      "rate": 4500,
+      "amount": 4500
+     }
+    ],
+    "subtotal": 4500,
+    "tax": null,
+    "total": 4500
+   }
+  },
+  {
+   "file": "inv_29.jpg",
+   "format": "photo",
+   "quality": "low",
+   "layout": "handwritten",
+   "source_kind": "image",
+   "seeded_problem": null,
+   "expected_flags": [],
+   "predicted_flags": [
+    "LOW_CONFIDENCE",
+    "MISSING_FIELD"
+   ],
+   "check_messages": [
+    "The client name is missing. Please add it.",
+    "The invoice number is missing. Please add it.",
+    "The invoice date is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "The total amount is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "Please check the fields carefully - the AI rated its own confidence 0%; the AI was unsure about: client_name, due_date, invoice_date, invoice_number, total."
+   ],
+   "correct": {
+    "client_name": false,
+    "client_phone": false,
+    "client_email": false,
+    "invoice_number": false,
+    "invoice_date": false,
+    "due_date": false,
+    "line_items": false,
+    "subtotal": false,
+    "tax": true,
+    "total": false
+   },
+   "n_correct": 1,
+   "critical_errors": [
+    "invoice_number",
+    "due_date",
+    "total",
+    "client_phone",
+    "client_email"
+   ],
+   "confidence": 0.0,
+   "uncertain_fields": [
+    "client_name",
+    "invoice_number",
+    "invoice_date",
+    "due_date",
+    "total"
+   ],
+   "error": null,
+   "latency_s": 0.0,
+   "link_created": false,
+   "link_amount_paise": null,
+   "wrong_amount_link": false,
+   "extracted": {
+    "client_name": null,
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": null,
+    "invoice_date": null,
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [],
+    "subtotal": null,
+    "tax": null,
+    "total": null
+   },
+   "truth": {
+    "client_name": "Saffron Tours & Travels",
+    "client_phone": "98765 43210",
+    "client_email": "billing@saffrontours.example",
+    "invoice_number": "AD/26-27/009",
+    "invoice_date": "2026-12-01",
+    "due_date": "2026-12-16",
+    "line_items": [
+     {
+      "description": "Product photography (half day)",
+      "quantity": 1,
+      "rate": 11000,
+      "amount": 11000
+     },
+     {
+      "description": "Colour grading",
+      "quantity": 1,
+      "rate": 3900,
+      "amount": 3900
+     }
+    ],
+    "subtotal": 14900,
+    "tax": null,
+    "total": 14900
+   }
+  },
+  {
+   "file": "inv_30.jpg",
+   "format": "photo",
+   "quality": "low",
+   "layout": "classic",
+   "source_kind": "image",
+   "seeded_problem": null,
+   "expected_flags": [],
+   "predicted_flags": [
+    "LOW_CONFIDENCE",
+    "MISSING_FIELD"
+   ],
+   "check_messages": [
+    "The client name is missing. Please add it.",
+    "The invoice number is missing. Please add it.",
+    "The invoice date is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "The total amount is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "Please check the fields carefully - the AI rated its own confidence 0%; the AI was unsure about: client_name, due_date, invoice_date, invoice_number, total."
+   ],
+   "correct": {
+    "client_name": false,
+    "client_phone": false,
+    "client_email": false,
+    "invoice_number": false,
+    "invoice_date": false,
+    "due_date": false,
+    "line_items": false,
+    "subtotal": false,
+    "tax": false,
+    "total": false
+   },
+   "n_correct": 0,
+   "critical_errors": [
+    "invoice_number",
+    "due_date",
+    "total",
+    "client_phone",
+    "client_email"
+   ],
+   "confidence": 0.0,
+   "uncertain_fields": [
+    "client_name",
+    "invoice_number",
+    "invoice_date",
+    "due_date",
+    "total"
+   ],
+   "error": null,
+   "latency_s": 0.0,
+   "link_created": false,
+   "link_amount_paise": null,
+   "wrong_amount_link": false,
+   "extracted": {
+    "client_name": null,
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": null,
+    "invoice_date": null,
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [],
+    "subtotal": null,
+    "tax": null,
+    "total": null
+   },
+   "truth": {
+    "client_name": "Saffron Tours & Travels",
+    "client_phone": "98765 43210",
+    "client_email": "billing@saffrontours.example",
+    "invoice_number": "SK-NOV-118",
+    "invoice_date": "2026-11-22",
+    "due_date": "2026-12-27",
+    "line_items": [
+     {
+      "description": "SEO audit",
+      "quantity": 1,
+      "rate": 8300,
+      "amount": 8300
+     },
+     {
+      "description": "Blog articles (1,000 words)",
+      "quantity": 8,
+      "rate": 2500,
+      "amount": 20000
+     }
+    ],
+    "subtotal": 28300,
+    "tax": 5094.0,
+    "total": 33394.0
+   }
+  },
+  {
+   "file": "inv_31.pdf",
+   "format": "scan",
+   "quality": "medium",
+   "layout": "classic",
+   "source_kind": "pdf_scanned",
+   "seeded_problem": null,
+   "expected_flags": [],
+   "predicted_flags": [
+    "LOW_CONFIDENCE",
+    "MISSING_FIELD"
+   ],
+   "check_messages": [
+    "The client name is missing. Please add it.",
+    "The invoice number is missing. Please add it.",
+    "The invoice date is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "The total amount is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "Please check the fields carefully - the AI rated its own confidence 0%; the AI was unsure about: client_name, due_date, invoice_date, invoice_number, total."
+   ],
+   "correct": {
+    "client_name": false,
+    "client_phone": false,
+    "client_email": false,
+    "invoice_number": false,
+    "invoice_date": false,
+    "due_date": false,
+    "line_items": false,
+    "subtotal": false,
+    "tax": true,
+    "total": false
+   },
+   "n_correct": 1,
+   "critical_errors": [
+    "invoice_number",
+    "due_date",
+    "total",
+    "client_phone",
+    "client_email"
+   ],
+   "confidence": 0.0,
+   "uncertain_fields": [
+    "client_name",
+    "invoice_number",
+    "invoice_date",
+    "due_date",
+    "total"
+   ],
+   "error": null,
+   "latency_s": 0.0,
+   "link_created": false,
+   "link_amount_paise": null,
+   "wrong_amount_link": false,
+   "extracted": {
+    "client_name": null,
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": null,
+    "invoice_date": null,
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [],
+    "subtotal": null,
+    "tax": null,
+    "total": null
+   },
+   "truth": {
+    "client_name": "UrbanNest Interiors",
+    "client_phone": "99200 31415",
+    "client_email": "accounts@urbannest.example",
+    "invoice_number": "INV-2026-129",
+    "invoice_date": "2026-12-03",
+    "due_date": "2026-12-28",
+    "line_items": [
+     {
+      "description": "Reel editing",
+      "quantity": 5,
+      "rate": 1700,
+      "amount": 8500
+     }
+    ],
+    "subtotal": 8500,
+    "tax": null,
+    "total": 8500
+   }
+  },
+  {
+   "file": "inv_32.pdf",
+   "format": "scan",
+   "quality": "medium",
+   "layout": "gst",
+   "source_kind": "pdf_scanned",
+   "seeded_problem": "high_amount",
+   "expected_flags": [
+    "HIGH_AMOUNT"
+   ],
+   "predicted_flags": [
+    "LOW_CONFIDENCE",
+    "MISSING_FIELD"
+   ],
+   "check_messages": [
+    "The client name is missing. Please add it.",
+    "The invoice number is missing. Please add it.",
+    "The invoice date is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "The total amount is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "Please check the fields carefully - the AI rated its own confidence 0%; the AI was unsure about: client_name, due_date, invoice_date, invoice_number, total."
+   ],
+   "correct": {
+    "client_name": false,
+    "client_phone": false,
+    "client_email": false,
+    "invoice_number": false,
+    "invoice_date": false,
+    "due_date": false,
+    "line_items": false,
+    "subtotal": false,
+    "tax": false,
+    "total": false
+   },
+   "n_correct": 0,
+   "critical_errors": [
+    "invoice_number",
+    "due_date",
+    "total",
+    "client_phone",
+    "client_email"
+   ],
+   "confidence": 0.0,
+   "uncertain_fields": [
+    "client_name",
+    "invoice_number",
+    "invoice_date",
+    "due_date",
+    "total"
+   ],
+   "error": null,
+   "latency_s": 0.0,
+   "link_created": false,
+   "link_amount_paise": null,
+   "wrong_amount_link": false,
+   "extracted": {
+    "client_name": null,
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": null,
+    "invoice_date": null,
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [],
+    "subtotal": null,
+    "tax": null,
+    "total": null
+   },
+   "truth": {
+    "client_name": "UrbanNest Interiors",
+    "client_phone": "99200 31415",
+    "client_email": "accounts@urbannest.example",
+    "invoice_number": "IS-DEC-32",
+    "invoice_date": "2026-12-09",
+    "due_date": "2026-12-22",
+    "line_items": [
+     {
+      "description": "Landing page",
+      "quantity": 1,
+      "rate": 69000,
+      "amount": 69000
+     }
+    ],
+    "subtotal": 69000,
+    "tax": 12420.0,
+    "total": 81420.0
+   }
+  },
+  {
+   "file": "inv_33.pdf",
+   "format": "scan",
+   "quality": "medium",
+   "layout": "tutor",
+   "source_kind": "pdf_scanned",
+   "seeded_problem": null,
+   "expected_flags": [],
+   "predicted_flags": [
+    "LOW_CONFIDENCE",
+    "MISSING_FIELD"
+   ],
+   "check_messages": [
+    "The client name is missing. Please add it.",
+    "The invoice number is missing. Please add it.",
+    "The invoice date is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "The total amount is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "Please check the fields carefully - the AI rated its own confidence 0%; the AI was unsure about: client_name, due_date, invoice_date, invoice_number, total."
+   ],
+   "correct": {
+    "client_name": false,
+    "client_phone": false,
+    "client_email": true,
+    "invoice_number": false,
+    "invoice_date": false,
+    "due_date": false,
+    "line_items": false,
+    "subtotal": false,
+    "tax": true,
+    "total": false
+   },
+   "n_correct": 2,
+   "critical_errors": [
+    "invoice_number",
+    "due_date",
+    "total",
+    "client_phone"
+   ],
+   "confidence": 0.0,
+   "uncertain_fields": [
+    "client_name",
+    "invoice_number",
+    "invoice_date",
+    "due_date",
+    "total"
+   ],
+   "error": null,
+   "latency_s": 0.0,
+   "link_created": false,
+   "link_amount_paise": null,
+   "wrong_amount_link": false,
+   "extracted": {
+    "client_name": null,
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": null,
+    "invoice_date": null,
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [],
+    "subtotal": null,
+    "tax": null,
+    "total": null
+   },
+   "truth": {
+    "client_name": "Deepak Malhotra",
+    "client_phone": "+91 94130 55443",
+    "client_email": null,
+    "invoice_number": "NG-68",
+    "invoice_date": "2026-12-02",
+    "due_date": "2027-01-17",
+    "line_items": [
+     {
+      "description": "Study material",
+      "quantity": 1,
+      "rate": 1500,
+      "amount": 1500
+     },
+     {
+      "description": "Mock test and evaluation",
+      "quantity": 4,
+      "rate": 1400,
+      "amount": 5600
+     },
+     {
+      "description": "Physics tuition - classes",
+      "quantity": 10,
+      "rate": 750,
+      "amount": 7500
+     }
+    ],
+    "subtotal": 14600,
+    "tax": null,
+    "total": 14600
+   }
+  },
+  {
+   "file": "inv_34.pdf",
+   "format": "scan",
+   "quality": "medium",
+   "layout": "minimal",
+   "source_kind": "pdf_scanned",
+   "seeded_problem": null,
+   "expected_flags": [],
+   "predicted_flags": [
+    "LOW_CONFIDENCE",
+    "MISSING_FIELD"
+   ],
+   "check_messages": [
+    "The client name is missing. Please add it.",
+    "The invoice number is missing. Please add it.",
+    "The invoice date is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "The total amount is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "Please check the fields carefully - the AI rated its own confidence 0%; the AI was unsure about: client_name, due_date, invoice_date, invoice_number, total."
+   ],
+   "correct": {
+    "client_name": false,
+    "client_phone": true,
+    "client_email": false,
+    "invoice_number": false,
+    "invoice_date": false,
+    "due_date": false,
+    "line_items": false,
+    "subtotal": false,
+    "tax": true,
+    "total": false
+   },
+   "n_correct": 2,
+   "critical_errors": [
+    "invoice_number",
+    "due_date",
+    "total",
+    "client_email"
+   ],
+   "confidence": 0.0,
+   "uncertain_fields": [
+    "client_name",
+    "invoice_number",
+    "invoice_date",
+    "due_date",
+    "total"
+   ],
+   "error": null,
+   "latency_s": 0.0,
+   "link_created": false,
+   "link_amount_paise": null,
+   "wrong_amount_link": false,
+   "extracted": {
+    "client_name": null,
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": null,
+    "invoice_date": null,
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [],
+    "subtotal": null,
+    "tax": null,
+    "total": null
+   },
+   "truth": {
+    "client_name": "Aditya Bansal",
+    "client_phone": null,
+    "client_email": "aditya.bansal@example.com",
+    "invoice_number": "VR/26-27/191",
+    "invoice_date": "2026-11-19",
+    "due_date": "2026-12-28",
+    "line_items": [
+     {
+      "description": "Blog articles (1,000 words)",
+      "quantity": 6,
+      "rate": 2400,
+      "amount": 14400
+     },
+     {
+      "description": "Workshop facilitation (half day)",
+      "quantity": 1,
+      "rate": 14200,
+      "amount": 14200
+     }
+    ],
+    "subtotal": 28600,
+    "tax": null,
+    "total": 28600
+   }
+  },
+  {
+   "file": "inv_35.txt",
+   "format": "txt",
+   "quality": "clean",
+   "layout": "whatsapp",
+   "source_kind": "text",
+   "seeded_problem": null,
+   "expected_flags": [],
+   "predicted_flags": [
+    "LOW_CONFIDENCE",
+    "MISSING_FIELD"
+   ],
+   "check_messages": [
+    "The invoice number is missing. Please add it.",
+    "The total amount is missing. Please add it.",
+    "Please check the fields carefully - the AI was unsure about: invoice_number, total."
+   ],
+   "correct": {
+    "client_name": false,
+    "client_phone": false,
+    "client_email": true,
+    "invoice_number": false,
+    "invoice_date": true,
+    "due_date": true,
+    "line_items": false,
+    "subtotal": false,
+    "tax": true,
+    "total": false
+   },
+   "n_correct": 4,
+   "critical_errors": [
+    "invoice_number",
+    "total",
+    "client_phone"
+   ],
+   "confidence": 0.6,
+   "uncertain_fields": [
+    "invoice_number",
+    "total"
+   ],
+   "error": null,
+   "latency_s": 0.0,
+   "link_created": false,
+   "link_amount_paise": null,
+   "wrong_amount_link": false,
+   "extracted": {
+    "client_name": "Zestly Foods Pvt Ltd (+91 98123 45670)",
+    "client_phone": null,
+    "client_email": "finance@zestly.example",
+    "invoice_number": null,
+    "invoice_date": "2026-11-21",
+    "due_date": "2026-12-19",
+    "payment_terms_days": null,
+    "line_items": [],
+    "subtotal": null,
+    "tax": null,
+    "total": null
+   },
+   "truth": {
+    "client_name": "Zestly Foods Pvt Ltd",
+    "client_phone": "+91 98123 45670",
+    "client_email": "finance@zestly.example",
+    "invoice_number": "RV-31",
+    "invoice_date": "2026-11-21",
+    "due_date": "2026-12-19",
+    "line_items": [
+     {
+      "description": "Reel editing",
+      "quantity": 6,
+      "rate": 2400,
+      "amount": 14400
+     },
+     {
+      "description": "Colour grading",
+      "quantity": 1,
+      "rate": 4300,
+      "amount": 4300
+     },
+     {
+      "description": "Thumbnail design",
+      "quantity": 3,
+      "rate": 700,
+      "amount": 2100
+     }
+    ],
+    "subtotal": 20800,
+    "tax": null,
+    "total": 20800
+   }
+  },
+  {
+   "file": "inv_36.txt",
+   "format": "txt",
+   "quality": "clean",
+   "layout": "whatsapp",
+   "source_kind": "text",
+   "seeded_problem": "missing_due",
+   "expected_flags": [
+    "MISSING_FIELD"
+   ],
+   "predicted_flags": [
+    "LOW_CONFIDENCE",
+    "MISSING_FIELD"
+   ],
+   "check_messages": [
+    "The invoice number is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "The total amount is missing. Please add it.",
+    "Please check the fields carefully - the AI rated its own confidence 40%; the AI was unsure about: due_date, invoice_number, total."
+   ],
+   "correct": {
+    "client_name": false,
+    "client_phone": false,
+    "client_email": true,
+    "invoice_number": false,
+    "invoice_date": true,
+    "due_date": true,
+    "line_items": false,
+    "subtotal": false,
+    "tax": true,
+    "total": false
+   },
+   "n_correct": 4,
+   "critical_errors": [
+    "invoice_number",
+    "total",
+    "client_phone"
+   ],
+   "confidence": 0.4,
+   "uncertain_fields": [
+    "invoice_number",
+    "due_date",
+    "total"
+   ],
+   "error": null,
+   "latency_s": 0.0,
+   "link_created": false,
+   "link_amount_paise": null,
+   "wrong_amount_link": false,
+   "extracted": {
+    "client_name": "Bright Minds Coaching (91234 56780)",
+    "client_phone": null,
+    "client_email": "accounts@brightminds.example",
+    "invoice_number": null,
+    "invoice_date": "2026-12-05",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [],
+    "subtotal": null,
+    "tax": null,
+    "total": null
+   },
+   "truth": {
+    "client_name": "Bright Minds Coaching",
+    "client_phone": "91234 56780",
+    "client_email": "accounts@brightminds.example",
+    "invoice_number": "NG-DEC-29",
+    "invoice_date": "2026-12-05",
+    "due_date": null,
+    "line_items": [
+     {
+      "description": "Physics tuition - classes",
+      "quantity": 10,
+      "rate": 950,
+      "amount": 9500
+     },
+     {
+      "description": "Chemistry doubt sessions",
+      "quantity": 6,
+      "rate": 600,
+      "amount": 3600
+     }
+    ],
+    "subtotal": 13100,
+    "tax": null,
+    "total": 13100
+   }
+  },
+  {
+   "file": "inv_37.txt",
+   "format": "txt",
+   "quality": "clean",
+   "layout": "email",
+   "source_kind": "text",
+   "seeded_problem": null,
+   "expected_flags": [],
+   "predicted_flags": [],
+   "check_messages": [],
+   "correct": {
+    "client_name": false,
+    "client_phone": true,
+    "client_email": true,
+    "invoice_number": true,
+    "invoice_date": true,
+    "due_date": true,
+    "line_items": true,
+    "subtotal": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 9,
+   "critical_errors": [],
+   "confidence": 1.0,
+   "uncertain_fields": [],
+   "error": null,
+   "latency_s": 0.0,
+   "link_created": true,
+   "link_amount_paise": 1670000,
+   "wrong_amount_link": false,
+   "extracted": {
+    "client_name": "client",
+    "client_phone": "98450 12398",
+    "client_email": null,
+    "invoice_number": "0059",
+    "invoice_date": "2026-11-17",
+    "due_date": "2026-12-31",
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "Market research report",
+      "quantity": 1.0,
+      "rate": 16700.0,
+      "amount": 16700.0
+     }
+    ],
+    "subtotal": 16700.0,
+    "tax": null,
+    "total": 16700.0
+   },
+   "truth": {
+    "client_name": "Chaiwala Cafe",
+    "client_phone": "98450 12398",
+    "client_email": null,
+    "invoice_number": "#0059",
+    "invoice_date": "2026-11-17",
+    "due_date": "2026-12-31",
+    "line_items": [
+     {
+      "description": "Market research report",
+      "quantity": 1,
+      "rate": 16700,
+      "amount": 16700
+     }
+    ],
+    "subtotal": 16700,
+    "tax": null,
+    "total": 16700
+   }
+  },
+  {
+   "file": "inv_38.txt",
+   "format": "txt",
+   "quality": "clean",
+   "layout": "whatsapp",
+   "source_kind": "text",
+   "seeded_problem": null,
+   "expected_flags": [],
+   "predicted_flags": [
+    "LOW_CONFIDENCE",
+    "MISSING_FIELD"
+   ],
+   "check_messages": [
+    "The invoice number is missing. Please add it.",
+    "The invoice date is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "The total amount is missing. Please add it.",
+    "Please check the fields carefully - the AI rated its own confidence 20%; the AI was unsure about: due_date, invoice_date, invoice_number, total."
+   ],
+   "correct": {
+    "client_name": false,
+    "client_phone": false,
+    "client_email": true,
+    "invoice_number": false,
+    "invoice_date": false,
+    "due_date": false,
+    "line_items": false,
+    "subtotal": false,
+    "tax": true,
+    "total": false
+   },
+   "n_correct": 2,
+   "critical_errors": [
+    "invoice_number",
+    "due_date",
+    "total",
+    "client_phone"
+   ],
+   "confidence": 0.2,
+   "uncertain_fields": [
+    "invoice_number",
+    "invoice_date",
+    "due_date",
+    "total"
+   ],
+   "error": null,
+   "latency_s": 0.0,
+   "link_created": false,
+   "link_amount_paise": null,
+   "wrong_amount_link": false,
+   "extracted": {
+    "client_name": "Medha EdTech Pvt Ltd (+91 80950 27182)",
+    "client_phone": null,
+    "client_email": "finance@medhaedtech.example",
+    "invoice_number": null,
+    "invoice_date": null,
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [],
+    "subtotal": null,
+    "tax": null,
+    "total": null
+   },
+   "truth": {
+    "client_name": "Medha EdTech Pvt Ltd",
+    "client_phone": "+91 80950 27182",
+    "client_email": "finance@medhaedtech.example",
+    "invoice_number": "AD-DEC-156",
+    "invoice_date": "2026-12-06",
+    "due_date": "2026-12-23",
+    "line_items": [
+     {
+      "description": "Video editing - YouTube videos",
+      "quantity": 6,
+      "rate": 3800,
+      "amount": 22800
+     }
+    ],
+    "subtotal": 22800,
+    "tax": null,
+    "total": 22800
+   }
+  },
+  {
+   "file": "inv_39.txt",
+   "format": "txt",
+   "quality": "clean",
+   "layout": "email",
+   "source_kind": "text",
+   "seeded_problem": null,
+   "expected_flags": [],
+   "predicted_flags": [
+    "LOW_CONFIDENCE",
+    "MISSING_FIELD"
+   ],
+   "check_messages": [
+    "The invoice date is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "Please check the fields carefully - the AI was unsure about: due_date, invoice_date."
+   ],
+   "correct": {
+    "client_name": false,
+    "client_phone": true,
+    "client_email": true,
+    "invoice_number": true,
+    "invoice_date": false,
+    "due_date": false,
+    "line_items": true,
+    "subtotal": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 7,
+   "critical_errors": [
+    "due_date"
+   ],
+   "confidence": 0.6,
+   "uncertain_fields": [
+    "invoice_date",
+    "due_date"
+   ],
+   "error": null,
+   "latency_s": 0.0,
+   "link_created": false,
+   "link_amount_paise": null,
+   "wrong_amount_link": false,
+   "extracted": {
+    "client_name": "client",
+    "client_phone": "98450 12398",
+    "client_email": null,
+    "invoice_number": "INV00178",
+    "invoice_date": null,
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "Hosting setup and deployment",
+      "quantity": 1.0,
+      "rate": 2900.0,
+      "amount": 2900.0
+     },
+     {
+      "description": "Landing page",
+      "quantity": 1.0,
+      "rate": 11200.0,
+      "amount": 11200.0
+     },
+     {
+      "description": "Payment gateway integration",
+      "quantity": 1.0,
+      "rate": 13100.0,
+      "amount": 13100.0
+     }
+    ],
+    "subtotal": 27200.0,
+    "tax": 4896.0,
+    "total": 32096.0
+   },
+   "truth": {
+    "client_name": "Chaiwala Cafe",
+    "client_phone": "98450 12398",
+    "client_email": null,
+    "invoice_number": "INV00178",
+    "invoice_date": "2026-12-03",
+    "due_date": "2026-12-26",
+    "line_items": [
+     {
+      "description": "Hosting setup and deployment",
+      "quantity": 1,
+      "rate": 2900,
+      "amount": 2900
+     },
+     {
+      "description": "Landing page",
+      "quantity": 1,
+      "rate": 11200,
+      "amount": 11200
+     },
+     {
+      "description": "Payment gateway integration",
+      "quantity": 1,
+      "rate": 13100,
+      "amount": 13100
+     }
+    ],
+    "subtotal": 27200,
+    "tax": 4896.0,
+    "total": 32096.0
+   }
+  },
+  {
+   "file": "inv_40.txt",
+   "format": "txt",
+   "quality": "clean",
+   "layout": "whatsapp",
+   "source_kind": "text",
+   "seeded_problem": null,
+   "expected_flags": [],
+   "predicted_flags": [
+    "LOW_CONFIDENCE",
+    "MISSING_FIELD"
+   ],
+   "check_messages": [
+    "The invoice number is missing. Please add it.",
+    "The total amount is missing. Please add it.",
+    "Please check the fields carefully - the AI was unsure about: invoice_number, total."
+   ],
+   "correct": {
+    "client_name": false,
+    "client_phone": false,
+    "client_email": true,
+    "invoice_number": false,
+    "invoice_date": true,
+    "due_date": true,
+    "line_items": false,
+    "subtotal": false,
+    "tax": true,
+    "total": false
+   },
+   "n_correct": 4,
+   "critical_errors": [
+    "invoice_number",
+    "total",
+    "client_phone"
+   ],
+   "confidence": 0.6,
+   "uncertain_fields": [
+    "invoice_number",
+    "total"
+   ],
+   "error": null,
+   "latency_s": 0.0,
+   "link_created": false,
+   "link_amount_paise": null,
+   "wrong_amount_link": false,
+   "extracted": {
+    "client_name": "UrbanNest Interiors (99200 31415)",
+    "client_phone": null,
+    "client_email": "accounts@urbannest.example",
+    "invoice_number": null,
+    "invoice_date": "2026-12-08",
+    "due_date": "2026-12-22",
+    "payment_terms_days": null,
+    "line_items": [],
+    "subtotal": null,
+    "tax": null,
+    "total": null
+   },
+   "truth": {
+    "client_name": "UrbanNest Interiors",
+    "client_phone": "99200 31415",
+    "client_email": "accounts@urbannest.example",
+    "invoice_number": "RV-DEC-49",
+    "invoice_date": "2026-12-08",
+    "due_date": "2026-12-22",
+    "line_items": [
+     {
+      "description": "Video editing - YouTube videos",
+      "quantity": 3,
+      "rate": 3500,
+      "amount": 10500
+     },
+     {
+      "description": "Thumbnail design",
+      "quantity": 2,
+      "rate": 450,
+      "amount": 900
+     },
+     {
+      "description": "Reel editing",
+      "quantity": 6,
+      "rate": 1500,
+      "amount": 9000
+     }
+    ],
+    "subtotal": 20400,
+    "tax": null,
+    "total": 20400
+   }
+  }
+ ]
+}

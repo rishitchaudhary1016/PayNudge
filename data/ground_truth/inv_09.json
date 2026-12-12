@@ -1,0 +1,42 @@
+{
+  "file": "inv_09.pdf",
+  "layout": "classic",
+  "format": "pdf",
+  "quality": "clean",
+  "seeded_problem": "past_due",
+  "note": null,
+  "expected_flags": [
+    "PAST_DUE"
+  ],
+  "fields": {
+    "client_name": "Saffron Tours & Travels",
+    "client_phone": "98765 43210",
+    "client_email": "billing@saffrontours.example",
+    "invoice_number": "PS-DEC-74",
+    "invoice_date": "2026-11-25",
+    "due_date": "2026-12-05",
+    "line_items": [
+      {
+        "description": "Packaging label design",
+        "quantity": 2,
+        "rate": 5700,
+        "amount": 11400
+      },
+      {
+        "description": "Social media post designs",
+        "quantity": 9,
+        "rate": 1150,
+        "amount": 10350
+      },
+      {
+        "description": "Logo design (3 concepts)",
+        "quantity": 1,
+        "rate": 12200,
+        "amount": 12200
+      }
+    ],
+    "subtotal": 33950,
+    "tax": null,
+    "total": 33950
+  }
+}

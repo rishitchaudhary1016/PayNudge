@@ -1,0 +1,28 @@
+{
+  "file": "inv_03.pdf",
+  "layout": "gst",
+  "format": "pdf",
+  "quality": "clean",
+  "seeded_problem": null,
+  "note": null,
+  "expected_flags": [],
+  "fields": {
+    "client_name": "UrbanNest Interiors",
+    "client_phone": "99200 31415",
+    "client_email": "accounts@urbannest.example",
+    "invoice_number": "#0238",
+    "invoice_date": "2026-11-17",
+    "due_date": "2027-01-14",
+    "line_items": [
+      {
+        "description": "Hosting setup and deployment",
+        "quantity": 1,
+        "rate": 3500,
+        "amount": 3500
+      }
+    ],
+    "subtotal": 3500,
+    "tax": 630.0,
+    "total": 4130.0
+  }
+}

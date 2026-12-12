@@ -1,0 +1,34 @@
+{
+  "file": "inv_24.jpg",
+  "layout": "minimal",
+  "format": "photo",
+  "quality": "low",
+  "seeded_problem": null,
+  "note": null,
+  "expected_flags": [],
+  "fields": {
+    "client_name": "Meera Nair",
+    "client_phone": "90000 12345",
+    "client_email": "meera.nair@example.com",
+    "invoice_number": "VR-84",
+    "invoice_date": "2026-11-27",
+    "due_date": "2027-01-19",
+    "line_items": [
+      {
+        "description": "Strategy consulting (hours)",
+        "quantity": 3,
+        "rate": 2500,
+        "amount": 7500
+      },
+      {
+        "description": "Blog articles (1,000 words)",
+        "quantity": 5,
+        "rate": 2100,
+        "amount": 10500
+      }
+    ],
+    "subtotal": 18000,
+    "tax": null,
+    "total": 18000
+  }
+}

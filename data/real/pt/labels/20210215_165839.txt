@@ -1,0 +1,1 @@
+{"company": "livraria almedina arco", "date": "17/12/2020", "address": "arco de almedina , 15 3004-509 coimbra", "total": "19,52", "invoice_number": "081F / 5A642", "nif_buyer": "121653897", "iva_amount": "1,1", "nif_seller": "500 979 197"}

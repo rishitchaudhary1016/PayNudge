@@ -1,0 +1,28 @@
+{
+  "file": "inv_23.jpg",
+  "layout": "classic",
+  "format": "photo",
+  "quality": "low",
+  "seeded_problem": null,
+  "note": null,
+  "expected_flags": [],
+  "fields": {
+    "client_name": "Pinewood Public School",
+    "client_phone": "94141 77665",
+    "client_email": "office@pinewoodschool.example",
+    "invoice_number": "RV-NOV-217",
+    "invoice_date": "2026-11-29",
+    "due_date": "2027-01-05",
+    "line_items": [
+      {
+        "description": "Reel editing",
+        "quantity": 6,
+        "rate": 1400,
+        "amount": 8400
+      }
+    ],
+    "subtotal": 8400,
+    "tax": 1512.0,
+    "total": 9912.0
+  }
+}

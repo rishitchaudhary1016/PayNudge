@@ -1,0 +1,1622 @@
+{
+ "20210215_164751": {
+  "file": "images/20210215_164751.jpg",
+  "fields": {
+   "invoice_number": "FS 001715012020/016320",
+   "invoice_date": "2020-12-02",
+   "total": 7.99,
+   "tax": 1.49,
+   "seller": "h"
+  },
+  "raw_label": {
+   "company": "h",
+   "date": "02-12-2020",
+   "address": "avenida fontes pereira de melo , n949 29 esq - 1050-120 lisboa",
+   "total": "7.99",
+   "invoice_number": "FS 001715012020/016320",
+   "nif_buyer": "121653897",
+   "iva_amount": "149",
+   "nif_seller": "506648117"
+  },
+  "label_fix": "label 149 lost the decimal point; photo shows IVA 1,49",
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210215_165304": {
+  "file": "images/20210215_165304.jpg",
+  "fields": {
+   "invoice_number": "FS 202000905/052823",
+   "invoice_date": "2020-11-18",
+   "total": 23.62,
+   "tax": 4.42,
+   "seller": "leroy merlin - coimbra"
+  },
+  "raw_label": {
+   "company": "leroy merlin - coimbra",
+   "date": "18/11/2020",
+   "address": "rua luis a. duarte santos 3030 - 191 coimbra",
+   "total": "23.68",
+   "invoice_number": "FS 202000905/052823",
+   "nif_buyer": "121653897",
+   "iva_amount": "4.42",
+   "nif_seller": "506848558"
+  },
+  "label_fix": "photo shows TOTAL (EUR) 23.62; label had 23.68",
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210215_165813": {
+  "file": "images/20210215_165813.jpg",
+  "fields": {
+   "invoice_number": "VBO 21103/281",
+   "invoice_date": "2021-01-04",
+   "total": 14.0,
+   "tax": 2.62,
+   "seller": "flying tiger"
+  },
+  "raw_label": {
+   "company": "flying tiger",
+   "date": "2021-01-04",
+   "address": "r geneneral humberto delgado , 207/211 3030-327 coimbra",
+   "total": "14.00",
+   "invoice_number": "VBO 21103/281",
+   "nif_buyer": "",
+   "iva_amount": "2,62",
+   "nif_seller": "510414850"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210215_165839": {
+  "file": "images/20210215_165839.jpg",
+  "fields": {
+   "invoice_number": "081F / 5A642",
+   "invoice_date": "2020-12-17",
+   "total": 19.52,
+   "tax": 1.1,
+   "seller": "livraria almedina arco"
+  },
+  "raw_label": {
+   "company": "livraria almedina arco",
+   "date": "17/12/2020",
+   "address": "arco de almedina , 15 3004-509 coimbra",
+   "total": "19,52",
+   "invoice_number": "081F / 5A642",
+   "nif_buyer": "121653897",
+   "iva_amount": "1,1",
+   "nif_seller": "500 979 197"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210215_172426": {
+  "file": "images/20210215_172426.jpg",
+  "fields": {
+   "invoice_number": "VBO 20103/71983",
+   "invoice_date": "2020-12-30",
+   "total": 12.0,
+   "tax": 2.24,
+   "seller": "flying tiger"
+  },
+  "raw_label": {
+   "company": "flying tiger",
+   "date": "2020-12-30",
+   "address": "r geneneral humberto delgado , 207/211 3030-327 coimbra",
+   "total": "12,00",
+   "invoice_number": "VBO 20103/71983",
+   "nif_buyer": "121653897",
+   "iva_amount": "2,24",
+   "nif_seller": "510414850"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210215_172440": {
+  "file": "images/20210215_172440.jpg",
+  "fields": {
+   "invoice_number": "FS 202000905/047865",
+   "invoice_date": "2020-10-14",
+   "total": 24.37,
+   "tax": 4.55,
+   "seller": "leroy merlin - coimbra"
+  },
+  "raw_label": {
+   "company": "leroy merlin - coimbra",
+   "date": "14/10/2020",
+   "address": "rua luis a. duarte santos 3030 - 191 coimbra",
+   "total": "24.37",
+   "invoice_number": "FS 202000905/047865",
+   "nif_buyer": "",
+   "iva_amount": "4.55",
+   "nif_seller": "506848558"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210215_172535": {
+  "file": "images/20210215_172535.jpg",
+  "fields": {
+   "invoice_number": "92 A/2019367434",
+   "invoice_date": "2021-01-06",
+   "total": 11.71,
+   "tax": 0.66,
+   "seller": "moinho velho padaria"
+  },
+  "raw_label": {
+   "company": "moinho velho padaria",
+   "date": "06-01-2021",
+   "address": "av . dr. jorge anjinho , lote 7/8 3030-482 coimbra",
+   "total": "11,71",
+   "invoice_number": "92 A/12019367434",
+   "nif_buyer": "",
+   "iva_amount": "0,66",
+   "nif_seller": "506 668 720"
+  },
+  "label_fix": "label had an extra digit",
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210215_172736": {
+  "file": "images/20210215_172736.jpg",
+  "fields": {
+   "invoice_number": "__skip__",
+   "invoice_date": "2020-11-07",
+   "total": 24.45,
+   "tax": 4.56,
+   "seller": "leroy merlin - coimbra"
+  },
+  "raw_label": {
+   "company": "leroy merlin - coimbra",
+   "date": "07/11/2020",
+   "address": "rua luis a. duarte santos 3030 - 191 coimbra",
+   "total": "24.45",
+   "invoice_number": "FS 20200090 37069105",
+   "nif_buyer": "",
+   "iva_amount": "4.58",
+   "nif_seller": "506848558"
+  },
+  "label_fix": "photo shows IVA 4.56 (label 4.58); a pen mark covers a digit of the number",
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210215_172845": {
+  "file": "images/20210215_172845.jpg",
+  "fields": {
+   "invoice_number": "FS 202000904/046390",
+   "invoice_date": "2020-11-05",
+   "total": 9.98,
+   "tax": 1.87,
+   "seller": "leroy merlin - coimbra"
+  },
+  "raw_label": {
+   "company": "leroy merlin - coimbra",
+   "date": "05/11/2020",
+   "address": "rua luis a. duarte santos 3030 - 191 coimbra",
+   "total": "9.98",
+   "invoice_number": "FS 202000904/046390",
+   "nif_buyer": "",
+   "iva_amount": "1.87",
+   "nif_seller": "506848558"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210217_033819": {
+  "file": "images/20210217_033819.jpg",
+  "fields": {
+   "invoice_number": "FS B05 / 199165",
+   "invoice_date": "2021-01-14",
+   "total": 17.36,
+   "tax": 3.2,
+   "seller": "nova gama gourmet sa"
+  },
+  "raw_label": {
+   "company": "nova gama gourmet sa",
+   "date": "2021-01-14",
+   "address": "bairro norton de matos , 56 a 58 3030-017 coimbra",
+   "total": "17,36",
+   "invoice_number": "FS B05 / 199165",
+   "nif_buyer": "121653897",
+   "iva_amount": "3,12",
+   "nif_seller": "501419926"
+  },
+  "label_fix": "two VAT rates, 0.08 + 3.12; label had only one",
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210316_211331": {
+  "file": "images/20210316_211331.jpg",
+  "fields": {
+   "invoice_number": "FS 2/89013",
+   "invoice_date": "2021-03-05",
+   "total": 12.5,
+   "tax": null,
+   "seller": "eurotropico pizzaria"
+  },
+  "raw_label": {
+   "company": "eurotropico pizzaria",
+   "date": "2021-03-05",
+   "address": "rua antonio jose de almeida , 277 3000-045 coimbra",
+   "total": "12,50",
+   "invoice_number": "FS 2/89013",
+   "nif_buyer": "",
+   "iva_amount": "",
+   "nif_seller": "503156221"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210316_213356": {
+  "file": "images/20210316_213356.jpg",
+  "fields": {
+   "invoice_number": "FT 1A2101 / 3509",
+   "invoice_date": "2021-02-27",
+   "total": 36.22,
+   "tax": 4.29,
+   "seller": "daily mercearia jp"
+  },
+  "raw_label": {
+   "company": "daily mercearia jp",
+   "date": "2021-02-27",
+   "address": "rua carlos seixas , 233 3030-177 coimbra",
+   "total": "36,22",
+   "invoice_number": "FT 1A2101 / 3509",
+   "nif_buyer": "121653897",
+   "iva_amount": "4,29",
+   "nif_seller": "515465763"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210316_213440": {
+  "file": "images/20210316_213440.jpg",
+  "fields": {
+   "invoice_number": "F U010/72561",
+   "invoice_date": "2020-12-02",
+   "total": 14.57,
+   "tax": 0.82,
+   "seller": "farmacia sao jose"
+  },
+  "raw_label": {
+   "company": "farmacia sao jose",
+   "date": "02-12-2020",
+   "address": "av, calouste gulbenkian lote 5 r-c 3000-092 coimbra",
+   "total": "14,57",
+   "invoice_number": "F U010/72561",
+   "nif_buyer": "121653897",
+   "iva_amount": "0,82",
+   "nif_seller": "503964387"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210316_215850": {
+  "file": "images/20210316_215850.jpg",
+  "fields": {
+   "invoice_number": "FT 1A2101 / 3578",
+   "invoice_date": "2021-03-01",
+   "total": 37.02,
+   "tax": 4.52,
+   "seller": "daily mercearia"
+  },
+  "raw_label": {
+   "company": "daily mercearia",
+   "date": "2021-03-01",
+   "address": "rua carlos seixas , 233 3030-177 coimbra",
+   "total": "37,02",
+   "invoice_number": "FT 1A2101 / 3578",
+   "nif_buyer": "121653897",
+   "iva_amount": "4,52",
+   "nif_seller": "515465763"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210318_114507": {
+  "file": "images/20210318_114507.jpg",
+  "fields": {
+   "invoice_number": null,
+   "invoice_date": "2019-01-09",
+   "total": 7.5,
+   "tax": null,
+   "seller": "edimel-materiais edificacao lda"
+  },
+  "raw_label": {
+   "company": "edimel-materiais edificacao lda",
+   "date": "2019/01/09",
+   "address": "lisboa",
+   "total": "7,50",
+   "invoice_number": "00484560",
+   "nif_buyer": "",
+   "iva_amount": "",
+   "nif_seller": ""
+  },
+  "label_fix": "card-terminal slip: 00484560 is the terminal ID, not a number",
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210318_122424": {
+  "file": "images/20210318_122424.jpg",
+  "fields": {
+   "invoice_number": "479A2/125516",
+   "invoice_date": "2019-02-01",
+   "total": 10.84,
+   "tax": 2.03,
+   "seller": "alves bandeira, s.a."
+  },
+  "raw_label": {
+   "company": "alves bandeira, s.a.",
+   "date": "2019-02-01",
+   "address": "3350-110 vila nova de poiares",
+   "total": "10,84",
+   "invoice_number": "479A2/125516",
+   "nif_buyer": "510776914",
+   "iva_amount": "2,03",
+   "nif_seller": "500433402"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210318_172000": {
+  "file": "images/20210318_172000.jpg",
+  "fields": {
+   "invoice_number": null,
+   "invoice_date": "2019-01-15",
+   "total": 43.68,
+   "tax": null,
+   "seller": "siletrica lda"
+  },
+  "raw_label": {
+   "company": "siletrica lda",
+   "date": "2019-01-15",
+   "address": "lisboa",
+   "total": "43,68",
+   "invoice_number": "0086466",
+   "nif_buyer": "",
+   "iva_amount": "",
+   "nif_seller": ""
+  },
+  "label_fix": "card-terminal slip: the label's number is the terminal ID",
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210318_201639": {
+  "file": "images/20210318_201639.jpg",
+  "fields": {
+   "invoice_number": "021140420190102/00000150",
+   "invoice_date": "2019-01-05",
+   "total": 6.25,
+   "tax": 0.97,
+   "seller": "dia portugal"
+  },
+  "raw_label": {
+   "company": "dia portugal",
+   "date": "2019-01-05",
+   "address": "qta fonte edf alvares cabral 02770-190 paço arcos",
+   "total": "6,25",
+   "invoice_number": "021140420190102/00000150",
+   "nif_buyer": "510776914",
+   "iva_amount": "0,97",
+   "nif_seller": "PT503003808"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210318_205001": {
+  "file": "images/20210318_205001.jpg",
+  "fields": {
+   "invoice_number": "030101732516200003/00005",
+   "invoice_date": "2019-01-22",
+   "total": 47.96,
+   "tax": 8.97,
+   "seller": "h&m"
+  },
+  "raw_label": {
+   "company": "h&m",
+   "date": "22-01-2019",
+   "address": "rua do carmo, 42. 1100-062 lisboa",
+   "total": "47,96",
+   "invoice_number": "030101732516200003/00005",
+   "nif_buyer": "510776914",
+   "iva_amount": "8,97",
+   "nif_seller": "PT506431134"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210322_123434": {
+  "file": "images/20210322_123434.jpg",
+  "fields": {
+   "invoice_number": "014/6892",
+   "invoice_date": "2019-03-27",
+   "total": 4.5,
+   "tax": 0.51,
+   "seller": "pastelaria mourapão ii"
+  },
+  "raw_label": {
+   "company": "pastelaria mourapão ii",
+   "date": "2019-03-27",
+   "address": "av da marina loja 5 e 6 8125-468",
+   "total": "4.5",
+   "invoice_number": "014/6892",
+   "nif_buyer": "514407395",
+   "iva_amount": "0.51",
+   "nif_seller": "509875645"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210322_141301": {
+  "file": "images/20210322_141301.jpg",
+  "fields": {
+   "invoice_number": "3F5C101219/471",
+   "invoice_date": "2019-07-25",
+   "total": 13.95,
+   "tax": 2.61,
+   "seller": "intermarche"
+  },
+  "raw_label": {
+   "company": "intermarche",
+   "date": "2019-07-25",
+   "address": "poco partido - carvoeiro 8400-557 lagoa",
+   "total": "13,95",
+   "invoice_number": "3F5C101219/471",
+   "nif_buyer": "514407395",
+   "iva_amount": "2,61",
+   "nif_seller": "502 897 767"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210323_170017": {
+  "file": "images/20210323_170017.jpg",
+  "fields": {
+   "invoice_number": "022010004335FAAA00000114422019/000000429",
+   "invoice_date": "2019-06-05",
+   "total": 60.0,
+   "tax": 11.22,
+   "seller": "galp"
+  },
+  "raw_label": {
+   "company": "galp",
+   "date": "05-06-19",
+   "address": "rua tomas da fonseca torre c 2º 1600-209lisboa",
+   "total": "60.00",
+   "invoice_number": "022010004335FAAA00000114422019/000000429",
+   "nif_buyer": "514407395",
+   "iva_amount": "11.22",
+   "nif_seller": "PT503043745"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210323_171447": {
+  "file": "images/20210323_171447.jpg",
+  "fields": {
+   "invoice_number": "FR 4371TPV1/190014350",
+   "invoice_date": "2019-07-07",
+   "total": 50.0,
+   "tax": 9.35,
+   "seller": "repsol"
+  },
+  "raw_label": {
+   "company": "repsol",
+   "date": "2019-07-07",
+   "address": "av jose malhoa n16-1099-091 lisboa",
+   "total": "50,00",
+   "invoice_number": "FR 4371TPV1/190014350",
+   "nif_buyer": "514407395",
+   "iva_amount": "9,35",
+   "nif_seller": "503 769 959"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210323_172107": {
+  "file": "images/20210323_172107.jpg",
+  "fields": {
+   "invoice_number": "FS A2019C1/000157303",
+   "invoice_date": "2019-07-14",
+   "total": 10.0,
+   "tax": null,
+   "seller": "mb multibanco"
+  },
+  "raw_label": {
+   "company": "mb multibanco",
+   "date": "2019-07-14",
+   "address": "",
+   "total": "10,00",
+   "invoice_number": "FS A2019C1/000157303",
+   "nif_buyer": "514407395",
+   "iva_amount": "",
+   "nif_seller": "502604751"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210323_175349": {
+  "file": "images/20210323_175349.jpg",
+  "fields": {
+   "invoice_number": "FS 01281161902/0065754",
+   "invoice_date": "2019-05-13",
+   "total": 22.2,
+   "tax": null,
+   "seller": "brisa - concessão rodoviária s.a."
+  },
+  "raw_label": {
+   "company": "brisa - concessão rodoviária s.a.",
+   "date": "2019-05-13",
+   "address": "quinta da torre da aguilha 2785-599 são domingos de rana",
+   "total": "22,20",
+   "invoice_number": "FS 01281161902/0065754",
+   "nif_buyer": "",
+   "iva_amount": "",
+   "nif_seller": "502 790 024"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210324_162552": {
+  "file": "images/20210324_162552.jpg",
+  "fields": {
+   "invoice_number": "FT POS19V12/1903880",
+   "invoice_date": "2019-02-26",
+   "total": 9.51,
+   "tax": 1.78,
+   "seller": "ferragens g lemos lda"
+  },
+  "raw_label": {
+   "company": "ferragens g lemos lda",
+   "date": "26-02-2019",
+   "address": "rua da madalena, 101 a 107 1100-319 lisboa",
+   "total": "9.51",
+   "invoice_number": "FT POS19V12/1903880",
+   "nif_buyer": "510776914",
+   "iva_amount": "1.78",
+   "nif_seller": "501375723"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210326_121938": {
+  "file": "images/20210326_121938.jpg",
+  "fields": {
+   "invoice_number": "FR 001/12446",
+   "invoice_date": "2019-03-14",
+   "total": 2.8,
+   "tax": 0.52,
+   "seller": "drogaria s marcal lda"
+  },
+  "raw_label": {
+   "company": "drogaria s marcal lda",
+   "date": "2019-03-14",
+   "address": "rs marcal 110 rc",
+   "total": "2.8",
+   "invoice_number": "FR 001/12446",
+   "nif_buyer": "510776914",
+   "iva_amount": "0.52",
+   "nif_seller": "500563381"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210428_141042": {
+  "file": "images/20210428_141042.jpg",
+  "fields": {
+   "invoice_number": "A/28979",
+   "invoice_date": "2019-02-01",
+   "total": 4.5,
+   "tax": 0.84,
+   "seller": "jmtd - ferragens do combro lda"
+  },
+  "raw_label": {
+   "company": "jmtd - ferragens do combro lda",
+   "date": "01/02/2019",
+   "address": "calçada do combro nº3 1200-110 lisboa",
+   "total": "4,50",
+   "invoice_number": "A/28979",
+   "nif_buyer": "510776914",
+   "iva_amount": "0.84",
+   "nif_seller": "513 350 535"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210428_151849": {
+  "file": "images/20210428_151849.jpg",
+  "fields": {
+   "invoice_number": "FTR 6/3899",
+   "invoice_date": "2019-03-02",
+   "total": 34.6,
+   "tax": 6.47,
+   "seller": "botaminuto"
+  },
+  "raw_label": {
+   "company": "botaminuto",
+   "date": "2019-03-02",
+   "address": "centro comercial amoreiras, loja 5041 1070 lisboa",
+   "total": "34.60",
+   "invoice_number": "FTR 6/3899",
+   "nif_buyer": "510776914",
+   "iva_amount": "6.47",
+   "nif_seller": "506175502"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210428_153616": {
+  "file": "images/20210428_153616.jpg",
+  "fields": {
+   "invoice_number": "FR CTT2019FR881074701/1235",
+   "invoice_date": "2019-03-04",
+   "total": 5.16,
+   "tax": 0.16,
+   "seller": "ctt - correios de portugal sa"
+  },
+  "raw_label": {
+   "company": "ctt - correios de portugal sa",
+   "date": "2019-03-04",
+   "address": "av. d. joao ii, n 13 1999-001 lisboa",
+   "total": "5,16",
+   "invoice_number": "FR CTT2019FR881074701/1235",
+   "nif_buyer": "510776914",
+   "iva_amount": "0,16",
+   "nif_seller": "500077568"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210428_181413": {
+  "file": "images/20210428_181413.jpg",
+  "fields": {
+   "invoice_number": null,
+   "invoice_date": "2019-03-26",
+   "total": 1.85,
+   "tax": null,
+   "seller": ""
+  },
+  "raw_label": {
+   "company": "",
+   "date": "26/03/19",
+   "address": "",
+   "total": "1,85",
+   "invoice_number": "",
+   "nif_buyer": "",
+   "iva_amount": "",
+   "nif_seller": ""
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210428_181827": {
+  "file": "images/20210428_181827.jpg",
+  "fields": {
+   "invoice_number": "FS 02111061902/0033496",
+   "invoice_date": "2019-03-25",
+   "total": 20.95,
+   "tax": null,
+   "seller": ""
+  },
+  "raw_label": {
+   "company": "",
+   "date": "2019-03-25",
+   "address": "edificio brisa 03-999 são domingos de rana",
+   "total": "20,95",
+   "invoice_number": "FS 02111061902/0033496",
+   "nif_buyer": "",
+   "iva_amount": "",
+   "nif_seller": "502 790 024"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210428_184156": {
+  "file": "images/20210428_184156.jpg",
+  "fields": {
+   "invoice_number": "FT6173P1T00A9C9007EA965/1513",
+   "invoice_date": "2019-01-29",
+   "total": 40.05,
+   "tax": 7.49,
+   "seller": "intermarche"
+  },
+  "raw_label": {
+   "company": "intermarche",
+   "date": "29-01-2019",
+   "address": "estrada nacional 116, km1 2655-139 - ericeira",
+   "total": "40.05",
+   "invoice_number": "F16173P11004909007EA965/1513",
+   "nif_buyer": "510776914",
+   "iva_amount": "7.49",
+   "nif_seller": "514163623"
+  },
+  "label_fix": "label had typos",
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210428_184335": {
+  "file": "images/20210428_184335.jpg",
+  "fields": {
+   "invoice_number": "FT6173P1T00A9C9007EA965/3302",
+   "invoice_date": "2019-02-28",
+   "total": 40.53,
+   "tax": 7.58,
+   "seller": "intermarche"
+  },
+  "raw_label": {
+   "company": "intermarche",
+   "date": "28-02-2019",
+   "address": "estrada nacional 116, km1 2655-139 - ericeira",
+   "total": "40.53",
+   "invoice_number": "FT6173P1T00A9C7007EA965/3302",
+   "nif_buyer": "510776914",
+   "iva_amount": "7.58",
+   "nif_seller": "514163623"
+  },
+  "label_fix": "label had a typo (C7 for C9)",
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210428_191041": {
+  "file": "images/20210428_191041.jpg",
+  "fields": {
+   "invoice_number": "FS S/0118551",
+   "invoice_date": "2019-03-27",
+   "total": 23.0,
+   "tax": 2.87,
+   "seller": "sabor com caracter, lda"
+  },
+  "raw_label": {
+   "company": "sabor com caracter, lda",
+   "date": "2019-03-27",
+   "address": "rua anchieta n.3 1200-023 lisboa",
+   "total": "23,00",
+   "invoice_number": "FS S/0118551",
+   "nif_buyer": "510776914",
+   "iva_amount": "2,87",
+   "nif_seller": "PT508297575"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210428_191839": {
+  "file": "images/20210428_191839.jpg",
+  "fields": {
+   "invoice_number": "FT 021140420190102/00001225",
+   "invoice_date": "2019-02-05",
+   "total": 5.62,
+   "tax": 0.79,
+   "seller": ""
+  },
+  "raw_label": {
+   "company": "",
+   "date": "2019-02-05",
+   "address": "qta fonte edf alvares cabral 02770-190 paco arcos",
+   "total": "5,62",
+   "invoice_number": "FT 021140420190102/00001225",
+   "nif_buyer": "510776914",
+   "iva_amount": "0,79",
+   "nif_seller": "510710014"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210428_225328": {
+  "file": "images/20210428_225328.jpg",
+  "fields": {
+   "invoice_number": "FT 20192001/138",
+   "invoice_date": "2019-05-21",
+   "total": 3.99,
+   "tax": 0.226,
+   "seller": "supermercado rocha s.a."
+  },
+  "raw_label": {
+   "company": "supermercado rocha s.a.",
+   "date": "2019-05-21",
+   "address": "rua 1 de dezembro 45-3 1249-057 lisboa",
+   "total": "3.99",
+   "invoice_number": "FT 20192001/138",
+   "nif_buyer": "510776914",
+   "iva_amount": "0.226",
+   "nif_seller": "500403201"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210429_184536": {
+  "file": "images/20210429_184536.jpg",
+  "fields": {
+   "invoice_number": "FS 002/697008",
+   "invoice_date": "2019-09-08",
+   "total": 9.65,
+   "tax": 1.11,
+   "seller": "az de comer"
+  },
+  "raw_label": {
+   "company": "az de comer",
+   "date": "2019-09-08",
+   "address": "rua almeida e sousa, 32 1350-012 campo de ourique",
+   "total": "9.65",
+   "invoice_number": "FS 002/697008",
+   "nif_buyer": "510776914",
+   "iva_amount": "1.11",
+   "nif_seller": "501692070"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210429_190008": {
+  "file": "images/20210429_190008.jpg",
+  "fields": {
+   "invoice_number": "FT 021140220190102/00008700",
+   "invoice_date": "2019-09-27",
+   "total": 2.97,
+   "tax": 0.17,
+   "seller": "dia portugal"
+  },
+  "raw_label": {
+   "company": "dia portugal",
+   "date": "2019-09-27",
+   "address": "qta fonte edf alvares cabral 02770-190 paco arcos",
+   "total": "2,97",
+   "invoice_number": "FT 021140220190102/00008700",
+   "nif_buyer": "510776914",
+   "iva_amount": "0,17",
+   "nif_seller": "PT503003808"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210429_191813": {
+  "file": "images/20210429_191813.jpg",
+  "fields": {
+   "invoice_number": "FS 570061003/009451",
+   "invoice_date": "2019-09-09",
+   "total": 6.0,
+   "tax": 1.12,
+   "seller": "bp"
+  },
+  "raw_label": {
+   "company": "bp",
+   "date": "2019-09-09",
+   "address": "av. alm gago coutinho 1000-016 lisboa",
+   "total": "6,00",
+   "invoice_number": "FS 570061003/009451",
+   "nif_buyer": "PT510776914",
+   "iva_amount": "1,12",
+   "nif_seller": "510482546"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210429_192628": {
+  "file": "images/20210429_192628.jpg",
+  "fields": {
+   "invoice_number": "K2190105707",
+   "invoice_date": "2019-09-24",
+   "total": 2.9,
+   "tax": null,
+   "seller": "bragaparques, s.a."
+  },
+  "raw_label": {
+   "company": "bragaparques, s.a.",
+   "date": "24.09.19",
+   "address": "4700 braga",
+   "total": "2.90",
+   "invoice_number": "K2190105707",
+   "nif_buyer": "",
+   "iva_amount": "",
+   "nif_seller": "503208426"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210429_193339": {
+  "file": "images/20210429_193339.jpg",
+  "fields": {
+   "invoice_number": "SF 1A1901/7509",
+   "invoice_date": "2019-09-16",
+   "total": 1.5,
+   "tax": 0.28,
+   "seller": "rogerio pais, lda"
+  },
+  "raw_label": {
+   "company": "rogerio pais, lda",
+   "date": "2019-09-16",
+   "address": "avenida almirante reis 9-e 1150-007 lisboa",
+   "total": "1,50",
+   "invoice_number": "SF 1A1901/7509",
+   "nif_buyer": "510776914",
+   "iva_amount": "0,28",
+   "nif_seller": "500544000"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210429_194705": {
+  "file": "images/20210429_194705.jpg",
+  "fields": {
+   "invoice_number": "POS19V12/1917631",
+   "invoice_date": "2019-10-01",
+   "total": 11.7,
+   "tax": 2.19,
+   "seller": "ferragens g lemos lda"
+  },
+  "raw_label": {
+   "company": "ferragens g lemos lda",
+   "date": "01-10-2019",
+   "address": "rua da madalena 101 107 1100-319 isboa",
+   "total": "11.70",
+   "invoice_number": "POS19V12/1917631",
+   "nif_buyer": "510776914",
+   "iva_amount": "2.19",
+   "nif_seller": "501378727"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210429_195855": {
+  "file": "images/20210429_195855.jpg",
+  "fields": {
+   "invoice_number": "3378/201",
+   "invoice_date": "2019-10-02",
+   "total": 2.1,
+   "tax": 0.39,
+   "seller": "j.j. figueira, lda"
+  },
+  "raw_label": {
+   "company": "j.j. figueira, lda",
+   "date": "02/10/2019",
+   "address": "r. marquês de fronteira nº70 a 1070-299 lisboa",
+   "total": "2,10",
+   "invoice_number": "3378/201",
+   "nif_buyer": "510776914",
+   "iva_amount": "0,39",
+   "nif_seller": "501599746"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210429_200454": {
+  "file": "images/20210429_200454.jpg",
+  "fields": {
+   "invoice_number": "FT 0440002161010517/003865",
+   "invoice_date": "2019-07-15",
+   "total": 8.61,
+   "tax": "__skip__",
+   "seller": "pingo doce"
+  },
+  "raw_label": {
+   "company": "pingo doce",
+   "date": "2019-07-15",
+   "address": "r actor antonio silva n7,1649-033 lisboa",
+   "total": "8,61",
+   "invoice_number": "FT 0440002161010517/003865",
+   "nif_buyer": "510776914",
+   "iva_amount": "0,62",
+   "nif_seller": "500829993"
+  },
+  "label_fix": "two VAT amounts, too faint to confirm",
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210429_201107": {
+  "file": "images/20210429_201107.jpg",
+  "fields": {
+   "invoice_number": "FT 04400011901010617/002925",
+   "invoice_date": "2019-07-02",
+   "total": 14.97,
+   "tax": 2.8,
+   "seller": "pingo doce"
+  },
+  "raw_label": {
+   "company": "pingo doce",
+   "date": "2019-07-02",
+   "address": "r actor antonio silva, n7, 1649-033 lisboa",
+   "total": "14,97",
+   "invoice_number": "FT 04400011901010617/002925",
+   "nif_buyer": "510776914",
+   "iva_amount": "2,80",
+   "nif_seller": "500829993"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210429_201241": {
+  "file": "images/20210429_201241.jpg",
+  "fields": {
+   "invoice_number": "FT 04400021901010617/003754",
+   "invoice_date": "2019-07-08",
+   "total": 6.76,
+   "tax": 0.38,
+   "seller": "pingo doce"
+  },
+  "raw_label": {
+   "company": "pingo doce",
+   "date": "2019-07-08",
+   "address": "r actor antónio silva, n7, 1649-033",
+   "total": "6,76",
+   "invoice_number": "FT 04400021901010617/003754",
+   "nif_buyer": "510776914",
+   "iva_amount": "0,38",
+   "nif_seller": "500829993"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210429_201458": {
+  "file": "images/20210429_201458.jpg",
+  "fields": {
+   "invoice_number": "FT 04400011901010617/003055",
+   "invoice_date": "2019-07-11",
+   "total": 1.98,
+   "tax": 0.11,
+   "seller": "tomas ribeiro"
+  },
+  "raw_label": {
+   "company": "tomas ribeiro",
+   "date": "2019-07-11",
+   "address": "r actor antonio silva, n7, 1649-033 lisboa",
+   "total": "1,98",
+   "invoice_number": "FT 04400011901010617/003055",
+   "nif_buyer": "510776914",
+   "iva_amount": "0.11",
+   "nif_seller": "500829993"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210429_211116": {
+  "file": "images/20210429_211116.jpg",
+  "fields": {
+   "invoice_number": "FT 021140220190102/00007068",
+   "invoice_date": "2019-08-08",
+   "total": 1.98,
+   "tax": 0.11,
+   "seller": "dia portugal"
+  },
+  "raw_label": {
+   "company": "dia portugal",
+   "date": "2019-08-08",
+   "address": "qta fonte edf alvares cabral 02770-190 paco arcos",
+   "total": "1,98",
+   "invoice_number": "FT 021140220190102/00007068",
+   "nif_buyer": "510776914",
+   "iva_amount": "0,11",
+   "nif_seller": "PT503003808"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210429_214123": {
+  "file": "images/20210429_214123.jpg",
+  "fields": {
+   "invoice_number": "36706120190058/260",
+   "invoice_date": "2019-10-23",
+   "total": 5.0,
+   "tax": 0.93,
+   "seller": "ikea"
+  },
+  "raw_label": {
+   "company": "ikea",
+   "date": "2019-10-23",
+   "address": "en250, r 28 setembro, 2660-001 frielas",
+   "total": "5,00",
+   "invoice_number": "36706120190058/260",
+   "nif_buyer": "510776914",
+   "iva_amount": "0,93",
+   "nif_seller": "505116654"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210429_220600": {
+  "file": "images/20210429_220600.jpg",
+  "fields": {
+   "invoice_number": "FT 022/3726",
+   "invoice_date": "2019-10-16",
+   "total": 12.0,
+   "tax": 1.38,
+   "seller": "fabrica da nata"
+  },
+  "raw_label": {
+   "company": "fabrica da nata",
+   "date": "2019-10-16",
+   "address": "praca dos restauradores n.62-68 1250-110 lisboa",
+   "total": "12.00",
+   "invoice_number": "FT 022/3726",
+   "nif_buyer": "510776914",
+   "iva_amount": "1.38",
+   "nif_seller": "504273183"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210429_222207": {
+  "file": "images/20210429_222207.jpg",
+  "fields": {
+   "invoice_number": "FT 08280051901010618/004806",
+   "invoice_date": "2019-11-26",
+   "total": 4.99,
+   "tax": 0.93,
+   "seller": "pingo doce"
+  },
+  "raw_label": {
+   "company": "pingo doce",
+   "date": "26-11-2019",
+   "address": "r actor antonio silva, n7, 1649-033 lisboa",
+   "total": "4,99",
+   "invoice_number": "FT 08280051901010618/004806",
+   "nif_buyer": "510776914",
+   "iva_amount": "0,93",
+   "nif_seller": "500829993"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210507_174327": {
+  "file": "images/20210507_174327.jpg",
+  "fields": {
+   "invoice_number": "012010004707FAAA00000118332019/000035825",
+   "invoice_date": "2019-10-31",
+   "total": 20.0,
+   "tax": 3.74,
+   "seller": "galp"
+  },
+  "raw_label": {
+   "company": "galp",
+   "date": "31-10-19",
+   "address": "loteamento casal troca lote 2 2675-626 odivelas",
+   "total": "20",
+   "invoice_number": "012010004707FAAA00000118332019/000035825",
+   "nif_buyer": "510776914",
+   "iva_amount": "3.74",
+   "nif_seller": "PT508799589"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210508_174653": {
+  "file": "images/20210508_174653.jpg",
+  "fields": {
+   "invoice_number": "FTR 6/17585",
+   "invoice_date": "2018-11-11",
+   "total": 40.2,
+   "tax": 7.52,
+   "seller": "botaminuto"
+  },
+  "raw_label": {
+   "company": "botaminuto",
+   "date": "2018-11-11",
+   "address": "centro comercial amoreiras, loja 5041 1070 lisboa",
+   "total": "40.20",
+   "invoice_number": "FTR 6/17585",
+   "nif_buyer": "510776914",
+   "iva_amount": "7.52",
+   "nif_seller": "506175502"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210508_175407": {
+  "file": "images/20210508_175407.jpg",
+  "fields": {
+   "invoice_number": "FS 05011031802/0108782",
+   "invoice_date": "2018-06-06",
+   "total": 0.35,
+   "tax": null,
+   "seller": "concessão rodoviária"
+  },
+  "raw_label": {
+   "company": "concessão rodoviária",
+   "date": "2018-06-06",
+   "address": "ca da torre da aguilha - edifício brisa -5-599 são domingos de rana",
+   "total": "0,35",
+   "invoice_number": "FS 05011031802/0108782",
+   "nif_buyer": "",
+   "iva_amount": "",
+   "nif_seller": "502 790 024"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210508_180901": {
+  "file": "images/20210508_180901.jpg",
+  "fields": {
+   "invoice_number": "FS 1A1801/4806",
+   "invoice_date": "2018-06-05",
+   "total": 33.0,
+   "tax": 6.17,
+   "seller": "rogerio pais, lda"
+  },
+  "raw_label": {
+   "company": "rogerio pais, lda",
+   "date": "2018-06-05",
+   "address": "avenida almirante reis, 9-e 1150-007 lisboa",
+   "total": "26,83",
+   "invoice_number": "FS 1A1801/4806",
+   "nif_buyer": "510776914",
+   "iva_amount": "6,17",
+   "nif_seller": "500544000"
+  },
+  "label_fix": "photo shows Eur 33,00; the label's 26.83 is the amount before VAT",
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210508_204423": {
+  "file": "images/20210508_204423.jpg",
+  "fields": {
+   "invoice_number": "__skip__",
+   "invoice_date": "2018-07-23",
+   "total": 25.01,
+   "tax": 4.68,
+   "seller": "galp"
+  },
+  "raw_label": {
+   "company": "galp",
+   "date": "2018-07-23",
+   "address": "av da india 1400-207 lisboa",
+   "total": "25,01",
+   "invoice_number": "",
+   "nif_buyer": "510776914",
+   "iva_amount": "4.68",
+   "nif_seller": "510391346"
+  },
+  "label_fix": "number is crossed out and unreadable",
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210508_235847": {
+  "file": "images/20210508_235847.jpg",
+  "fields": {
+   "invoice_number": "B / 1439",
+   "invoice_date": "2021-04-14",
+   "total": 18.99,
+   "tax": 1.07,
+   "seller": "tozeli - comercio de carnes lda"
+  },
+  "raw_label": {
+   "company": "tozeli - comercio de carnes lda",
+   "date": "2021/04/14",
+   "address": "rua carlos seixas , 127 - a 3030-177 coimbra",
+   "total": "18,99",
+   "invoice_number": "B / 1439",
+   "nif_buyer": "121653897",
+   "iva_amount": "1,07",
+   "nif_seller": "506 390 276"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210509_001436": {
+  "file": "images/20210509_001436.jpg",
+  "fields": {
+   "invoice_number": "Y Y009 / 24485",
+   "invoice_date": "2020-10-23",
+   "total": 1.85,
+   "tax": 0.1,
+   "seller": "farmacia sao jose"
+  },
+  "raw_label": {
+   "company": "farmacia sao jose",
+   "date": "23-10-2020",
+   "address": "av, calouste gulbenkian lote 5 r-c 3000-092 coimbra",
+   "total": "1,85",
+   "invoice_number": "Y Y009 / 24485",
+   "nif_buyer": "",
+   "iva_amount": "0,10",
+   "nif_seller": "503964387"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ },
+ "20210509_002654": {
+  "file": "images/20210509_002654.jpg",
+  "fields": {
+   "invoice_number": "92 A / 2019445658",
+   "invoice_date": "2021-05-03",
+   "total": 9.4,
+   "tax": 1.03,
+   "seller": "moinho velho padaria"
+  },
+  "raw_label": {
+   "company": "moinho velho padaria",
+   "date": "03-05-2021",
+   "address": "av . dr. jorge anjinho , lote 7/8 3030-482 coimbra",
+   "total": "9,40",
+   "invoice_number": "92 A / 2019445658",
+   "nif_buyer": "121653897",
+   "iva_amount": "1,03",
+   "nif_seller": "506 668 720"
+  },
+  "label_fix": null,
+  "situations": [
+   "NOT_INR",
+   "ALREADY_PAID",
+   "NO_CLIENT_CONTACT",
+   "NO_DUE_DATE"
+  ]
+ }
+}

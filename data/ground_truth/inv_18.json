@@ -1,0 +1,40 @@
+{
+  "file": "inv_18.png",
+  "layout": "tutor",
+  "format": "png",
+  "quality": "clean",
+  "seeded_problem": null,
+  "note": null,
+  "expected_flags": [],
+  "fields": {
+    "client_name": "Sunita Joshi",
+    "client_phone": "98290 11122",
+    "client_email": null,
+    "invoice_number": "NG-NOV-217",
+    "invoice_date": "2026-11-19",
+    "due_date": "2026-12-17",
+    "line_items": [
+      {
+        "description": "Study material",
+        "quantity": 1,
+        "rate": 1150,
+        "amount": 1150
+      },
+      {
+        "description": "Chemistry doubt sessions",
+        "quantity": 8,
+        "rate": 600,
+        "amount": 4800
+      },
+      {
+        "description": "Physics tuition - classes",
+        "quantity": 10,
+        "rate": 700,
+        "amount": 7000
+      }
+    ],
+    "subtotal": 12950,
+    "tax": null,
+    "total": 12950
+  }
+}

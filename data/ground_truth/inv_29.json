@@ -1,0 +1,34 @@
+{
+  "file": "inv_29.jpg",
+  "layout": "handwritten",
+  "format": "photo",
+  "quality": "low",
+  "seeded_problem": null,
+  "note": "no due date printed; due date = invoice date + payment terms",
+  "expected_flags": [],
+  "fields": {
+    "client_name": "Saffron Tours & Travels",
+    "client_phone": "98765 43210",
+    "client_email": "billing@saffrontours.example",
+    "invoice_number": "AD/26-27/009",
+    "invoice_date": "2026-12-01",
+    "due_date": "2026-12-16",
+    "line_items": [
+      {
+        "description": "Product photography (half day)",
+        "quantity": 1,
+        "rate": 11000,
+        "amount": 11000
+      },
+      {
+        "description": "Colour grading",
+        "quantity": 1,
+        "rate": 3900,
+        "amount": 3900
+      }
+    ],
+    "subtotal": 14900,
+    "tax": null,
+    "total": 14900
+  }
+}

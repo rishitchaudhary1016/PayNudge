@@ -1,0 +1,28 @@
+{
+  "file": "inv_14.pdf",
+  "layout": "letter",
+  "format": "pdf",
+  "quality": "clean",
+  "seeded_problem": null,
+  "note": null,
+  "expected_flags": [],
+  "fields": {
+    "client_name": "Zestly Foods Pvt Ltd",
+    "client_phone": "+91 98123 45670",
+    "client_email": "finance@zestly.example",
+    "invoice_number": "INV00227",
+    "invoice_date": "2026-11-22",
+    "due_date": "2027-01-07",
+    "line_items": [
+      {
+        "description": "Payment gateway integration",
+        "quantity": 1,
+        "rate": 8000,
+        "amount": 8000
+      }
+    ],
+    "subtotal": 8000,
+    "tax": null,
+    "total": 8000
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "file": "inv_06.pdf",
+  "layout": "classic",
+  "format": "pdf",
+  "quality": "clean",
+  "seeded_problem": "total_mismatch",
+  "note": null,
+  "expected_flags": [
+    "TOTALS_MISMATCH"
+  ],
+  "fields": {
+    "client_name": "UrbanNest Interiors",
+    "client_phone": "99200 31415",
+    "client_email": "accounts@urbannest.example",
+    "invoice_number": "AD/26-27/186",
+    "invoice_date": "2026-11-18",
+    "due_date": "2026-12-30",
+    "line_items": [
+      {
+        "description": "Logo design (3 concepts)",
+        "quantity": 1,
+        "rate": 17900,
+        "amount": 17900
+      },
+      {
+        "description": "Revisions (per round)",
+        "quantity": 1,
+        "rate": 1600,
+        "amount": 1600
+      },
+      {
+        "description": "Packaging label design",
+        "quantity": 1,
+        "rate": 4800,
+        "amount": 4800
+      }
+    ],
+    "subtotal": 24300,
+    "tax": null,
+    "total": 25300
+  }
+}

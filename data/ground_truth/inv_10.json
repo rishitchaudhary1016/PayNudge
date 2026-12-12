@@ -1,0 +1,36 @@
+{
+  "file": "inv_10.pdf",
+  "layout": "classic",
+  "format": "pdf",
+  "quality": "clean",
+  "seeded_problem": "duplicate",
+  "note": null,
+  "expected_flags": [
+    "DUPLICATE"
+  ],
+  "fields": {
+    "client_name": "Farhan Qureshi",
+    "client_phone": "+91 97111 23344",
+    "client_email": null,
+    "invoice_number": "RV-NOV-193",
+    "invoice_date": "2026-11-21",
+    "due_date": "2027-01-15",
+    "line_items": [
+      {
+        "description": "Logo design (3 concepts)",
+        "quantity": 1,
+        "rate": 10800,
+        "amount": 10800
+      },
+      {
+        "description": "Revisions (per round)",
+        "quantity": 4,
+        "rate": 1850,
+        "amount": 7400
+      }
+    ],
+    "subtotal": 18200,
+    "tax": null,
+    "total": 18200
+  }
+}

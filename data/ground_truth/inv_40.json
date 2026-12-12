@@ -1,0 +1,40 @@
+{
+  "file": "inv_40.txt",
+  "layout": "whatsapp",
+  "format": "txt",
+  "quality": "clean",
+  "seeded_problem": null,
+  "note": null,
+  "expected_flags": [],
+  "fields": {
+    "client_name": "UrbanNest Interiors",
+    "client_phone": "99200 31415",
+    "client_email": "accounts@urbannest.example",
+    "invoice_number": "RV-DEC-49",
+    "invoice_date": "2026-12-08",
+    "due_date": "2026-12-22",
+    "line_items": [
+      {
+        "description": "Video editing - YouTube videos",
+        "quantity": 3,
+        "rate": 3500,
+        "amount": 10500
+      },
+      {
+        "description": "Thumbnail design",
+        "quantity": 2,
+        "rate": 450,
+        "amount": 900
+      },
+      {
+        "description": "Reel editing",
+        "quantity": 6,
+        "rate": 1500,
+        "amount": 9000
+      }
+    ],
+    "subtotal": 20400,
+    "tax": null,
+    "total": 20400
+  }
+}

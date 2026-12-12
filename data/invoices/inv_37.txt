@@ -1,0 +1,27 @@
+From: Vikram Rao <vikram@raoadvisory.example>
+To: client
+Subject: Invoice #0059 - Rao Advisory
+
+Dear Chaiwala Cafe,
+
+Please find my invoice below.
+
+Invoice number : #0059
+Invoice date   : 2026-11-17
+Due date       : 2026-12-31
+
+Bill to:
+Chaiwala Cafe
+Phone: 98450 12398
+
+Item                                      Qty          Rate        Amount
+Market research report                      1 Rs. 16,700.00 Rs. 16,700.00
+
+Subtotal: Rs. 16,700.00
+Total payable: Rs. 16,700.00
+
+UPI: raoadvisory@okaxis
+
+Regards,
+Vikram Rao
+Rao Advisory | +91 98190 55667

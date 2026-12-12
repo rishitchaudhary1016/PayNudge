@@ -1,0 +1,1 @@
+{"company": "farmacia sao jose", "date": "23-10-2020", "address": "av, calouste gulbenkian lote 5 r-c 3000-092 coimbra", "total": "1,85", "invoice_number": "Y Y009 / 24485", "nif_buyer": "", "iva_amount": "0,10", "nif_seller": "503964387"}

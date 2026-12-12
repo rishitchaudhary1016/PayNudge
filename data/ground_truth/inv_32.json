@@ -1,0 +1,30 @@
+{
+  "file": "inv_32.pdf",
+  "layout": "gst",
+  "format": "scan",
+  "quality": "medium",
+  "seeded_problem": "high_amount",
+  "note": null,
+  "expected_flags": [
+    "HIGH_AMOUNT"
+  ],
+  "fields": {
+    "client_name": "UrbanNest Interiors",
+    "client_phone": "99200 31415",
+    "client_email": "accounts@urbannest.example",
+    "invoice_number": "IS-DEC-32",
+    "invoice_date": "2026-12-09",
+    "due_date": "2026-12-22",
+    "line_items": [
+      {
+        "description": "Landing page",
+        "quantity": 1,
+        "rate": 69000,
+        "amount": 69000
+      }
+    ],
+    "subtotal": 69000,
+    "tax": 12420.0,
+    "total": 81420.0
+  }
+}

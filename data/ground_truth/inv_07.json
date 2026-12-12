@@ -1,0 +1,36 @@
+{
+  "file": "inv_07.pdf",
+  "layout": "minimal",
+  "format": "pdf",
+  "quality": "clean",
+  "seeded_problem": "missing_due",
+  "note": null,
+  "expected_flags": [
+    "MISSING_FIELD"
+  ],
+  "fields": {
+    "client_name": "Farhan Qureshi",
+    "client_phone": "+91 97111 23344",
+    "client_email": null,
+    "invoice_number": "AD-23",
+    "invoice_date": "2026-11-29",
+    "due_date": null,
+    "line_items": [
+      {
+        "description": "Brand style guide",
+        "quantity": 1,
+        "rate": 10300,
+        "amount": 10300
+      },
+      {
+        "description": "Revisions (per round)",
+        "quantity": 4,
+        "rate": 1100,
+        "amount": 4400
+      }
+    ],
+    "subtotal": 14700,
+    "tax": null,
+    "total": 14700
+  }
+}

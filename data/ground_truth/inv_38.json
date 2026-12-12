@@ -1,0 +1,28 @@
+{
+  "file": "inv_38.txt",
+  "layout": "whatsapp",
+  "format": "txt",
+  "quality": "clean",
+  "seeded_problem": null,
+  "note": null,
+  "expected_flags": [],
+  "fields": {
+    "client_name": "Medha EdTech Pvt Ltd",
+    "client_phone": "+91 80950 27182",
+    "client_email": "finance@medhaedtech.example",
+    "invoice_number": "AD-DEC-156",
+    "invoice_date": "2026-12-06",
+    "due_date": "2026-12-23",
+    "line_items": [
+      {
+        "description": "Video editing - YouTube videos",
+        "quantity": 6,
+        "rate": 3800,
+        "amount": 22800
+      }
+    ],
+    "subtotal": 22800,
+    "tax": null,
+    "total": 22800
+  }
+}

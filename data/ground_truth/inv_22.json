@@ -1,0 +1,34 @@
+{
+  "file": "inv_22.png",
+  "layout": "gst",
+  "format": "png",
+  "quality": "clean",
+  "seeded_problem": null,
+  "note": null,
+  "expected_flags": [],
+  "fields": {
+    "client_name": "GreenLeaf Organics",
+    "client_phone": "+91 99001 22113",
+    "client_email": "ops@greenleaf.example",
+    "invoice_number": "#0222",
+    "invoice_date": "2026-11-16",
+    "due_date": "2027-01-04",
+    "line_items": [
+      {
+        "description": "Hosting setup and deployment",
+        "quantity": 1,
+        "rate": 2600,
+        "amount": 2600
+      },
+      {
+        "description": "Website development - 5 pages",
+        "quantity": 1,
+        "rate": 26400,
+        "amount": 26400
+      }
+    ],
+    "subtotal": 29000,
+    "tax": 5220.0,
+    "total": 34220.0
+  }
+}

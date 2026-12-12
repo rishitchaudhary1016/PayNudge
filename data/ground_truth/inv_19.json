@@ -1,0 +1,42 @@
+{
+  "file": "inv_19.png",
+  "layout": "classic",
+  "format": "png",
+  "quality": "clean",
+  "seeded_problem": "line_mismatch",
+  "note": null,
+  "expected_flags": [
+    "TOTALS_MISMATCH"
+  ],
+  "fields": {
+    "client_name": "Aditya Bansal",
+    "client_phone": null,
+    "client_email": "aditya.bansal@example.com",
+    "invoice_number": "INV-2026-185",
+    "invoice_date": "2026-11-27",
+    "due_date": "2026-12-26",
+    "line_items": [
+      {
+        "description": "Reel editing",
+        "quantity": 6,
+        "rate": 1500,
+        "amount": 8000
+      },
+      {
+        "description": "Video editing - YouTube videos",
+        "quantity": 4,
+        "rate": 4400,
+        "amount": 17600
+      },
+      {
+        "description": "Product photography (half day)",
+        "quantity": 1,
+        "rate": 8100,
+        "amount": 8100
+      }
+    ],
+    "subtotal": 33700,
+    "tax": 6066.0,
+    "total": 39766.0
+  }
+}

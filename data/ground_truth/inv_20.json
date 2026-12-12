@@ -1,0 +1,36 @@
+{
+  "file": "inv_20.png",
+  "layout": "minimal",
+  "format": "png",
+  "quality": "clean",
+  "seeded_problem": "duplicate",
+  "note": null,
+  "expected_flags": [
+    "DUPLICATE"
+  ],
+  "fields": {
+    "client_name": "Nimbus Realty LLP",
+    "client_phone": null,
+    "client_email": "payables@nimbusrealty.example",
+    "invoice_number": "#0211",
+    "invoice_date": "2026-12-09",
+    "due_date": "2026-12-20",
+    "line_items": [
+      {
+        "description": "Brand style guide",
+        "quantity": 1,
+        "rate": 11600,
+        "amount": 11600
+      },
+      {
+        "description": "Social media post designs",
+        "quantity": 5,
+        "rate": 800,
+        "amount": 4000
+      }
+    ],
+    "subtotal": 15600,
+    "tax": 0.0,
+    "total": 15600
+  }
+}

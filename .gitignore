@@ -1,0 +1,26 @@
+# Secrets - never commit
+.env
+.env.*
+!.env.example
+
+# Python / tools
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.streamlit/secrets.toml
+
+# Local data created when you run the app
+data/paynudge.db
+data/*.db
+eval/results/*.db
+paynudge.zip
+
+# Real Indian invoices: no licence and real personal data, local only
+data/real/india/
+# Hand-checked truth for the Indian set contains personal data: local only
+eval/real/build_india.py
+# Raw output of scripts/record_demo_video.py
+demo_video/
+data/video_demo.db

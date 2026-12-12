@@ -1,0 +1,36 @@
+{
+  "file": "inv_36.txt",
+  "layout": "whatsapp",
+  "format": "txt",
+  "quality": "clean",
+  "seeded_problem": "missing_due",
+  "note": null,
+  "expected_flags": [
+    "MISSING_FIELD"
+  ],
+  "fields": {
+    "client_name": "Bright Minds Coaching",
+    "client_phone": "91234 56780",
+    "client_email": "accounts@brightminds.example",
+    "invoice_number": "NG-DEC-29",
+    "invoice_date": "2026-12-05",
+    "due_date": null,
+    "line_items": [
+      {
+        "description": "Physics tuition - classes",
+        "quantity": 10,
+        "rate": 950,
+        "amount": 9500
+      },
+      {
+        "description": "Chemistry doubt sessions",
+        "quantity": 6,
+        "rate": 600,
+        "amount": 3600
+      }
+    ],
+    "subtotal": 13100,
+    "tax": null,
+    "total": 13100
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "file": "inv_04.pdf",
+  "layout": "tutor",
+  "format": "pdf",
+  "quality": "clean",
+  "seeded_problem": null,
+  "note": null,
+  "expected_flags": [],
+  "fields": {
+    "client_name": "Harpreet Kaur",
+    "client_phone": "98140 22331",
+    "client_email": null,
+    "invoice_number": "RV/26-27/067",
+    "invoice_date": "2026-11-18",
+    "due_date": "2027-01-01",
+    "line_items": [
+      {
+        "description": "Chemistry doubt sessions",
+        "quantity": 8,
+        "rate": 550,
+        "amount": 4400
+      }
+    ],
+    "subtotal": 4400,
+    "tax": null,
+    "total": 4400
+  }
+}

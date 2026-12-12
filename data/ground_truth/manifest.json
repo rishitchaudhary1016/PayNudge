@@ -1,0 +1,347 @@
+{
+ "eval_today": "2026-12-11",
+ "invoices": [
+  {
+   "file": "inv_01.pdf",
+   "layout": "classic",
+   "format": "pdf",
+   "quality": "clean",
+   "seeded_problem": null,
+   "expected_flags": []
+  },
+  {
+   "file": "inv_02.pdf",
+   "layout": "minimal",
+   "format": "pdf",
+   "quality": "clean",
+   "seeded_problem": null,
+   "expected_flags": []
+  },
+  {
+   "file": "inv_03.pdf",
+   "layout": "gst",
+   "format": "pdf",
+   "quality": "clean",
+   "seeded_problem": null,
+   "expected_flags": []
+  },
+  {
+   "file": "inv_04.pdf",
+   "layout": "tutor",
+   "format": "pdf",
+   "quality": "clean",
+   "seeded_problem": null,
+   "expected_flags": []
+  },
+  {
+   "file": "inv_05.pdf",
+   "layout": "letter",
+   "format": "pdf",
+   "quality": "clean",
+   "seeded_problem": null,
+   "expected_flags": []
+  },
+  {
+   "file": "inv_06.pdf",
+   "layout": "classic",
+   "format": "pdf",
+   "quality": "clean",
+   "seeded_problem": "total_mismatch",
+   "expected_flags": [
+    "TOTALS_MISMATCH"
+   ]
+  },
+  {
+   "file": "inv_07.pdf",
+   "layout": "minimal",
+   "format": "pdf",
+   "quality": "clean",
+   "seeded_problem": "missing_due",
+   "expected_flags": [
+    "MISSING_FIELD"
+   ]
+  },
+  {
+   "file": "inv_08.pdf",
+   "layout": "gst",
+   "format": "pdf",
+   "quality": "clean",
+   "seeded_problem": "high_amount",
+   "expected_flags": [
+    "HIGH_AMOUNT"
+   ]
+  },
+  {
+   "file": "inv_09.pdf",
+   "layout": "classic",
+   "format": "pdf",
+   "quality": "clean",
+   "seeded_problem": "past_due",
+   "expected_flags": [
+    "PAST_DUE"
+   ]
+  },
+  {
+   "file": "inv_10.pdf",
+   "layout": "classic",
+   "format": "pdf",
+   "quality": "clean",
+   "seeded_problem": "duplicate",
+   "expected_flags": [
+    "DUPLICATE"
+   ]
+  },
+  {
+   "file": "inv_11.pdf",
+   "layout": "tutor",
+   "format": "pdf",
+   "quality": "clean",
+   "seeded_problem": null,
+   "expected_flags": []
+  },
+  {
+   "file": "inv_12.pdf",
+   "layout": "gst",
+   "format": "pdf",
+   "quality": "clean",
+   "seeded_problem": null,
+   "expected_flags": []
+  },
+  {
+   "file": "inv_13.pdf",
+   "layout": "minimal",
+   "format": "pdf",
+   "quality": "clean",
+   "seeded_problem": null,
+   "expected_flags": []
+  },
+  {
+   "file": "inv_14.pdf",
+   "layout": "letter",
+   "format": "pdf",
+   "quality": "clean",
+   "seeded_problem": null,
+   "expected_flags": []
+  },
+  {
+   "file": "inv_15.png",
+   "layout": "classic",
+   "format": "png",
+   "quality": "clean",
+   "seeded_problem": null,
+   "expected_flags": []
+  },
+  {
+   "file": "inv_16.png",
+   "layout": "gst",
+   "format": "png",
+   "quality": "clean",
+   "seeded_problem": null,
+   "expected_flags": []
+  },
+  {
+   "file": "inv_17.png",
+   "layout": "minimal",
+   "format": "png",
+   "quality": "clean",
+   "seeded_problem": null,
+   "expected_flags": []
+  },
+  {
+   "file": "inv_18.png",
+   "layout": "tutor",
+   "format": "png",
+   "quality": "clean",
+   "seeded_problem": null,
+   "expected_flags": []
+  },
+  {
+   "file": "inv_19.png",
+   "layout": "classic",
+   "format": "png",
+   "quality": "clean",
+   "seeded_problem": "line_mismatch",
+   "expected_flags": [
+    "TOTALS_MISMATCH"
+   ]
+  },
+  {
+   "file": "inv_20.png",
+   "layout": "minimal",
+   "format": "png",
+   "quality": "clean",
+   "seeded_problem": "duplicate",
+   "expected_flags": [
+    "DUPLICATE"
+   ]
+  },
+  {
+   "file": "inv_21.png",
+   "layout": "letter",
+   "format": "png",
+   "quality": "clean",
+   "seeded_problem": null,
+   "expected_flags": []
+  },
+  {
+   "file": "inv_22.png",
+   "layout": "gst",
+   "format": "png",
+   "quality": "clean",
+   "seeded_problem": null,
+   "expected_flags": []
+  },
+  {
+   "file": "inv_23.jpg",
+   "layout": "classic",
+   "format": "photo",
+   "quality": "low",
+   "seeded_problem": null,
+   "expected_flags": []
+  },
+  {
+   "file": "inv_24.jpg",
+   "layout": "minimal",
+   "format": "photo",
+   "quality": "low",
+   "seeded_problem": null,
+   "expected_flags": []
+  },
+  {
+   "file": "inv_25.jpg",
+   "layout": "gst",
+   "format": "photo",
+   "quality": "low",
+   "seeded_problem": "total_mismatch",
+   "expected_flags": [
+    "TOTALS_MISMATCH"
+   ]
+  },
+  {
+   "file": "inv_26.jpg",
+   "layout": "tutor",
+   "format": "photo",
+   "quality": "low",
+   "seeded_problem": "past_due",
+   "expected_flags": [
+    "PAST_DUE"
+   ]
+  },
+  {
+   "file": "inv_27.jpg",
+   "layout": "handwritten",
+   "format": "photo",
+   "quality": "low",
+   "seeded_problem": null,
+   "expected_flags": []
+  },
+  {
+   "file": "inv_28.jpg",
+   "layout": "handwritten",
+   "format": "photo",
+   "quality": "low",
+   "seeded_problem": null,
+   "expected_flags": []
+  },
+  {
+   "file": "inv_29.jpg",
+   "layout": "handwritten",
+   "format": "photo",
+   "quality": "low",
+   "seeded_problem": null,
+   "expected_flags": []
+  },
+  {
+   "file": "inv_30.jpg",
+   "layout": "classic",
+   "format": "photo",
+   "quality": "low",
+   "seeded_problem": null,
+   "expected_flags": []
+  },
+  {
+   "file": "inv_31.pdf",
+   "layout": "classic",
+   "format": "scan",
+   "quality": "medium",
+   "seeded_problem": null,
+   "expected_flags": []
+  },
+  {
+   "file": "inv_32.pdf",
+   "layout": "gst",
+   "format": "scan",
+   "quality": "medium",
+   "seeded_problem": "high_amount",
+   "expected_flags": [
+    "HIGH_AMOUNT"
+   ]
+  },
+  {
+   "file": "inv_33.pdf",
+   "layout": "tutor",
+   "format": "scan",
+   "quality": "medium",
+   "seeded_problem": null,
+   "expected_flags": []
+  },
+  {
+   "file": "inv_34.pdf",
+   "layout": "minimal",
+   "format": "scan",
+   "quality": "medium",
+   "seeded_problem": null,
+   "expected_flags": []
+  },
+  {
+   "file": "inv_35.txt",
+   "layout": "whatsapp",
+   "format": "txt",
+   "quality": "clean",
+   "seeded_problem": null,
+   "expected_flags": []
+  },
+  {
+   "file": "inv_36.txt",
+   "layout": "whatsapp",
+   "format": "txt",
+   "quality": "clean",
+   "seeded_problem": "missing_due",
+   "expected_flags": [
+    "MISSING_FIELD"
+   ]
+  },
+  {
+   "file": "inv_37.txt",
+   "layout": "email",
+   "format": "txt",
+   "quality": "clean",
+   "seeded_problem": null,
+   "expected_flags": []
+  },
+  {
+   "file": "inv_38.txt",
+   "layout": "whatsapp",
+   "format": "txt",
+   "quality": "clean",
+   "seeded_problem": null,
+   "expected_flags": []
+  },
+  {
+   "file": "inv_39.txt",
+   "layout": "email",
+   "format": "txt",
+   "quality": "clean",
+   "seeded_problem": null,
+   "expected_flags": []
+  },
+  {
+   "file": "inv_40.txt",
+   "layout": "whatsapp",
+   "format": "txt",
+   "quality": "clean",
+   "seeded_problem": null,
+   "expected_flags": []
+  }
+ ]
+}

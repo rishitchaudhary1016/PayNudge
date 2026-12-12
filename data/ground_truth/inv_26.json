@@ -1,0 +1,30 @@
+{
+  "file": "inv_26.jpg",
+  "layout": "tutor",
+  "format": "photo",
+  "quality": "low",
+  "seeded_problem": "past_due",
+  "note": null,
+  "expected_flags": [
+    "PAST_DUE"
+  ],
+  "fields": {
+    "client_name": "Deepak Malhotra",
+    "client_phone": "+91 94130 55443",
+    "client_email": null,
+    "invoice_number": "INV00062",
+    "invoice_date": "2026-11-27",
+    "due_date": "2026-12-04",
+    "line_items": [
+      {
+        "description": "Mock test and evaluation",
+        "quantity": 2,
+        "rate": 1350,
+        "amount": 2700
+      }
+    ],
+    "subtotal": 2700,
+    "tax": null,
+    "total": 2700
+  }
+}

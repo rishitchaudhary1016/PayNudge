@@ -1,0 +1,28 @@
+{
+  "file": "inv_05.pdf",
+  "layout": "letter",
+  "format": "pdf",
+  "quality": "clean",
+  "seeded_problem": null,
+  "note": "no due date printed; due date = invoice date + payment terms",
+  "expected_flags": [],
+  "fields": {
+    "client_name": "Farhan Qureshi",
+    "client_phone": "+91 97111 23344",
+    "client_email": null,
+    "invoice_number": "VR-125",
+    "invoice_date": "2026-12-01",
+    "due_date": "2026-12-31",
+    "line_items": [
+      {
+        "description": "Market research report",
+        "quantity": 1,
+        "rate": 25800,
+        "amount": 25800
+      }
+    ],
+    "subtotal": 25800,
+    "tax": 4644.0,
+    "total": 30444.0
+  }
+}

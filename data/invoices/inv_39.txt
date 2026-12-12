@@ -1,0 +1,30 @@
+From: Arjun Mehta <arjun@buildwitharjun.example>
+To: client
+Subject: Invoice INV00178 - Arjun Mehta - Web & App Development
+
+Dear Chaiwala Cafe,
+
+Please find my invoice below.
+
+Invoice number : INV00178
+Invoice date   : December 03, 2026
+Due date       : December 26, 2026
+
+Bill to:
+Chaiwala Cafe
+Phone: 98450 12398
+
+Item                                      Qty          Rate        Amount
+Hosting setup and deployment                1  INR 2,900.00  INR 2,900.00
+Landing page                                1 INR 11,200.00 INR 11,200.00
+Payment gateway integration                 1 INR 13,100.00 INR 13,100.00
+
+Subtotal: INR 27,200.00
+GST @ 18%: INR 4,896.00
+Total payable: INR 32,096.00
+
+UPI: arjun.m@okhdfcbank
+
+Regards,
+Arjun Mehta
+Arjun Mehta - Web & App Development | +91 99860 77881

@@ -1,0 +1,2406 @@
+{
+ "20210215_164751": {
+  "data": {
+   "client_name": null,
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "FS 001715012020/016320",
+   "invoice_date": "2020-12-02",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "UTENSILIOS NA",
+     "quantity": 1,
+     "rate": 7.99,
+     "amount": 7.99
+    }
+   ],
+   "subtotal": 6.5,
+   "tax": 1.49,
+   "total": 7.99,
+   "amount_due": 0,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 3.4
+ },
+ "20210215_165304": {
+  "data": {
+   "client_name": "Consumidor Final",
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "FS 202000905/052823",
+   "invoice_date": "2020-11-18",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "PILHA ALCALI LR54 V10GA LEXMAN",
+     "quantity": 3,
+     "rate": 0.69,
+     "amount": null
+    },
+    {
+     "description": "FITA CALAF BORR PERFIL D TESA 6HX9MM BR",
+     "quantity": null,
+     "rate": null,
+     "amount": 8.49
+    },
+    {
+     "description": "SORTIDO FELTROS ADES 175 PCS",
+     "quantity": 2,
+     "rate": 3.29,
+     "amount": 6.58
+    },
+    {
+     "description": "12 GOTAS ADESIVAS D13MM TRANSP",
+     "quantity": null,
+     "rate": null,
+     "amount": 3.49
+    },
+    {
+     "description": "24 GOTAS ADES STANDERS D8MM TRANSP",
+     "quantity": null,
+     "rate": null,
+     "amount": 2.99
+    }
+   ],
+   "subtotal": 23.62,
+   "tax": 4.42,
+   "total": 23.62,
+   "amount_due": null,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 15.2
+ },
+ "20210215_165813": {
+  "data": {
+   "client_name": "Consumidor final",
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "VBO 21103/281",
+   "invoice_date": "2021-01-04",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "CHOCOLATE COINS NET",
+     "quantity": 1.0,
+     "rate": 1.0,
+     "amount": 1.0
+    },
+    {
+     "description": "PLANNER W BULLETS NE",
+     "quantity": 1.0,
+     "rate": 4.0,
+     "amount": 4.0
+    },
+    {
+     "description": "SKIPPING ROPE",
+     "quantity": 1.0,
+     "rate": 3.0,
+     "amount": 3.0
+    },
+    {
+     "description": "BAG FABRIC LETTERS 6",
+     "quantity": 1.0,
+     "rate": 2.0,
+     "amount": 2.0
+    },
+    {
+     "description": "CHARGING CABLE USB-C",
+     "quantity": 1.0,
+     "rate": 4.0,
+     "amount": 4.0
+    }
+   ],
+   "subtotal": 11.38,
+   "tax": 2.62,
+   "total": 14.0,
+   "amount_due": null,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 3.84
+ },
+ "20210215_165839": {
+  "data": {
+   "client_name": "Maria Assunlño cruz",
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "081F/5A642",
+   "invoice_date": "2020-12-17",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "Destino Coimbra",
+     "quantity": 1.0,
+     "rate": 24.4,
+     "amount": 24.4
+    }
+   ],
+   "subtotal": null,
+   "tax": 1.1,
+   "total": 19.52,
+   "amount_due": null,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.9,
+  "uncertain_fields": [
+   "client_name",
+   "subtotal"
+  ],
+  "latency_s": 10.13
+ },
+ "20210215_172426": {
+  "data": {
+   "client_name": null,
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "VBO 20103/71983",
+   "invoice_date": "2020-12-30",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "3011278 PLACECARDS 6 HATS NE",
+     "quantity": 1.0,
+     "rate": 2.0,
+     "amount": 2.0
+    },
+    {
+     "description": "3027556 PARTY BLOWER HORNS I",
+     "quantity": 1.0,
+     "rate": 2.0,
+     "amount": 2.0
+    },
+    {
+     "description": "3011119 JEWELRY DISCO BALLS",
+     "quantity": 4.0,
+     "rate": 2.0,
+     "amount": 8.0
+    }
+   ],
+   "subtotal": 9.76,
+   "tax": 2.24,
+   "total": 12.0,
+   "amount_due": 0.0,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 7.93
+ },
+ "20210215_172440": {
+  "data": {
+   "client_name": "Consumidor Final",
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "FS 202000905/047865",
+   "invoice_date": "2020-10-14",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "REMOV GURDURA ORO POWER SCOPE J 4026700357851",
+     "quantity": null,
+     "rate": null,
+     "amount": null
+    },
+    {
+     "description": "50 ABRAC NYLON LEXMAN 5X200MM PR J 8424019481032",
+     "quantity": 50.0,
+     "rate": null,
+     "amount": 1.59
+    },
+    {
+     "description": "BLOCO CONFORT 6X2P+T 1,5M ANT. LEGRAND J 3414970833082",
+     "quantity": null,
+     "rate": null,
+     "amount": 17.39
+    }
+   ],
+   "subtotal": 24.37,
+   "tax": 4.55,
+   "total": 24.37,
+   "amount_due": null,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.85,
+  "uncertain_fields": [
+   "line_items"
+  ],
+  "latency_s": 9.15
+ },
+ "20210215_172535": {
+  "data": {
+   "client_name": null,
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "92 A/2019367434",
+   "invoice_date": "2021-01-06",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "requeijao/Anastacio",
+     "quantity": 2.0,
+     "rate": 2.5,
+     "amount": 5.0
+    },
+    {
+     "description": "Velhoses",
+     "quantity": 0.345,
+     "rate": 17.003,
+     "amount": 5.866
+    },
+    {
+     "description": "Pao Agua",
+     "quantity": 5.0,
+     "rate": 0.17,
+     "amount": 0.85
+    }
+   ],
+   "subtotal": 11.05,
+   "tax": 0.66,
+   "total": 11.71,
+   "amount_due": null,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 6.77
+ },
+ "20210215_172736": {
+  "data": {
+   "client_name": "Consumidor Final",
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "FS 20200903/069105",
+   "invoice_date": "2020-11-07",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "CALHA 40X40 LEERAND 2M BR J 3414971408487",
+     "quantity": null,
+     "rate": null,
+     "amount": 6.59
+    },
+    {
+     "description": "22 BARRAS COLA 8MM USO UNIVERSAL TRANSP J 8423303303081",
+     "quantity": 22.0,
+     "rate": null,
+     "amount": 2.69
+    },
+    {
+     "description": "PISTOLA COLAR SALKI 25W 8MM J 8423303303011",
+     "quantity": null,
+     "rate": null,
+     "amount": 4.99
+    },
+    {
+     "description": "2 ANGULOS PLANCS 40X40 LEGRAND BR J 8424167603676",
+     "quantity": 2.0,
+     "rate": null,
+     "amount": 2.69
+    },
+    {
+     "description": "BLOCO 3 TOMADAS 1.5M BRANCO J 3245066950013",
+     "quantity": null,
+     "rate": null,
+     "amount": 7.49
+    }
+   ],
+   "subtotal": 24.45,
+   "tax": 4.56,
+   "total": 24.45,
+   "amount_due": null,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 4.39
+ },
+ "20210215_172845": {
+  "data": {
+   "client_name": "Consumidor Final",
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "FS 20200904/046390",
+   "invoice_date": "2020-11-05",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "PISTOLA COLAR SALKI 60W 12MM J 8423303003608",
+     "quantity": null,
+     "rate": null,
+     "amount": 6.99
+    },
+    {
+     "description": "12 BARRAS COLA 12MM USO UNIVERSAL TRANSP J 8423303303562",
+     "quantity": 12.0,
+     "rate": null,
+     "amount": 2.99
+    }
+   ],
+   "subtotal": 9.98,
+   "tax": 1.87,
+   "total": 9.98,
+   "amount_due": null,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 6.48
+ },
+ "20210217_033819": {
+  "data": {
+   "client_name": null,
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "FS B05/199165",
+   "invoice_date": "2021-01-14",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "Café",
+     "quantity": 1.0,
+     "rate": 0.7,
+     "amount": 0.7
+    },
+    {
+     "description": "Bolo Rei",
+     "quantity": 0.98,
+     "rate": 17.0,
+     "amount": 16.66
+    }
+   ],
+   "subtotal": 17.36,
+   "tax": null,
+   "total": 17.36,
+   "amount_due": 0.0,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 2.69
+ },
+ "20210316_211331": {
+  "data": {
+   "client_name": "Consumidor Final",
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "FS 2/89013",
+   "invoice_date": "2021-03-05",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "Massa Eurotropico",
+     "quantity": 1.0,
+     "rate": 6.5,
+     "amount": 6.5
+    },
+    {
+     "description": "Pizza Tropical",
+     "quantity": 1.0,
+     "rate": 6.0,
+     "amount": 6.0
+    }
+   ],
+   "subtotal": null,
+   "tax": null,
+   "total": 12.5,
+   "amount_due": 0.0,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 2.38
+ },
+ "20210316_213356": {
+  "data": {
+   "client_name": "Cliente 121653897",
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "FT 1A2101/3509",
+   "invoice_date": "2021-02-27",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "Cereais Clusters Nestle",
+     "quantity": 1.0,
+     "rate": 3.67,
+     "amount": 3.67
+    },
+    {
+     "description": "Lata COMPAL Grao 410g",
+     "quantity": 1.0,
+     "rate": 1.1,
+     "amount": 1.1
+    },
+    {
+     "description": "Pure de Batata MAGGI em Flocos 250g",
+     "quantity": 1.0,
+     "rate": 2.71,
+     "amount": 2.71
+    },
+    {
+     "description": "Ovos Ovogal Cat.A-Classel. cx-6un",
+     "quantity": 4.0,
+     "rate": 1.0,
+     "amount": 4.0
+    },
+    {
+     "description": "Parolo un",
+     "quantity": 6.0,
+     "rate": 0.14,
+     "amount": 0.84
+    },
+    {
+     "description": "Banana Madeira",
+     "quantity": 0.795,
+     "rate": 2.99,
+     "amount": 2.38
+    },
+    {
+     "description": "Vinho Tinto JP Azeitao 2018 - 750ml",
+     "quantity": 7.0,
+     "rate": 2.69,
+     "amount": 18.83
+    },
+    {
+     "description": "Vinho Branco JP Moscatel 2018 750ml",
+     "quantity": 1.0,
+     "rate": 2.69,
+     "amount": 2.69
+    }
+   ],
+   "subtotal": 31.93,
+   "tax": 4.29,
+   "total": 36.22,
+   "amount_due": 0.0,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 12.53
+ },
+ "20210316_213440": {
+  "data": {
+   "client_name": null,
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "F U010/72561",
+   "invoice_date": "2020-12-02",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "MASCARA CIRURGICA 3 CAMADAS UNIDADE",
+     "quantity": 50,
+     "rate": 0.09,
+     "amount": 4.5
+    },
+    {
+     "description": "Dettol Gel Desinf Maos 50Ml",
+     "quantity": 3,
+     "rate": 2.34,
+     "amount": 7.02
+    },
+    {
+     "description": "Terderme Clean Alcool Gel Maos 500Ml",
+     "quantity": 1,
+     "rate": 3.05,
+     "amount": 3.05
+    }
+   ],
+   "subtotal": 13.75,
+   "tax": 0.82,
+   "total": 14.57,
+   "amount_due": null,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 11.13
+ },
+ "20210316_215850": {
+  "data": {
+   "client_name": "121653897",
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "FT 1A2101/3578",
+   "invoice_date": "2021-03-01",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "Batata Pre Frita 1kg",
+     "quantity": 2,
+     "rate": 2.15,
+     "amount": 4.3
+    },
+    {
+     "description": "Fiambre Fatias Finas NOBRE 100g",
+     "quantity": 2,
+     "rate": 1.2,
+     "amount": 2.4
+    },
+    {
+     "description": "Vinho Tinto Monte Velho 0.75L",
+     "quantity": 3,
+     "rate": 4.85,
+     "amount": 14.55
+    },
+    {
+     "description": "Vinho Tinto JP Azeitao 2018 - 750ml",
+     "quantity": 1,
+     "rate": 2.69,
+     "amount": 2.69
+    },
+    {
+     "description": "LixiVia NEOBLANC Roupa Tradicional 1L",
+     "quantity": 1,
+     "rate": 0.99,
+     "amount": 0.99
+    },
+    {
+     "description": "Vinho Branco Amanhecer 250ml",
+     "quantity": 2,
+     "rate": 0.5,
+     "amount": 1.0
+    },
+    {
+     "description": "Pasta de Dentes Aquafreh Junior",
+     "quantity": 1,
+     "rate": 2.75,
+     "amount": 2.75
+    },
+    {
+     "description": "Iogurte Aroma Morango Amanhecer 4x125g",
+     "quantity": 2,
+     "rate": 0.88,
+     "amount": 1.76
+    },
+    {
+     "description": "Ovos Ovogal Cat.A-Classel cx-6un",
+     "quantity": 2,
+     "rate": 1.0,
+     "amount": 2.0
+    },
+    {
+     "description": "Kiwi Hayward 30",
+     "quantity": 0.49,
+     "rate": 3.49,
+     "amount": 1.71
+    },
+    {
+     "description": "Maca Royal Gala 75/80",
+     "quantity": 0.96,
+     "rate": 1.8,
+     "amount": 1.73
+    },
+    {
+     "description": "Maca Golden 75/80",
+     "quantity": 0.65,
+     "rate": 1.75,
+     "amount": 1.14
+    }
+   ],
+   "subtotal": 32.5,
+   "tax": 4.52,
+   "total": 37.02,
+   "amount_due": 0.0,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 5.31
+ },
+ "20210318_114507": {
+  "data": {
+   "client_name": null,
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": null,
+   "invoice_date": "2019-01-09",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "COMPRA",
+     "quantity": null,
+     "rate": null,
+     "amount": 7.5
+    }
+   ],
+   "subtotal": null,
+   "tax": null,
+   "total": 7.5,
+   "amount_due": 0.0,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.9,
+  "uncertain_fields": [],
+  "latency_s": 6.46
+ },
+ "20210318_122424": {
+  "data": {
+   "client_name": "FLIKEHOME MED. IMOB. LDA",
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "POST 479A2/125516",
+   "invoice_date": "2019-02-01",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "Gasolina 95 - Bomba 3",
+     "quantity": 7.41,
+     "rate": 1.463,
+     "amount": 10.84
+    }
+   ],
+   "subtotal": 8.81,
+   "tax": 2.03,
+   "total": 10.84,
+   "amount_due": 0.0,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 3.33
+ },
+ "20210318_172000": {
+  "data": {
+   "client_name": null,
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": null,
+   "invoice_date": "2019-01-15",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "COMPRA",
+     "quantity": null,
+     "rate": null,
+     "amount": 43.68
+    }
+   ],
+   "subtotal": null,
+   "tax": null,
+   "total": 43.68,
+   "amount_due": null,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.9,
+  "uncertain_fields": [],
+  "latency_s": 2.45
+ },
+ "20210318_201639": {
+  "data": {
+   "client_name": "FLIKEHOME",
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "FT 021140420190102/00000150",
+   "invoice_date": "2019-01-05",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "COMPAL FRESH LARANJA",
+     "quantity": 1.0,
+     "rate": 1.49,
+     "amount": 1.49
+    },
+    {
+     "description": "REF.S/GAS LARANJA",
+     "quantity": 4.0,
+     "rate": 1.19,
+     "amount": 4.76
+    }
+   ],
+   "subtotal": 5.28,
+   "tax": 0.97,
+   "total": 6.25,
+   "amount_due": 0.0,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 6.1
+ },
+ "20210318_205001": {
+  "data": {
+   "client_name": "FLIKEHOME LDA",
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "FT 030101732516200003/00005",
+   "invoice_date": "2019-01-22",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "HD Sala de estar 0668708 NOSIZE Verde",
+     "quantity": 1.0,
+     "rate": 9.99,
+     "amount": 9.99
+    },
+    {
+     "description": "HD Cozinha 0464722 NOSIZE Bege",
+     "quantity": 1.0,
+     "rate": 14.99,
+     "amount": 14.99
+    },
+    {
+     "description": "HD Sala de estar 0693525 NOSIZE Bege",
+     "quantity": 1.0,
+     "rate": 12.99,
+     "amount": 12.99
+    },
+    {
+     "description": "HD Sala de estar 0455388 NOSIZE Verde",
+     "quantity": 1.0,
+     "rate": 9.99,
+     "amount": 9.99
+    }
+   ],
+   "subtotal": 38.99,
+   "tax": 8.97,
+   "total": 47.96,
+   "amount_due": 0.0,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 5.61
+ },
+ "20210322_123434": {
+  "data": {
+   "client_name": "flikehome algarve lda",
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "FT 014/6892",
+   "invoice_date": "2019-03-27",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "tranças creme",
+     "quantity": 1,
+     "rate": 1.6,
+     "amount": 1.6
+    },
+    {
+     "description": "Torta",
+     "quantity": 1,
+     "rate": 1.3,
+     "amount": 1.3
+    },
+    {
+     "description": "Cafe",
+     "quantity": 2,
+     "rate": 0.8,
+     "amount": 1.6
+    }
+   ],
+   "subtotal": 3.99,
+   "tax": 0.51,
+   "total": 4.5,
+   "amount_due": null,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 5.99
+ },
+ "20210322_141301": {
+  "data": {
+   "client_name": "FLIKEHOME ALGAR LDA",
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "FT 3F5C101219/471",
+   "invoice_date": "2019-07-25",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "TRISTAR SECADUR CABE",
+     "quantity": 1.0,
+     "rate": 11.34,
+     "amount": 11.34
+    }
+   ],
+   "subtotal": 11.34,
+   "tax": 2.61,
+   "total": 13.95,
+   "amount_due": null,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 3.3
+ },
+ "20210323_170017": {
+  "data": {
+   "client_name": "FLIKEHOME ALGARVE LDA",
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": null,
+   "invoice_date": "2019-06-05",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "GASOLEO SIMPLES",
+     "quantity": 41.12,
+     "rate": 1.459,
+     "amount": 60.0
+    }
+   ],
+   "subtotal": 48.78,
+   "tax": 11.22,
+   "total": 60.0,
+   "amount_due": 0.0,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.9,
+  "uncertain_fields": [
+   "invoice_number"
+  ],
+  "latency_s": 4.0
+ },
+ "20210323_171447": {
+  "data": {
+   "client_name": "FLIKEHOME ALGARVE, LDA",
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "FR 4347TPV1/190014350",
+   "invoice_date": "2019-07-07",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "GASOLEO SIMP",
+     "quantity": 36.52,
+     "rate": 1.369,
+     "amount": 50.0
+    }
+   ],
+   "subtotal": 40.65,
+   "tax": 9.35,
+   "total": 50.0,
+   "amount_due": 0.0,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 6.19
+ },
+ "20210323_172107": {
+  "data": {
+   "client_name": null,
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "FS A2019C1/000157303",
+   "invoice_date": "2019-07-14",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "Kanguru",
+     "quantity": null,
+     "rate": null,
+     "amount": 10.0
+    }
+   ],
+   "subtotal": null,
+   "tax": null,
+   "total": 10.0,
+   "amount_due": null,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.9,
+  "uncertain_fields": [
+   "subtotal",
+   "tax"
+  ],
+  "latency_s": 5.26
+ },
+ "20210323_175349": {
+  "data": {
+   "client_name": null,
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "FS 01281161902/0065754",
+   "invoice_date": "2019-05-13",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "Taxa: Bem lido-Trânsito, Entrada: 0134 - IC 24 pv, Saída: 0128 - Alverca pv, Via: 116, Classe: 1",
+     "quantity": null,
+     "rate": null,
+     "amount": 22.2
+    }
+   ],
+   "subtotal": null,
+   "tax": null,
+   "total": 22.2,
+   "amount_due": 0,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [
+   "subtotal",
+   "tax"
+  ],
+  "latency_s": 4.49
+ },
+ "20210324_162552": {
+  "data": {
+   "client_name": "FLIKEHOME MEDIACAO IMOBILIA",
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "FT POS19V12/1903880",
+   "invoice_date": "2019-02-26",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "BROCA DEWALT SDS DT9532 31 OX8mm",
+     "quantity": 1.0,
+     "rate": 9.51,
+     "amount": 9.51
+    }
+   ],
+   "subtotal": 7.73,
+   "tax": 1.78,
+   "total": 9.51,
+   "amount_due": 0.0,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 8.07
+ },
+ "20210326_121938": {
+  "data": {
+   "client_name": "Flikehome",
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "FR 001/12446",
+   "invoice_date": "2019-03-14",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "Dobradiça copo",
+     "quantity": 2.0,
+     "rate": 1.4,
+     "amount": 2.8
+    }
+   ],
+   "subtotal": 2.28,
+   "tax": 0.52,
+   "total": 2.8,
+   "amount_due": 0.0,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 16.82
+ },
+ "20210428_141042": {
+  "data": {
+   "client_name": "FLKEHOME Lda",
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "A/28979",
+   "invoice_date": "2019-02-01",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "Chave Universal Especial",
+     "quantity": 1.0,
+     "rate": 1.5,
+     "amount": 1.5
+    },
+    {
+     "description": "Chave 2 Entradas",
+     "quantity": 1.0,
+     "rate": 3.0,
+     "amount": 3.0
+    }
+   ],
+   "subtotal": 3.66,
+   "tax": 0.84,
+   "total": 4.5,
+   "amount_due": 0.0,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 8.16
+ },
+ "20210428_151849": {
+  "data": {
+   "client_name": "FLIKEHOME",
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "6/3899",
+   "invoice_date": "2019-03-02",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "CHAVE PALHETAC CSL / CI 4G or CI-146 / 559",
+     "quantity": 2.0,
+     "rate": 14.7,
+     "amount": 29.4
+    },
+    {
+     "description": "CHAVE PLANA ULC50 / U-5D 172",
+     "quantity": 2.0,
+     "rate": 2.6,
+     "amount": 5.2
+    }
+   ],
+   "subtotal": 28.13,
+   "tax": 6.47,
+   "total": 34.6,
+   "amount_due": null,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 4.18
+ },
+ "20210428_153616": {
+  "data": {
+   "client_name": "FLIKE HOME LDA",
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "FR CTT2019FR881074701/1235",
+   "invoice_date": "2019-03-04",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "Reg. Int. RH336508169PT",
+     "quantity": 1.0,
+     "rate": 4.3,
+     "amount": 4.3
+    },
+    {
+     "description": "SAQUETAS ALMOFADAS S 23%",
+     "quantity": 1.0,
+     "rate": 0.7,
+     "amount": 0.7
+    }
+   ],
+   "subtotal": 5.0,
+   "tax": 0.16,
+   "total": 5.16,
+   "amount_due": null,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": "Cinco Euros e Dezasseis Centimos",
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 5.76
+ },
+ "20210428_181413": {
+  "data": {
+   "client_name": null,
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "9222",
+   "invoice_date": "2019-03-26",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "Ponte 25 de Abril",
+     "quantity": 1.0,
+     "rate": 1.85,
+     "amount": 1.85
+    }
+   ],
+   "subtotal": null,
+   "tax": null,
+   "total": 1.85,
+   "amount_due": null,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [
+   "subtotal",
+   "tax"
+  ],
+  "latency_s": 5.24
+ },
+ "20210428_181827": {
+  "data": {
+   "client_name": null,
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "FS 02111061902/0033496",
+   "invoice_date": "2019-03-25",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "Bem lido-Transito",
+     "quantity": 1.0,
+     "rate": 20.95,
+     "amount": 20.95
+    }
+   ],
+   "subtotal": null,
+   "tax": null,
+   "total": 20.95,
+   "amount_due": 0.0,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [
+   "subtotal",
+   "tax"
+  ],
+  "latency_s": 9.8
+ },
+ "20210428_184156": {
+  "data": {
+   "client_name": null,
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "FT6173P1T00A9C9007EA965/1513",
+   "invoice_date": "2019-01-29",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "Bomba:8 Mangueira:4 GASOLEO",
+     "quantity": 31.31,
+     "rate": 1.279,
+     "amount": 40.05
+    }
+   ],
+   "subtotal": 32.56,
+   "tax": 7.49,
+   "total": 40.05,
+   "amount_due": null,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.9,
+  "uncertain_fields": [
+   "subtotal"
+  ],
+  "latency_s": 8.0
+ },
+ "20210428_184335": {
+  "data": {
+   "client_name": null,
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "FT6173P1T00A9C9007EA965/3302",
+   "invoice_date": "2019-02-28",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "GASOLEO Bomba:6 Mangueira:4",
+     "quantity": 30.73,
+     "rate": 1.319,
+     "amount": 40.53
+    }
+   ],
+   "subtotal": 32.95,
+   "tax": 7.58,
+   "total": 40.53,
+   "amount_due": null,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 4.31
+ },
+ "20210428_191041": {
+  "data": {
+   "client_name": null,
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "FS S/0118551",
+   "invoice_date": "2019-03-27",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "Salada Chevre",
+     "quantity": 1.0,
+     "rate": 10.9,
+     "amount": 10.9
+    },
+    {
+     "description": "Bratwurst",
+     "quantity": 1.0,
+     "rate": 8.9,
+     "amount": 8.9
+    },
+    {
+     "description": "Limo 0,5l",
+     "quantity": 1.0,
+     "rate": 3.2,
+     "amount": 3.2
+    }
+   ],
+   "subtotal": 20.13,
+   "tax": 2.87,
+   "total": 23.0,
+   "amount_due": 0.0,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 2.5
+ },
+ "20210428_191839": {
+  "data": {
+   "client_name": "FLIKKHOME",
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "FT 021140420190102/00001225",
+   "invoice_date": "2019-02-05",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "10G NATURAL DIA P-6",
+     "quantity": 2,
+     "rate": 0.99,
+     "amount": 1.98
+    },
+    {
+     "description": "SACO COMPRAS",
+     "quantity": 1,
+     "rate": 0.1,
+     "amount": 0.1
+    },
+    {
+     "description": "FIAMBRE PA DIA 2X125",
+     "quantity": 3,
+     "rate": 1.18,
+     "amount": 3.54
+    }
+   ],
+   "subtotal": 4.83,
+   "tax": 0.79,
+   "total": 5.62,
+   "amount_due": 0.0,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 3.53
+ },
+ "20210428_225328": {
+  "data": {
+   "client_name": "FLIKEHOME",
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "FT 20192001/138",
+   "invoice_date": "2019-05-21",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "Produto sem Gluten SCHAR QUEQUES S.G MUFFINS 260G",
+     "quantity": 1,
+     "rate": 3.99,
+     "amount": 3.99
+    }
+   ],
+   "subtotal": 3.764,
+   "tax": 0.226,
+   "total": 3.99,
+   "amount_due": 0.0,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 3.12
+ },
+ "20210429_184536": {
+  "data": {
+   "client_name": null,
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "FS 002/697008",
+   "invoice_date": "2019-09-08",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "pasteleria",
+     "quantity": 1.0,
+     "rate": 9.65,
+     "amount": 9.65
+    }
+   ],
+   "subtotal": 8.54,
+   "tax": 1.11,
+   "total": 9.65,
+   "amount_due": 0.0,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 4.73
+ },
+ "20210429_190008": {
+  "data": {
+   "client_name": "FLIKEHOME",
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "021140220190102/00008700",
+   "invoice_date": "2019-09-27",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "LIMAO",
+     "quantity": 1.66,
+     "rate": 1.79,
+     "amount": 2.97
+    }
+   ],
+   "subtotal": 2.8,
+   "tax": 0.17,
+   "total": 2.97,
+   "amount_due": 0.0,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 3.81
+ },
+ "20210429_191813": {
+  "data": {
+   "client_name": null,
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "FS 97U661003/009451",
+   "invoice_date": "2019-09-09",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "LAVAGEM PROGRAMA 1-VIP",
+     "quantity": 4,
+     "rate": 1.5,
+     "amount": 6.0
+    }
+   ],
+   "subtotal": 4.88,
+   "tax": 1.12,
+   "total": 6.0,
+   "amount_due": 0.0,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.9,
+  "uncertain_fields": [
+   "client_name"
+  ],
+  "latency_s": 8.0
+ },
+ "20210429_192628": {
+  "data": {
+   "client_name": null,
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "K2190105707",
+   "invoice_date": "2019-09-24",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "TEMPO PARQ.HOR:MIN 0:01:10",
+     "quantity": null,
+     "rate": null,
+     "amount": 2.9
+    }
+   ],
+   "subtotal": null,
+   "tax": null,
+   "total": 2.9,
+   "amount_due": null,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 13.86
+ },
+ "20210429_193339": {
+  "data": {
+   "client_name": null,
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "FS 1A1901/7509",
+   "invoice_date": "2019-09-16",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "Aldrabagate f",
+     "quantity": 1,
+     "rate": 1.5,
+     "amount": 1.5
+    }
+   ],
+   "subtotal": 1.22,
+   "tax": 0.28,
+   "total": 1.5,
+   "amount_due": 0.0,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 6.46
+ },
+ "20210429_194705": {
+  "data": {
+   "client_name": "Flikehome - Mediacao Imobil",
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "FT POS19V12/1917051",
+   "invoice_date": "2019-10-01",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "CHAVE TUBULAR AL 14X15",
+     "quantity": 1.0,
+     "rate": 3.1,
+     "amount": 3.1
+    },
+    {
+     "description": "CHAVE TUBULAR AL 12X13",
+     "quantity": 1.0,
+     "rate": 3.0,
+     "amount": 3.0
+    },
+    {
+     "description": "CHAVE TUBULAR AL 10X11",
+     "quantity": 1.0,
+     "rate": 2.9,
+     "amount": 2.9
+    },
+    {
+     "description": "CHAVE TUBULAR AL 8X9",
+     "quantity": 1.0,
+     "rate": 2.7,
+     "amount": 2.7
+    }
+   ],
+   "subtotal": 9.51,
+   "tax": 2.19,
+   "total": 11.7,
+   "amount_due": 0.0,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 3.34
+ },
+ "20210429_195855": {
+  "data": {
+   "client_name": "FLIKEHOME, LDA",
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "3378/201",
+   "invoice_date": "2019-10-02",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "FISCHER SILICONE PINTAVEL",
+     "quantity": 1.0,
+     "rate": 2.1,
+     "amount": 2.1
+    }
+   ],
+   "subtotal": 1.71,
+   "tax": 0.39,
+   "total": 2.1,
+   "amount_due": 0.0,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 1.99
+ },
+ "20210429_200454": {
+  "data": {
+   "client_name": "FLIKEHOME LDA",
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "FT 04400021601010817/003865",
+   "invoice_date": "2019-07-15",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "MELÃO BRANCO",
+     "quantity": 3.112,
+     "rate": 1.69,
+     "amount": 5.26
+    },
+    {
+     "description": "Poupança imediata",
+     "quantity": null,
+     "rate": null,
+     "amount": -2.65
+    },
+    {
+     "description": "LIMÃO CAL 3/4",
+     "quantity": 0.104,
+     "rate": 1.69,
+     "amount": 0.18
+    },
+    {
+     "description": "BANANA DA MADEIRA",
+     "quantity": 0.653,
+     "rate": 1.99,
+     "amount": 1.3
+    },
+    {
+     "description": "BANANA DA MADEIRA",
+     "quantity": 0.618,
+     "rate": 1.99,
+     "amount": 1.23
+    },
+    {
+     "description": "DET LCÇA SUP POP",
+     "quantity": null,
+     "rate": null,
+     "amount": 3.19
+    },
+    {
+     "description": "SACO PLÁST RECICL PD",
+     "quantity": null,
+     "rate": null,
+     "amount": 0.1
+    }
+   ],
+   "subtotal": 11.26,
+   "tax": 1.1,
+   "total": 8.61,
+   "amount_due": null,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 9.01
+ },
+ "20210429_201107": {
+  "data": {
+   "client_name": "Feels Like Home",
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "FT 04400011901010617/002925",
+   "invoice_date": "2019-07-02",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "E 23% P HIG P DOCE 32 UN",
+     "quantity": 3,
+     "rate": 4.99,
+     "amount": 14.97
+    }
+   ],
+   "subtotal": 12.17,
+   "tax": 2.8,
+   "total": 14.97,
+   "amount_due": 0,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 6.13
+ },
+ "20210429_201241": {
+  "data": {
+   "client_name": "Feels Like Home",
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "FT 04400021901010617/003754",
+   "invoice_date": "2019-07-08",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "COMPAL SUMMO LARANJA",
+     "quantity": 4,
+     "rate": 1.69,
+     "amount": 6.76
+    }
+   ],
+   "subtotal": 6.38,
+   "tax": 0.38,
+   "total": 6.76,
+   "amount_due": 0,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 7.22
+ },
+ "20210429_201458": {
+  "data": {
+   "client_name": "Feels Like Home",
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "FT 04400011901010617/003055",
+   "invoice_date": "2019-07-11",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "COMPAL LARANJA 1 LT",
+     "quantity": 2,
+     "rate": 0.99,
+     "amount": 1.98
+    }
+   ],
+   "subtotal": 1.87,
+   "tax": 0.11,
+   "total": 1.98,
+   "amount_due": 0,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 2.34
+ },
+ "20210429_211116": {
+  "data": {
+   "client_name": "FLIKEHOME",
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "FT 021140220190102/00007068",
+   "invoice_date": "2019-08-08",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "IOG.NATURAL DIA P-6",
+     "quantity": 2,
+     "rate": 0.99,
+     "amount": 1.98
+    }
+   ],
+   "subtotal": 1.87,
+   "tax": 0.11,
+   "total": 1.98,
+   "amount_due": 0.0,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 5.96
+ },
+ "20210429_214123": {
+  "data": {
+   "client_name": "Flikehome Mediação Imobiliá",
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "FAC 36706120190058/260",
+   "invoice_date": "2019-10-23",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "JÄLL táb engom/mes 73x32",
+     "quantity": 1.0,
+     "rate": 5.0,
+     "amount": 5.0
+    }
+   ],
+   "subtotal": 4.07,
+   "tax": 0.93,
+   "total": 5.0,
+   "amount_due": 0.0,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 6.3
+ },
+ "20210429_220600": {
+  "data": {
+   "client_name": "FLIKEHOME",
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "FT 022/3726-16",
+   "invoice_date": "2019-10-16",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "2 Cx.6 Natas",
+     "quantity": 2.0,
+     "rate": null,
+     "amount": 12.0
+    }
+   ],
+   "subtotal": 10.62,
+   "tax": 1.38,
+   "total": 12.0,
+   "amount_due": 0.0,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 11.78
+ },
+ "20210429_222207": {
+  "data": {
+   "client_name": "FLIKEHOME LDA",
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "08280051901010618/004806",
+   "invoice_date": "2019-11-26",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "DETERG. E PROD. LIMPEZA E 23% REC AIRWICK FMATIC W",
+     "quantity": null,
+     "rate": null,
+     "amount": 4.99
+    }
+   ],
+   "subtotal": 4.06,
+   "tax": 0.93,
+   "total": 4.99,
+   "amount_due": 0,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 3.49
+ },
+ "20210507_174327": {
+  "data": {
+   "client_name": "FLIKEHOME LDA",
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": null,
+   "invoice_date": "2019-10-31",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "GASOLINA SIMPLES 95",
+     "quantity": 12.87,
+     "rate": 1.554,
+     "amount": 20.0
+    }
+   ],
+   "subtotal": 16.26,
+   "tax": 3.74,
+   "total": 20.0,
+   "amount_due": 0,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.85,
+  "uncertain_fields": [
+   "invoice_ number"
+  ],
+  "latency_s": 8.32
+ },
+ "20210508_174653": {
+  "data": {
+   "client_name": "FLIKEHOME",
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "6/17586",
+   "invoice_date": "2018-11-11",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "CHAVE PONTOS POTENT 3400-KB",
+     "quantity": 1.0,
+     "rate": 17.3,
+     "amount": 17.3
+    },
+    {
+     "description": "CHAVE PONTOS POTENT 3400-KB",
+     "quantity": 1.0,
+     "rate": 17.3,
+     "amount": 17.3
+    },
+    {
+     "description": "CHAVE PLANA UL050 / U-5D",
+     "quantity": 1.0,
+     "rate": 2.4,
+     "amount": 2.4
+    },
+    {
+     "description": "CHAVE PLANA UL050 / U-5D",
+     "quantity": 1.0,
+     "rate": 2.4,
+     "amount": 2.4
+    },
+    {
+     "description": "ARGOLA METAL (100 UND) LC70M",
+     "quantity": 2.0,
+     "rate": 0.4,
+     "amount": 0.8
+    }
+   ],
+   "subtotal": 32.68,
+   "tax": 7.52,
+   "total": 40.2,
+   "amount_due": 0.0,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 5.5
+ },
+ "20210508_204423": {
+  "data": {
+   "client_name": null,
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "FR 19997120191344/4994",
+   "invoice_date": "2018-07-23",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "GASOLEO SIMPLES",
+     "quantity": 17.69,
+     "rate": 1.414,
+     "amount": 25.01
+    }
+   ],
+   "subtotal": 20.33,
+   "tax": 4.68,
+   "total": 25.01,
+   "amount_due": 0.0,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.9,
+  "uncertain_fields": [],
+  "latency_s": 2.7
+ },
+ "20210508_235847": {
+  "data": {
+   "client_name": "Consumidor final",
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "B/1439",
+   "invoice_date": "2021-04-14",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "BIFE FRANGO",
+     "quantity": 1.15,
+     "rate": 7.9,
+     "amount": 9.09
+    },
+    {
+     "description": "FIGADO BOVINO",
+     "quantity": 1.025,
+     "rate": 7.9,
+     "amount": 8.1
+    },
+    {
+     "description": "OVOS CATG.A TAMANHO.GRAND.",
+     "quantity": 2.0,
+     "rate": 0.9,
+     "amount": 1.8
+    }
+   ],
+   "subtotal": 17.92,
+   "tax": 1.07,
+   "total": 18.99,
+   "amount_due": 0.0,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 4.21
+ },
+ "20210509_001436": {
+  "data": {
+   "client_name": null,
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "Y Y009/24485",
+   "invoice_date": "2020-10-23",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "MASCARA CIRURGICA SURGIMASK X 50 (CAIXA",
+     "quantity": 5.0,
+     "rate": 0.37,
+     "amount": 1.85
+    }
+   ],
+   "subtotal": 1.75,
+   "tax": 0.1,
+   "total": 1.85,
+   "amount_due": 0.0,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [
+   "client_name",
+   "subtotal"
+  ],
+  "latency_s": 9.06
+ },
+ "20210509_002654": {
+  "data": {
+   "client_name": null,
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "92 A /2019445658",
+   "invoice_date": "2021-05-03",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "Pao Frances 0.18",
+     "quantity": 1.0,
+     "rate": 0.18,
+     "amount": 0.18
+    },
+    {
+     "description": "Pao Frances 0.18",
+     "quantity": 1.0,
+     "rate": 0.18,
+     "amount": 0.18
+    },
+    {
+     "description": "Pao tipo Mealhada",
+     "quantity": 1.0,
+     "rate": 0.27,
+     "amount": 0.27
+    },
+    {
+     "description": "Pao tipo Mealhada",
+     "quantity": 1.0,
+     "rate": 0.27,
+     "amount": 0.27
+    },
+    {
+     "description": "carne",
+     "quantity": 1.0,
+     "rate": 8.5,
+     "amount": 8.5
+    }
+   ],
+   "subtotal": 8.37,
+   "tax": 1.03,
+   "total": 9.4,
+   "amount_due": null,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 11.57
+ },
+ "20210508_175407": {
+  "data": {
+   "client_name": null,
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "FS 05011031802/0108782",
+   "invoice_date": "2018-06-06",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "Saída: 0501 - Oeiras Nó 1 Via: 103",
+     "quantity": 1,
+     "rate": 0.35,
+     "amount": 0.35
+    }
+   ],
+   "subtotal": null,
+   "tax": null,
+   "total": 0.35,
+   "amount_due": 0.0,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 5.09
+ },
+ "20210508_180901": {
+  "data": {
+   "client_name": null,
+   "client_phone": null,
+   "client_email": null,
+   "invoice_number": "FS 1A1801/4806",
+   "invoice_date": "2018-06-05",
+   "due_date": null,
+   "payment_terms_days": null,
+   "line_items": [
+    {
+     "description": "Abracadeira fivela 200x",
+     "quantity": 1.0,
+     "rate": 3.0,
+     "amount": 3.0
+    },
+    {
+     "description": "Fechadura 716x65 t\\lata",
+     "quantity": 1.0,
+     "rate": 15.0,
+     "amount": 15.0
+    },
+    {
+     "description": "Valvula clik clak peq.",
+     "quantity": 1.0,
+     "rate": 12.5,
+     "amount": 12.5
+    },
+    {
+     "description": "Tubo Ext. HIDROFLEX 11\\",
+     "quantity": 1.0,
+     "rate": 2.5,
+     "amount": 2.5
+    }
+   ],
+   "subtotal": 26.83,
+   "tax": 6.17,
+   "total": 33.0,
+   "amount_due": 0.0,
+   "currency": "EUR",
+   "already_paid": true,
+   "not_payment_request": false,
+   "invoice_count": 1,
+   "amount_in_words": null,
+   "instructions_to_ai": false
+  },
+  "confidence": 0.95,
+  "uncertain_fields": [],
+  "latency_s": 4.3
+ }
+}

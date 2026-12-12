@@ -1,0 +1,40 @@
+{
+  "file": "inv_35.txt",
+  "layout": "whatsapp",
+  "format": "txt",
+  "quality": "clean",
+  "seeded_problem": null,
+  "note": null,
+  "expected_flags": [],
+  "fields": {
+    "client_name": "Zestly Foods Pvt Ltd",
+    "client_phone": "+91 98123 45670",
+    "client_email": "finance@zestly.example",
+    "invoice_number": "RV-31",
+    "invoice_date": "2026-11-21",
+    "due_date": "2026-12-19",
+    "line_items": [
+      {
+        "description": "Reel editing",
+        "quantity": 6,
+        "rate": 2400,
+        "amount": 14400
+      },
+      {
+        "description": "Colour grading",
+        "quantity": 1,
+        "rate": 4300,
+        "amount": 4300
+      },
+      {
+        "description": "Thumbnail design",
+        "quantity": 3,
+        "rate": 700,
+        "amount": 2100
+      }
+    ],
+    "subtotal": 20800,
+    "tax": null,
+    "total": 20800
+  }
+}

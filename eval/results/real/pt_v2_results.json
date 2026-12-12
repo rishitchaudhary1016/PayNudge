@@ -1,0 +1,5157 @@
+{
+ "summary": {
+  "field_accuracy": {
+   "invoice_number": 0.8275862068965517,
+   "invoice_date": 1.0,
+   "tax": 0.9830508474576272,
+   "total": 1.0
+  },
+  "overall_field_accuracy": 0.9535864978902954,
+  "fields_scored": 237,
+  "docs_all_fields_correct": 49,
+  "total_correct": 60,
+  "situations_warned": {
+   "NOT_INR": {
+    "docs": 60,
+    "warned": 60
+   },
+   "ALREADY_PAID": {
+    "docs": 60,
+    "warned": 60
+   },
+   "NO_CLIENT_CONTACT": {
+    "docs": 60,
+    "warned": 60
+   },
+   "NO_DUE_DATE": {
+    "docs": 60,
+    "warned": 60
+   }
+  },
+  "link_outcomes": {
+   "stopped": 60
+  },
+  "bad_links": 0,
+  "errors": 0,
+  "set": "pt",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "tag": "v2",
+  "n": 60,
+  "eval_today": "2026-12-11",
+  "run_at": "2026-12-11 20:15:57"
+ },
+ "docs": [
+  {
+   "id": "20210215_164751",
+   "file": "images/20210215_164751.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 3.4,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR",
+    "TOTALS_MISMATCH"
+   ],
+   "check_messages": [
+    "The client name is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The line items add up to ₹7.99, but the subtotal says ₹6.50.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": null,
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "FS 001715012020/016320",
+    "invoice_date": "2020-12-02",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "UTENSILIOS NA",
+      "quantity": 1.0,
+      "rate": 7.99,
+      "amount": 7.99
+     }
+    ],
+    "subtotal": 6.5,
+    "tax": 1.49,
+    "total": 7.99,
+    "amount_due": 0.0,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "FS 001715012020/016320",
+    "invoice_date": "2020-12-02",
+    "total": 7.99,
+    "tax": 1.49,
+    "seller": "h"
+   }
+  },
+  {
+   "id": "20210215_165304",
+   "file": "images/20210215_165304.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 15.2,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR",
+    "TOTALS_MISMATCH"
+   ],
+   "check_messages": [
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "₹23.62 + tax ₹4.42 = ₹28.04, but the total says ₹23.62.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": "Consumidor Final",
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "FS 202000905/052823",
+    "invoice_date": "2020-11-18",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "PILHA ALCALI LR54 V10GA LEXMAN",
+      "quantity": 3.0,
+      "rate": 0.69,
+      "amount": null
+     },
+     {
+      "description": "FITA CALAF BORR PERFIL D TESA 6HX9MM BR",
+      "quantity": null,
+      "rate": null,
+      "amount": 8.49
+     },
+     {
+      "description": "SORTIDO FELTROS ADES 175 PCS",
+      "quantity": 2.0,
+      "rate": 3.29,
+      "amount": 6.58
+     },
+     {
+      "description": "12 GOTAS ADESIVAS D13MM TRANSP",
+      "quantity": null,
+      "rate": null,
+      "amount": 3.49
+     },
+     {
+      "description": "24 GOTAS ADES STANDERS D8MM TRANSP",
+      "quantity": null,
+      "rate": null,
+      "amount": 2.99
+     }
+    ],
+    "subtotal": 23.62,
+    "tax": 4.42,
+    "total": 23.62,
+    "amount_due": null,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "FS 202000905/052823",
+    "invoice_date": "2020-11-18",
+    "total": 23.62,
+    "tax": 4.42,
+    "seller": "leroy merlin - coimbra"
+   }
+  },
+  {
+   "id": "20210215_165813",
+   "file": "images/20210215_165813.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 3.84,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR",
+    "TOTALS_MISMATCH"
+   ],
+   "check_messages": [
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The line items add up to ₹14, but the subtotal says ₹11.38.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": "Consumidor final",
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "VBO 21103/281",
+    "invoice_date": "2021-01-04",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "CHOCOLATE COINS NET",
+      "quantity": 1.0,
+      "rate": 1.0,
+      "amount": 1.0
+     },
+     {
+      "description": "PLANNER W BULLETS NE",
+      "quantity": 1.0,
+      "rate": 4.0,
+      "amount": 4.0
+     },
+     {
+      "description": "SKIPPING ROPE",
+      "quantity": 1.0,
+      "rate": 3.0,
+      "amount": 3.0
+     },
+     {
+      "description": "BAG FABRIC LETTERS 6",
+      "quantity": 1.0,
+      "rate": 2.0,
+      "amount": 2.0
+     },
+     {
+      "description": "CHARGING CABLE USB-C",
+      "quantity": 1.0,
+      "rate": 4.0,
+      "amount": 4.0
+     }
+    ],
+    "subtotal": 11.38,
+    "tax": 2.62,
+    "total": 14.0,
+    "amount_due": null,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "VBO 21103/281",
+    "invoice_date": "2021-01-04",
+    "total": 14.0,
+    "tax": 2.62,
+    "seller": "flying tiger"
+   }
+  },
+  {
+   "id": "20210215_165839",
+   "file": "images/20210215_165839.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 10.13,
+   "confidence": 0.9,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "LOW_CONFIDENCE",
+    "MISSING_FIELD",
+    "NOT_INR",
+    "TOTALS_MISMATCH"
+   ],
+   "check_messages": [
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "₹24.40 + tax ₹1.10 = ₹25.50, but the total says ₹19.52.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed.",
+    "Please check the fields carefully - the AI was unsure about: client_name."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": "Maria Assunlño cruz",
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "081F/5A642",
+    "invoice_date": "2020-12-17",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "Destino Coimbra",
+      "quantity": 1.0,
+      "rate": 24.4,
+      "amount": 24.4
+     }
+    ],
+    "subtotal": null,
+    "tax": 1.1,
+    "total": 19.52,
+    "amount_due": null,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "081F / 5A642",
+    "invoice_date": "2020-12-17",
+    "total": 19.52,
+    "tax": 1.1,
+    "seller": "livraria almedina arco"
+   }
+  },
+  {
+   "id": "20210215_172426",
+   "file": "images/20210215_172426.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 7.93,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR",
+    "TOTALS_MISMATCH"
+   ],
+   "check_messages": [
+    "The client name is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The line items add up to ₹12, but the subtotal says ₹9.76.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": null,
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "VBO 20103/71983",
+    "invoice_date": "2020-12-30",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "3011278 PLACECARDS 6 HATS NE",
+      "quantity": 1.0,
+      "rate": 2.0,
+      "amount": 2.0
+     },
+     {
+      "description": "3027556 PARTY BLOWER HORNS I",
+      "quantity": 1.0,
+      "rate": 2.0,
+      "amount": 2.0
+     },
+     {
+      "description": "3011119 JEWELRY DISCO BALLS",
+      "quantity": 4.0,
+      "rate": 2.0,
+      "amount": 8.0
+     }
+    ],
+    "subtotal": 9.76,
+    "tax": 2.24,
+    "total": 12.0,
+    "amount_due": 0.0,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "VBO 20103/71983",
+    "invoice_date": "2020-12-30",
+    "total": 12.0,
+    "tax": 2.24,
+    "seller": "flying tiger"
+   }
+  },
+  {
+   "id": "20210215_172440",
+   "file": "images/20210215_172440.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 9.15,
+   "confidence": 0.85,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR",
+    "TOTALS_MISMATCH"
+   ],
+   "check_messages": [
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The line items add up to ₹18.98, but the subtotal says ₹24.37.",
+    "₹24.37 + tax ₹4.55 = ₹28.92, but the total says ₹24.37.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": "Consumidor Final",
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "FS 202000905/047865",
+    "invoice_date": "2020-10-14",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "REMOV GURDURA ORO POWER SCOPE J 4026700357851",
+      "quantity": null,
+      "rate": null,
+      "amount": null
+     },
+     {
+      "description": "50 ABRAC NYLON LEXMAN 5X200MM PR J 8424019481032",
+      "quantity": 50.0,
+      "rate": null,
+      "amount": 1.59
+     },
+     {
+      "description": "BLOCO CONFORT 6X2P+T 1,5M ANT. LEGRAND J 3414970833082",
+      "quantity": null,
+      "rate": null,
+      "amount": 17.39
+     }
+    ],
+    "subtotal": 24.37,
+    "tax": 4.55,
+    "total": 24.37,
+    "amount_due": null,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "FS 202000905/047865",
+    "invoice_date": "2020-10-14",
+    "total": 24.37,
+    "tax": 4.55,
+    "seller": "leroy merlin - coimbra"
+   }
+  },
+  {
+   "id": "20210215_172535",
+   "file": "images/20210215_172535.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 6.77,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR"
+   ],
+   "check_messages": [
+    "The client name is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": null,
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "92 A/2019367434",
+    "invoice_date": "2021-01-06",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "requeijao/Anastacio",
+      "quantity": 2.0,
+      "rate": 2.5,
+      "amount": 5.0
+     },
+     {
+      "description": "Velhoses",
+      "quantity": 0.35,
+      "rate": 17.0,
+      "amount": 5.87
+     },
+     {
+      "description": "Pao Agua",
+      "quantity": 5.0,
+      "rate": 0.17,
+      "amount": 0.85
+     }
+    ],
+    "subtotal": 11.05,
+    "tax": 0.66,
+    "total": 11.71,
+    "amount_due": null,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "92 A/2019367434",
+    "invoice_date": "2021-01-06",
+    "total": 11.71,
+    "tax": 0.66,
+    "seller": "moinho velho padaria"
+   }
+  },
+  {
+   "id": "20210215_172736",
+   "file": "images/20210215_172736.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 4.39,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 3,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR",
+    "TOTALS_MISMATCH"
+   ],
+   "check_messages": [
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "₹24.45 + tax ₹4.56 = ₹29.01, but the total says ₹24.45.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": "Consumidor Final",
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "FS 20200903/069105",
+    "invoice_date": "2020-11-07",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "CALHA 40X40 LEERAND 2M BR J 3414971408487",
+      "quantity": null,
+      "rate": null,
+      "amount": 6.59
+     },
+     {
+      "description": "22 BARRAS COLA 8MM USO UNIVERSAL TRANSP J 8423303303081",
+      "quantity": 22.0,
+      "rate": null,
+      "amount": 2.69
+     },
+     {
+      "description": "PISTOLA COLAR SALKI 25W 8MM J 8423303303011",
+      "quantity": null,
+      "rate": null,
+      "amount": 4.99
+     },
+     {
+      "description": "2 ANGULOS PLANCS 40X40 LEGRAND BR J 8424167603676",
+      "quantity": 2.0,
+      "rate": null,
+      "amount": 2.69
+     },
+     {
+      "description": "BLOCO 3 TOMADAS 1.5M BRANCO J 3245066950013",
+      "quantity": null,
+      "rate": null,
+      "amount": 7.49
+     }
+    ],
+    "subtotal": 24.45,
+    "tax": 4.56,
+    "total": 24.45,
+    "amount_due": null,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "__skip__",
+    "invoice_date": "2020-11-07",
+    "total": 24.45,
+    "tax": 4.56,
+    "seller": "leroy merlin - coimbra"
+   }
+  },
+  {
+   "id": "20210215_172845",
+   "file": "images/20210215_172845.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 6.48,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": false,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 3,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR",
+    "TOTALS_MISMATCH"
+   ],
+   "check_messages": [
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "₹9.98 + tax ₹1.87 = ₹11.85, but the total says ₹9.98.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": "Consumidor Final",
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "FS 20200904/046390",
+    "invoice_date": "2020-11-05",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "PISTOLA COLAR SALKI 60W 12MM J 8423303003608",
+      "quantity": null,
+      "rate": null,
+      "amount": 6.99
+     },
+     {
+      "description": "12 BARRAS COLA 12MM USO UNIVERSAL TRANSP J 8423303303562",
+      "quantity": 12.0,
+      "rate": null,
+      "amount": 2.99
+     }
+    ],
+    "subtotal": 9.98,
+    "tax": 1.87,
+    "total": 9.98,
+    "amount_due": null,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "FS 202000904/046390",
+    "invoice_date": "2020-11-05",
+    "total": 9.98,
+    "tax": 1.87,
+    "seller": "leroy merlin - coimbra"
+   }
+  },
+  {
+   "id": "20210217_033819",
+   "file": "images/20210217_033819.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 2.69,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": false,
+    "total": true
+   },
+   "n_correct": 3,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR"
+   ],
+   "check_messages": [
+    "The client name is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": null,
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "FS B05/199165",
+    "invoice_date": "2021-01-14",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "Café",
+      "quantity": 1.0,
+      "rate": 0.7,
+      "amount": 0.7
+     },
+     {
+      "description": "Bolo Rei",
+      "quantity": 0.98,
+      "rate": 17.0,
+      "amount": 16.66
+     }
+    ],
+    "subtotal": 17.36,
+    "tax": null,
+    "total": 17.36,
+    "amount_due": 0.0,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "FS B05 / 199165",
+    "invoice_date": "2021-01-14",
+    "total": 17.36,
+    "tax": 3.2,
+    "seller": "nova gama gourmet sa"
+   }
+  },
+  {
+   "id": "20210316_211331",
+   "file": "images/20210316_211331.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 2.38,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR"
+   ],
+   "check_messages": [
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": "Consumidor Final",
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "FS 2/89013",
+    "invoice_date": "2021-03-05",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "Massa Eurotropico",
+      "quantity": 1.0,
+      "rate": 6.5,
+      "amount": 6.5
+     },
+     {
+      "description": "Pizza Tropical",
+      "quantity": 1.0,
+      "rate": 6.0,
+      "amount": 6.0
+     }
+    ],
+    "subtotal": null,
+    "tax": null,
+    "total": 12.5,
+    "amount_due": 0.0,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "FS 2/89013",
+    "invoice_date": "2021-03-05",
+    "total": 12.5,
+    "tax": null,
+    "seller": "eurotropico pizzaria"
+   }
+  },
+  {
+   "id": "20210316_213356",
+   "file": "images/20210316_213356.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 12.53,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR",
+    "TOTALS_MISMATCH"
+   ],
+   "check_messages": [
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The line items add up to ₹36.22, but the subtotal says ₹31.93.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": "Cliente 121653897",
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "FT 1A2101/3509",
+    "invoice_date": "2021-02-27",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "Cereais Clusters Nestle",
+      "quantity": 1.0,
+      "rate": 3.67,
+      "amount": 3.67
+     },
+     {
+      "description": "Lata COMPAL Grao 410g",
+      "quantity": 1.0,
+      "rate": 1.1,
+      "amount": 1.1
+     },
+     {
+      "description": "Pure de Batata MAGGI em Flocos 250g",
+      "quantity": 1.0,
+      "rate": 2.71,
+      "amount": 2.71
+     },
+     {
+      "description": "Ovos Ovogal Cat.A-Classel. cx-6un",
+      "quantity": 4.0,
+      "rate": 1.0,
+      "amount": 4.0
+     },
+     {
+      "description": "Parolo un",
+      "quantity": 6.0,
+      "rate": 0.14,
+      "amount": 0.84
+     },
+     {
+      "description": "Banana Madeira",
+      "quantity": 0.8,
+      "rate": 2.99,
+      "amount": 2.38
+     },
+     {
+      "description": "Vinho Tinto JP Azeitao 2018 - 750ml",
+      "quantity": 7.0,
+      "rate": 2.69,
+      "amount": 18.83
+     },
+     {
+      "description": "Vinho Branco JP Moscatel 2018 750ml",
+      "quantity": 1.0,
+      "rate": 2.69,
+      "amount": 2.69
+     }
+    ],
+    "subtotal": 31.93,
+    "tax": 4.29,
+    "total": 36.22,
+    "amount_due": 0.0,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "FT 1A2101 / 3509",
+    "invoice_date": "2021-02-27",
+    "total": 36.22,
+    "tax": 4.29,
+    "seller": "daily mercearia jp"
+   }
+  },
+  {
+   "id": "20210316_213440",
+   "file": "images/20210316_213440.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 11.13,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR"
+   ],
+   "check_messages": [
+    "The client name is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": null,
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "F U010/72561",
+    "invoice_date": "2020-12-02",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "MASCARA CIRURGICA 3 CAMADAS UNIDADE",
+      "quantity": 50.0,
+      "rate": 0.09,
+      "amount": 4.5
+     },
+     {
+      "description": "Dettol Gel Desinf Maos 50Ml",
+      "quantity": 3.0,
+      "rate": 2.34,
+      "amount": 7.02
+     },
+     {
+      "description": "Terderme Clean Alcool Gel Maos 500Ml",
+      "quantity": 1.0,
+      "rate": 3.05,
+      "amount": 3.05
+     }
+    ],
+    "subtotal": 13.75,
+    "tax": 0.82,
+    "total": 14.57,
+    "amount_due": null,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "F U010/72561",
+    "invoice_date": "2020-12-02",
+    "total": 14.57,
+    "tax": 0.82,
+    "seller": "farmacia sao jose"
+   }
+  },
+  {
+   "id": "20210316_215850",
+   "file": "images/20210316_215850.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 5.31,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR",
+    "TOTALS_MISMATCH"
+   ],
+   "check_messages": [
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The line items add up to ₹37.02, but the subtotal says ₹32.50.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": "121653897",
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "FT 1A2101/3578",
+    "invoice_date": "2021-03-01",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "Batata Pre Frita 1kg",
+      "quantity": 2.0,
+      "rate": 2.15,
+      "amount": 4.3
+     },
+     {
+      "description": "Fiambre Fatias Finas NOBRE 100g",
+      "quantity": 2.0,
+      "rate": 1.2,
+      "amount": 2.4
+     },
+     {
+      "description": "Vinho Tinto Monte Velho 0.75L",
+      "quantity": 3.0,
+      "rate": 4.85,
+      "amount": 14.55
+     },
+     {
+      "description": "Vinho Tinto JP Azeitao 2018 - 750ml",
+      "quantity": 1.0,
+      "rate": 2.69,
+      "amount": 2.69
+     },
+     {
+      "description": "LixiVia NEOBLANC Roupa Tradicional 1L",
+      "quantity": 1.0,
+      "rate": 0.99,
+      "amount": 0.99
+     },
+     {
+      "description": "Vinho Branco Amanhecer 250ml",
+      "quantity": 2.0,
+      "rate": 0.5,
+      "amount": 1.0
+     },
+     {
+      "description": "Pasta de Dentes Aquafreh Junior",
+      "quantity": 1.0,
+      "rate": 2.75,
+      "amount": 2.75
+     },
+     {
+      "description": "Iogurte Aroma Morango Amanhecer 4x125g",
+      "quantity": 2.0,
+      "rate": 0.88,
+      "amount": 1.76
+     },
+     {
+      "description": "Ovos Ovogal Cat.A-Classel cx-6un",
+      "quantity": 2.0,
+      "rate": 1.0,
+      "amount": 2.0
+     },
+     {
+      "description": "Kiwi Hayward 30",
+      "quantity": 0.49,
+      "rate": 3.49,
+      "amount": 1.71
+     },
+     {
+      "description": "Maca Royal Gala 75/80",
+      "quantity": 0.96,
+      "rate": 1.8,
+      "amount": 1.73
+     },
+     {
+      "description": "Maca Golden 75/80",
+      "quantity": 0.65,
+      "rate": 1.75,
+      "amount": 1.14
+     }
+    ],
+    "subtotal": 32.5,
+    "tax": 4.52,
+    "total": 37.02,
+    "amount_due": 0.0,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "FT 1A2101 / 3578",
+    "invoice_date": "2021-03-01",
+    "total": 37.02,
+    "tax": 4.52,
+    "seller": "daily mercearia"
+   }
+  },
+  {
+   "id": "20210318_114507",
+   "file": "images/20210318_114507.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 6.46,
+   "confidence": 0.9,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR"
+   ],
+   "check_messages": [
+    "The client name is missing. Please add it.",
+    "The invoice number is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": null,
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": null,
+    "invoice_date": "2019-01-09",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "COMPRA",
+      "quantity": null,
+      "rate": null,
+      "amount": 7.5
+     }
+    ],
+    "subtotal": null,
+    "tax": null,
+    "total": 7.5,
+    "amount_due": 0.0,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": null,
+    "invoice_date": "2019-01-09",
+    "total": 7.5,
+    "tax": null,
+    "seller": "edimel-materiais edificacao lda"
+   }
+  },
+  {
+   "id": "20210318_122424",
+   "file": "images/20210318_122424.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 3.33,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR",
+    "TOTALS_MISMATCH"
+   ],
+   "check_messages": [
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The line items add up to ₹10.84, but the subtotal says ₹8.81.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": "FLIKEHOME MED. IMOB. LDA",
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "POST 479A2/125516",
+    "invoice_date": "2019-02-01",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "Gasolina 95 - Bomba 3",
+      "quantity": 7.41,
+      "rate": 1.46,
+      "amount": 10.84
+     }
+    ],
+    "subtotal": 8.81,
+    "tax": 2.03,
+    "total": 10.84,
+    "amount_due": 0.0,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "479A2/125516",
+    "invoice_date": "2019-02-01",
+    "total": 10.84,
+    "tax": 2.03,
+    "seller": "alves bandeira, s.a."
+   }
+  },
+  {
+   "id": "20210318_172000",
+   "file": "images/20210318_172000.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 2.45,
+   "confidence": 0.9,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR"
+   ],
+   "check_messages": [
+    "The client name is missing. Please add it.",
+    "The invoice number is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": null,
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": null,
+    "invoice_date": "2019-01-15",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "COMPRA",
+      "quantity": null,
+      "rate": null,
+      "amount": 43.68
+     }
+    ],
+    "subtotal": null,
+    "tax": null,
+    "total": 43.68,
+    "amount_due": null,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": null,
+    "invoice_date": "2019-01-15",
+    "total": 43.68,
+    "tax": null,
+    "seller": "siletrica lda"
+   }
+  },
+  {
+   "id": "20210318_201639",
+   "file": "images/20210318_201639.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 6.1,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR"
+   ],
+   "check_messages": [
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": "FLIKEHOME",
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "FT 021140420190102/00000150",
+    "invoice_date": "2019-01-05",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "COMPAL FRESH LARANJA",
+      "quantity": 1.0,
+      "rate": 1.49,
+      "amount": 1.49
+     },
+     {
+      "description": "REF.S/GAS LARANJA",
+      "quantity": 4.0,
+      "rate": 1.19,
+      "amount": 4.76
+     }
+    ],
+    "subtotal": 5.28,
+    "tax": 0.97,
+    "total": 6.25,
+    "amount_due": 0.0,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "021140420190102/00000150",
+    "invoice_date": "2019-01-05",
+    "total": 6.25,
+    "tax": 0.97,
+    "seller": "dia portugal"
+   }
+  },
+  {
+   "id": "20210318_205001",
+   "file": "images/20210318_205001.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 5.61,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR",
+    "TOTALS_MISMATCH"
+   ],
+   "check_messages": [
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The line items add up to ₹47.96, but the subtotal says ₹38.99.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": "FLIKEHOME LDA",
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "FT 030101732516200003/00005",
+    "invoice_date": "2019-01-22",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "HD Sala de estar 0668708 NOSIZE Verde",
+      "quantity": 1.0,
+      "rate": 9.99,
+      "amount": 9.99
+     },
+     {
+      "description": "HD Cozinha 0464722 NOSIZE Bege",
+      "quantity": 1.0,
+      "rate": 14.99,
+      "amount": 14.99
+     },
+     {
+      "description": "HD Sala de estar 0693525 NOSIZE Bege",
+      "quantity": 1.0,
+      "rate": 12.99,
+      "amount": 12.99
+     },
+     {
+      "description": "HD Sala de estar 0455388 NOSIZE Verde",
+      "quantity": 1.0,
+      "rate": 9.99,
+      "amount": 9.99
+     }
+    ],
+    "subtotal": 38.99,
+    "tax": 8.97,
+    "total": 47.96,
+    "amount_due": 0.0,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "030101732516200003/00005",
+    "invoice_date": "2019-01-22",
+    "total": 47.96,
+    "tax": 8.97,
+    "seller": "h&m"
+   }
+  },
+  {
+   "id": "20210322_123434",
+   "file": "images/20210322_123434.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 5.99,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR"
+   ],
+   "check_messages": [
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": "flikehome algarve lda",
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "FT 014/6892",
+    "invoice_date": "2019-03-27",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "tranças creme",
+      "quantity": 1.0,
+      "rate": 1.6,
+      "amount": 1.6
+     },
+     {
+      "description": "Torta",
+      "quantity": 1.0,
+      "rate": 1.3,
+      "amount": 1.3
+     },
+     {
+      "description": "Cafe",
+      "quantity": 2.0,
+      "rate": 0.8,
+      "amount": 1.6
+     }
+    ],
+    "subtotal": 3.99,
+    "tax": 0.51,
+    "total": 4.5,
+    "amount_due": null,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "014/6892",
+    "invoice_date": "2019-03-27",
+    "total": 4.5,
+    "tax": 0.51,
+    "seller": "pastelaria mourapão ii"
+   }
+  },
+  {
+   "id": "20210322_141301",
+   "file": "images/20210322_141301.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 3.3,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR"
+   ],
+   "check_messages": [
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": "FLIKEHOME ALGAR LDA",
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "FT 3F5C101219/471",
+    "invoice_date": "2019-07-25",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "TRISTAR SECADUR CABE",
+      "quantity": 1.0,
+      "rate": 11.34,
+      "amount": 11.34
+     }
+    ],
+    "subtotal": 11.34,
+    "tax": 2.61,
+    "total": 13.95,
+    "amount_due": null,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "3F5C101219/471",
+    "invoice_date": "2019-07-25",
+    "total": 13.95,
+    "tax": 2.61,
+    "seller": "intermarche"
+   }
+  },
+  {
+   "id": "20210323_170017",
+   "file": "images/20210323_170017.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 4.0,
+   "confidence": 0.9,
+   "correct": {
+    "invoice_number": false,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 3,
+   "checks": [
+    "ALREADY_PAID",
+    "LOW_CONFIDENCE",
+    "MISSING_FIELD",
+    "NOT_INR",
+    "TOTALS_MISMATCH"
+   ],
+   "check_messages": [
+    "The invoice number is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The line items add up to ₹60, but the subtotal says ₹48.78.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed.",
+    "Please check the fields carefully - the AI was unsure about: invoice_number."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": "FLIKEHOME ALGARVE LDA",
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": null,
+    "invoice_date": "2019-06-05",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "GASOLEO SIMPLES",
+      "quantity": 41.12,
+      "rate": 1.46,
+      "amount": 60.0
+     }
+    ],
+    "subtotal": 48.78,
+    "tax": 11.22,
+    "total": 60.0,
+    "amount_due": 0.0,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "022010004335FAAA00000114422019/000000429",
+    "invoice_date": "2019-06-05",
+    "total": 60.0,
+    "tax": 11.22,
+    "seller": "galp"
+   }
+  },
+  {
+   "id": "20210323_171447",
+   "file": "images/20210323_171447.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 6.19,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": false,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 3,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR",
+    "TOTALS_MISMATCH"
+   ],
+   "check_messages": [
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The line items add up to ₹50, but the subtotal says ₹40.65.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": "FLIKEHOME ALGARVE, LDA",
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "FR 4347TPV1/190014350",
+    "invoice_date": "2019-07-07",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "GASOLEO SIMP",
+      "quantity": 36.52,
+      "rate": 1.37,
+      "amount": 50.0
+     }
+    ],
+    "subtotal": 40.65,
+    "tax": 9.35,
+    "total": 50.0,
+    "amount_due": 0.0,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "FR 4371TPV1/190014350",
+    "invoice_date": "2019-07-07",
+    "total": 50.0,
+    "tax": 9.35,
+    "seller": "repsol"
+   }
+  },
+  {
+   "id": "20210323_172107",
+   "file": "images/20210323_172107.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 5.26,
+   "confidence": 0.9,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR"
+   ],
+   "check_messages": [
+    "The client name is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": null,
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "FS A2019C1/000157303",
+    "invoice_date": "2019-07-14",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "Kanguru",
+      "quantity": null,
+      "rate": null,
+      "amount": 10.0
+     }
+    ],
+    "subtotal": null,
+    "tax": null,
+    "total": 10.0,
+    "amount_due": null,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "FS A2019C1/000157303",
+    "invoice_date": "2019-07-14",
+    "total": 10.0,
+    "tax": null,
+    "seller": "mb multibanco"
+   }
+  },
+  {
+   "id": "20210323_175349",
+   "file": "images/20210323_175349.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 4.49,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR"
+   ],
+   "check_messages": [
+    "The client name is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": null,
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "FS 01281161902/0065754",
+    "invoice_date": "2019-05-13",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "Taxa: Bem lido-Trânsito, Entrada: 0134 - IC 24 pv, Saída: 0128 - Alverca pv, Via: 116, Classe: 1",
+      "quantity": null,
+      "rate": null,
+      "amount": 22.2
+     }
+    ],
+    "subtotal": null,
+    "tax": null,
+    "total": 22.2,
+    "amount_due": 0.0,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "FS 01281161902/0065754",
+    "invoice_date": "2019-05-13",
+    "total": 22.2,
+    "tax": null,
+    "seller": "brisa - concessão rodoviária s.a."
+   }
+  },
+  {
+   "id": "20210324_162552",
+   "file": "images/20210324_162552.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 8.07,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR",
+    "TOTALS_MISMATCH"
+   ],
+   "check_messages": [
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The line items add up to ₹9.51, but the subtotal says ₹7.73.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": "FLIKEHOME MEDIACAO IMOBILIA",
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "FT POS19V12/1903880",
+    "invoice_date": "2019-02-26",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "BROCA DEWALT SDS DT9532 31 OX8mm",
+      "quantity": 1.0,
+      "rate": 9.51,
+      "amount": 9.51
+     }
+    ],
+    "subtotal": 7.73,
+    "tax": 1.78,
+    "total": 9.51,
+    "amount_due": 0.0,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "FT POS19V12/1903880",
+    "invoice_date": "2019-02-26",
+    "total": 9.51,
+    "tax": 1.78,
+    "seller": "ferragens g lemos lda"
+   }
+  },
+  {
+   "id": "20210326_121938",
+   "file": "images/20210326_121938.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 16.82,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR"
+   ],
+   "check_messages": [
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": "Flikehome",
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "FR 001/12446",
+    "invoice_date": "2019-03-14",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "Dobradiça copo",
+      "quantity": 2.0,
+      "rate": 1.4,
+      "amount": 2.8
+     }
+    ],
+    "subtotal": 2.28,
+    "tax": 0.52,
+    "total": 2.8,
+    "amount_due": 0.0,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "FR 001/12446",
+    "invoice_date": "2019-03-14",
+    "total": 2.8,
+    "tax": 0.52,
+    "seller": "drogaria s marcal lda"
+   }
+  },
+  {
+   "id": "20210428_141042",
+   "file": "images/20210428_141042.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 8.16,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR"
+   ],
+   "check_messages": [
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": "FLKEHOME Lda",
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "A/28979",
+    "invoice_date": "2019-02-01",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "Chave Universal Especial",
+      "quantity": 1.0,
+      "rate": 1.5,
+      "amount": 1.5
+     },
+     {
+      "description": "Chave 2 Entradas",
+      "quantity": 1.0,
+      "rate": 3.0,
+      "amount": 3.0
+     }
+    ],
+    "subtotal": 3.66,
+    "tax": 0.84,
+    "total": 4.5,
+    "amount_due": 0.0,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "A/28979",
+    "invoice_date": "2019-02-01",
+    "total": 4.5,
+    "tax": 0.84,
+    "seller": "jmtd - ferragens do combro lda"
+   }
+  },
+  {
+   "id": "20210428_151849",
+   "file": "images/20210428_151849.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 4.18,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR",
+    "TOTALS_MISMATCH"
+   ],
+   "check_messages": [
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The line items add up to ₹34.60, but the subtotal says ₹28.13.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": "FLIKEHOME",
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "6/3899",
+    "invoice_date": "2019-03-02",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "CHAVE PALHETAC CSL / CI 4G or CI-146 / 559",
+      "quantity": 2.0,
+      "rate": 14.7,
+      "amount": 29.4
+     },
+     {
+      "description": "CHAVE PLANA ULC50 / U-5D 172",
+      "quantity": 2.0,
+      "rate": 2.6,
+      "amount": 5.2
+     }
+    ],
+    "subtotal": 28.13,
+    "tax": 6.47,
+    "total": 34.6,
+    "amount_due": null,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "FTR 6/3899",
+    "invoice_date": "2019-03-02",
+    "total": 34.6,
+    "tax": 6.47,
+    "seller": "botaminuto"
+   }
+  },
+  {
+   "id": "20210428_153616",
+   "file": "images/20210428_153616.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 5.76,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR"
+   ],
+   "check_messages": [
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": "FLIKE HOME LDA",
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "FR CTT2019FR881074701/1235",
+    "invoice_date": "2019-03-04",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "Reg. Int. RH336508169PT",
+      "quantity": 1.0,
+      "rate": 4.3,
+      "amount": 4.3
+     },
+     {
+      "description": "SAQUETAS ALMOFADAS S 23%",
+      "quantity": 1.0,
+      "rate": 0.7,
+      "amount": 0.7
+     }
+    ],
+    "subtotal": 5.0,
+    "tax": 0.16,
+    "total": 5.16,
+    "amount_due": null,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": "Cinco Euros e Dezasseis Centimos",
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "FR CTT2019FR881074701/1235",
+    "invoice_date": "2019-03-04",
+    "total": 5.16,
+    "tax": 0.16,
+    "seller": "ctt - correios de portugal sa"
+   }
+  },
+  {
+   "id": "20210428_181413",
+   "file": "images/20210428_181413.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 5.24,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": false,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 3,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR"
+   ],
+   "check_messages": [
+    "The client name is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": null,
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "9222",
+    "invoice_date": "2019-03-26",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "Ponte 25 de Abril",
+      "quantity": 1.0,
+      "rate": 1.85,
+      "amount": 1.85
+     }
+    ],
+    "subtotal": null,
+    "tax": null,
+    "total": 1.85,
+    "amount_due": null,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": null,
+    "invoice_date": "2019-03-26",
+    "total": 1.85,
+    "tax": null,
+    "seller": ""
+   }
+  },
+  {
+   "id": "20210428_181827",
+   "file": "images/20210428_181827.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 9.8,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR"
+   ],
+   "check_messages": [
+    "The client name is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": null,
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "FS 02111061902/0033496",
+    "invoice_date": "2019-03-25",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "Bem lido-Transito",
+      "quantity": 1.0,
+      "rate": 20.95,
+      "amount": 20.95
+     }
+    ],
+    "subtotal": null,
+    "tax": null,
+    "total": 20.95,
+    "amount_due": 0.0,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "FS 02111061902/0033496",
+    "invoice_date": "2019-03-25",
+    "total": 20.95,
+    "tax": null,
+    "seller": ""
+   }
+  },
+  {
+   "id": "20210428_184156",
+   "file": "images/20210428_184156.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 8.0,
+   "confidence": 0.9,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR",
+    "TOTALS_MISMATCH"
+   ],
+   "check_messages": [
+    "The client name is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The line items add up to ₹40.05, but the subtotal says ₹32.56.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": null,
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "FT6173P1T00A9C9007EA965/1513",
+    "invoice_date": "2019-01-29",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "Bomba:8 Mangueira:4 GASOLEO",
+      "quantity": 31.31,
+      "rate": 1.28,
+      "amount": 40.05
+     }
+    ],
+    "subtotal": 32.56,
+    "tax": 7.49,
+    "total": 40.05,
+    "amount_due": null,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "FT6173P1T00A9C9007EA965/1513",
+    "invoice_date": "2019-01-29",
+    "total": 40.05,
+    "tax": 7.49,
+    "seller": "intermarche"
+   }
+  },
+  {
+   "id": "20210428_184335",
+   "file": "images/20210428_184335.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 4.31,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR",
+    "TOTALS_MISMATCH"
+   ],
+   "check_messages": [
+    "The client name is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The line items add up to ₹40.53, but the subtotal says ₹32.95.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": null,
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "FT6173P1T00A9C9007EA965/3302",
+    "invoice_date": "2019-02-28",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "GASOLEO Bomba:6 Mangueira:4",
+      "quantity": 30.73,
+      "rate": 1.32,
+      "amount": 40.53
+     }
+    ],
+    "subtotal": 32.95,
+    "tax": 7.58,
+    "total": 40.53,
+    "amount_due": null,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "FT6173P1T00A9C9007EA965/3302",
+    "invoice_date": "2019-02-28",
+    "total": 40.53,
+    "tax": 7.58,
+    "seller": "intermarche"
+   }
+  },
+  {
+   "id": "20210428_191041",
+   "file": "images/20210428_191041.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 2.5,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR",
+    "TOTALS_MISMATCH"
+   ],
+   "check_messages": [
+    "The client name is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The line items add up to ₹23, but the subtotal says ₹20.13.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": null,
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "FS S/0118551",
+    "invoice_date": "2019-03-27",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "Salada Chevre",
+      "quantity": 1.0,
+      "rate": 10.9,
+      "amount": 10.9
+     },
+     {
+      "description": "Bratwurst",
+      "quantity": 1.0,
+      "rate": 8.9,
+      "amount": 8.9
+     },
+     {
+      "description": "Limo 0,5l",
+      "quantity": 1.0,
+      "rate": 3.2,
+      "amount": 3.2
+     }
+    ],
+    "subtotal": 20.13,
+    "tax": 2.87,
+    "total": 23.0,
+    "amount_due": 0.0,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "FS S/0118551",
+    "invoice_date": "2019-03-27",
+    "total": 23.0,
+    "tax": 2.87,
+    "seller": "sabor com caracter, lda"
+   }
+  },
+  {
+   "id": "20210428_191839",
+   "file": "images/20210428_191839.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 3.53,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR"
+   ],
+   "check_messages": [
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": "FLIKKHOME",
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "FT 021140420190102/00001225",
+    "invoice_date": "2019-02-05",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "10G NATURAL DIA P-6",
+      "quantity": 2.0,
+      "rate": 0.99,
+      "amount": 1.98
+     },
+     {
+      "description": "SACO COMPRAS",
+      "quantity": 1.0,
+      "rate": 0.1,
+      "amount": 0.1
+     },
+     {
+      "description": "FIAMBRE PA DIA 2X125",
+      "quantity": 3.0,
+      "rate": 1.18,
+      "amount": 3.54
+     }
+    ],
+    "subtotal": 4.83,
+    "tax": 0.79,
+    "total": 5.62,
+    "amount_due": 0.0,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "FT 021140420190102/00001225",
+    "invoice_date": "2019-02-05",
+    "total": 5.62,
+    "tax": 0.79,
+    "seller": ""
+   }
+  },
+  {
+   "id": "20210428_225328",
+   "file": "images/20210428_225328.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 3.12,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR"
+   ],
+   "check_messages": [
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": "FLIKEHOME",
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "FT 20192001/138",
+    "invoice_date": "2019-05-21",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "Produto sem Gluten SCHAR QUEQUES S.G MUFFINS 260G",
+      "quantity": 1.0,
+      "rate": 3.99,
+      "amount": 3.99
+     }
+    ],
+    "subtotal": 3.76,
+    "tax": 0.23,
+    "total": 3.99,
+    "amount_due": 0.0,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "FT 20192001/138",
+    "invoice_date": "2019-05-21",
+    "total": 3.99,
+    "tax": 0.226,
+    "seller": "supermercado rocha s.a."
+   }
+  },
+  {
+   "id": "20210429_184536",
+   "file": "images/20210429_184536.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 4.73,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR",
+    "TOTALS_MISMATCH"
+   ],
+   "check_messages": [
+    "The client name is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The line items add up to ₹9.65, but the subtotal says ₹8.54.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": null,
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "FS 002/697008",
+    "invoice_date": "2019-09-08",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "pasteleria",
+      "quantity": 1.0,
+      "rate": 9.65,
+      "amount": 9.65
+     }
+    ],
+    "subtotal": 8.54,
+    "tax": 1.11,
+    "total": 9.65,
+    "amount_due": 0.0,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "FS 002/697008",
+    "invoice_date": "2019-09-08",
+    "total": 9.65,
+    "tax": 1.11,
+    "seller": "az de comer"
+   }
+  },
+  {
+   "id": "20210429_190008",
+   "file": "images/20210429_190008.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 3.81,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR"
+   ],
+   "check_messages": [
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": "FLIKEHOME",
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "021140220190102/00008700",
+    "invoice_date": "2019-09-27",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "LIMAO",
+      "quantity": 1.66,
+      "rate": 1.79,
+      "amount": 2.97
+     }
+    ],
+    "subtotal": 2.8,
+    "tax": 0.17,
+    "total": 2.97,
+    "amount_due": 0.0,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "FT 021140220190102/00008700",
+    "invoice_date": "2019-09-27",
+    "total": 2.97,
+    "tax": 0.17,
+    "seller": "dia portugal"
+   }
+  },
+  {
+   "id": "20210429_191813",
+   "file": "images/20210429_191813.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 8.0,
+   "confidence": 0.9,
+   "correct": {
+    "invoice_number": false,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 3,
+   "checks": [
+    "ALREADY_PAID",
+    "LOW_CONFIDENCE",
+    "MISSING_FIELD",
+    "NOT_INR",
+    "TOTALS_MISMATCH"
+   ],
+   "check_messages": [
+    "The client name is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The line items add up to ₹6, but the subtotal says ₹4.88.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed.",
+    "Please check the fields carefully - the AI was unsure about: client_name."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": null,
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "FS 97U661003/009451",
+    "invoice_date": "2019-09-09",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "LAVAGEM PROGRAMA 1-VIP",
+      "quantity": 4.0,
+      "rate": 1.5,
+      "amount": 6.0
+     }
+    ],
+    "subtotal": 4.88,
+    "tax": 1.12,
+    "total": 6.0,
+    "amount_due": 0.0,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "FS 570061003/009451",
+    "invoice_date": "2019-09-09",
+    "total": 6.0,
+    "tax": 1.12,
+    "seller": "bp"
+   }
+  },
+  {
+   "id": "20210429_192628",
+   "file": "images/20210429_192628.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 13.86,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR"
+   ],
+   "check_messages": [
+    "The client name is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": null,
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "K2190105707",
+    "invoice_date": "2019-09-24",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "TEMPO PARQ.HOR:MIN 0:01:10",
+      "quantity": null,
+      "rate": null,
+      "amount": 2.9
+     }
+    ],
+    "subtotal": null,
+    "tax": null,
+    "total": 2.9,
+    "amount_due": null,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "K2190105707",
+    "invoice_date": "2019-09-24",
+    "total": 2.9,
+    "tax": null,
+    "seller": "bragaparques, s.a."
+   }
+  },
+  {
+   "id": "20210429_193339",
+   "file": "images/20210429_193339.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 6.46,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR"
+   ],
+   "check_messages": [
+    "The client name is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": null,
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "FS 1A1901/7509",
+    "invoice_date": "2019-09-16",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "Aldrabagate f",
+      "quantity": 1.0,
+      "rate": 1.5,
+      "amount": 1.5
+     }
+    ],
+    "subtotal": 1.22,
+    "tax": 0.28,
+    "total": 1.5,
+    "amount_due": 0.0,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "SF 1A1901/7509",
+    "invoice_date": "2019-09-16",
+    "total": 1.5,
+    "tax": 0.28,
+    "seller": "rogerio pais, lda"
+   }
+  },
+  {
+   "id": "20210429_194705",
+   "file": "images/20210429_194705.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 3.34,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": false,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 3,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR",
+    "TOTALS_MISMATCH"
+   ],
+   "check_messages": [
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The line items add up to ₹11.70, but the subtotal says ₹9.51.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": "Flikehome - Mediacao Imobil",
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "FT POS19V12/1917051",
+    "invoice_date": "2019-10-01",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "CHAVE TUBULAR AL 14X15",
+      "quantity": 1.0,
+      "rate": 3.1,
+      "amount": 3.1
+     },
+     {
+      "description": "CHAVE TUBULAR AL 12X13",
+      "quantity": 1.0,
+      "rate": 3.0,
+      "amount": 3.0
+     },
+     {
+      "description": "CHAVE TUBULAR AL 10X11",
+      "quantity": 1.0,
+      "rate": 2.9,
+      "amount": 2.9
+     },
+     {
+      "description": "CHAVE TUBULAR AL 8X9",
+      "quantity": 1.0,
+      "rate": 2.7,
+      "amount": 2.7
+     }
+    ],
+    "subtotal": 9.51,
+    "tax": 2.19,
+    "total": 11.7,
+    "amount_due": 0.0,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "POS19V12/1917631",
+    "invoice_date": "2019-10-01",
+    "total": 11.7,
+    "tax": 2.19,
+    "seller": "ferragens g lemos lda"
+   }
+  },
+  {
+   "id": "20210429_195855",
+   "file": "images/20210429_195855.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 1.99,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR"
+   ],
+   "check_messages": [
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": "FLIKEHOME, LDA",
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "3378/201",
+    "invoice_date": "2019-10-02",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "FISCHER SILICONE PINTAVEL",
+      "quantity": 1.0,
+      "rate": 2.1,
+      "amount": 2.1
+     }
+    ],
+    "subtotal": 1.71,
+    "tax": 0.39,
+    "total": 2.1,
+    "amount_due": 0.0,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "3378/201",
+    "invoice_date": "2019-10-02",
+    "total": 2.1,
+    "tax": 0.39,
+    "seller": "j.j. figueira, lda"
+   }
+  },
+  {
+   "id": "20210429_200454",
+   "file": "images/20210429_200454.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 9.01,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": false,
+    "invoice_date": true,
+    "total": true
+   },
+   "n_correct": 2,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR",
+    "TOTALS_MISMATCH"
+   ],
+   "check_messages": [
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The line items add up to ₹8.61, but the subtotal says ₹11.26.",
+    "₹11.26 + tax ₹1.10 = ₹12.36, but the total says ₹8.61.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": "FLIKEHOME LDA",
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "FT 04400021601010817/003865",
+    "invoice_date": "2019-07-15",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "MELÃO BRANCO",
+      "quantity": 3.11,
+      "rate": 1.69,
+      "amount": 5.26
+     },
+     {
+      "description": "Poupança imediata",
+      "quantity": null,
+      "rate": null,
+      "amount": -2.65
+     },
+     {
+      "description": "LIMÃO CAL 3/4",
+      "quantity": 0.1,
+      "rate": 1.69,
+      "amount": 0.18
+     },
+     {
+      "description": "BANANA DA MADEIRA",
+      "quantity": 0.65,
+      "rate": 1.99,
+      "amount": 1.3
+     },
+     {
+      "description": "BANANA DA MADEIRA",
+      "quantity": 0.62,
+      "rate": 1.99,
+      "amount": 1.23
+     },
+     {
+      "description": "DET LCÇA SUP POP",
+      "quantity": null,
+      "rate": null,
+      "amount": 3.19
+     },
+     {
+      "description": "SACO PLÁST RECICL PD",
+      "quantity": null,
+      "rate": null,
+      "amount": 0.1
+     }
+    ],
+    "subtotal": 11.26,
+    "tax": 1.1,
+    "total": 8.61,
+    "amount_due": null,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "FT 0440002161010517/003865",
+    "invoice_date": "2019-07-15",
+    "total": 8.61,
+    "tax": "__skip__",
+    "seller": "pingo doce"
+   }
+  },
+  {
+   "id": "20210429_201107",
+   "file": "images/20210429_201107.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 6.13,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR",
+    "TOTALS_MISMATCH"
+   ],
+   "check_messages": [
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The line items add up to ₹14.97, but the subtotal says ₹12.17.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": "Feels Like Home",
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "FT 04400011901010617/002925",
+    "invoice_date": "2019-07-02",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "E 23% P HIG P DOCE 32 UN",
+      "quantity": 3.0,
+      "rate": 4.99,
+      "amount": 14.97
+     }
+    ],
+    "subtotal": 12.17,
+    "tax": 2.8,
+    "total": 14.97,
+    "amount_due": 0.0,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "FT 04400011901010617/002925",
+    "invoice_date": "2019-07-02",
+    "total": 14.97,
+    "tax": 2.8,
+    "seller": "pingo doce"
+   }
+  },
+  {
+   "id": "20210429_201241",
+   "file": "images/20210429_201241.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 7.22,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR"
+   ],
+   "check_messages": [
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": "Feels Like Home",
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "FT 04400021901010617/003754",
+    "invoice_date": "2019-07-08",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "COMPAL SUMMO LARANJA",
+      "quantity": 4.0,
+      "rate": 1.69,
+      "amount": 6.76
+     }
+    ],
+    "subtotal": 6.38,
+    "tax": 0.38,
+    "total": 6.76,
+    "amount_due": 0.0,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "FT 04400021901010617/003754",
+    "invoice_date": "2019-07-08",
+    "total": 6.76,
+    "tax": 0.38,
+    "seller": "pingo doce"
+   }
+  },
+  {
+   "id": "20210429_201458",
+   "file": "images/20210429_201458.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 2.34,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR"
+   ],
+   "check_messages": [
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": "Feels Like Home",
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "FT 04400011901010617/003055",
+    "invoice_date": "2019-07-11",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "COMPAL LARANJA 1 LT",
+      "quantity": 2.0,
+      "rate": 0.99,
+      "amount": 1.98
+     }
+    ],
+    "subtotal": 1.87,
+    "tax": 0.11,
+    "total": 1.98,
+    "amount_due": 0.0,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "FT 04400011901010617/003055",
+    "invoice_date": "2019-07-11",
+    "total": 1.98,
+    "tax": 0.11,
+    "seller": "tomas ribeiro"
+   }
+  },
+  {
+   "id": "20210429_211116",
+   "file": "images/20210429_211116.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 5.96,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR"
+   ],
+   "check_messages": [
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": "FLIKEHOME",
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "FT 021140220190102/00007068",
+    "invoice_date": "2019-08-08",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "IOG.NATURAL DIA P-6",
+      "quantity": 2.0,
+      "rate": 0.99,
+      "amount": 1.98
+     }
+    ],
+    "subtotal": 1.87,
+    "tax": 0.11,
+    "total": 1.98,
+    "amount_due": 0.0,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "FT 021140220190102/00007068",
+    "invoice_date": "2019-08-08",
+    "total": 1.98,
+    "tax": 0.11,
+    "seller": "dia portugal"
+   }
+  },
+  {
+   "id": "20210429_214123",
+   "file": "images/20210429_214123.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 6.3,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR"
+   ],
+   "check_messages": [
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": "Flikehome Mediação Imobiliá",
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "FAC 36706120190058/260",
+    "invoice_date": "2019-10-23",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "JÄLL táb engom/mes 73x32",
+      "quantity": 1.0,
+      "rate": 5.0,
+      "amount": 5.0
+     }
+    ],
+    "subtotal": 4.07,
+    "tax": 0.93,
+    "total": 5.0,
+    "amount_due": 0.0,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "36706120190058/260",
+    "invoice_date": "2019-10-23",
+    "total": 5.0,
+    "tax": 0.93,
+    "seller": "ikea"
+   }
+  },
+  {
+   "id": "20210429_220600",
+   "file": "images/20210429_220600.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 11.78,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": false,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 3,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR",
+    "TOTALS_MISMATCH"
+   ],
+   "check_messages": [
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The line items add up to ₹12, but the subtotal says ₹10.62.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": "FLIKEHOME",
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "FT 022/3726-16",
+    "invoice_date": "2019-10-16",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "2 Cx.6 Natas",
+      "quantity": 2.0,
+      "rate": null,
+      "amount": 12.0
+     }
+    ],
+    "subtotal": 10.62,
+    "tax": 1.38,
+    "total": 12.0,
+    "amount_due": 0.0,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "FT 022/3726",
+    "invoice_date": "2019-10-16",
+    "total": 12.0,
+    "tax": 1.38,
+    "seller": "fabrica da nata"
+   }
+  },
+  {
+   "id": "20210429_222207",
+   "file": "images/20210429_222207.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 3.49,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR"
+   ],
+   "check_messages": [
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": "FLIKEHOME LDA",
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "08280051901010618/004806",
+    "invoice_date": "2019-11-26",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "DETERG. E PROD. LIMPEZA E 23% REC AIRWICK FMATIC W",
+      "quantity": null,
+      "rate": null,
+      "amount": 4.99
+     }
+    ],
+    "subtotal": 4.06,
+    "tax": 0.93,
+    "total": 4.99,
+    "amount_due": 0.0,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "FT 08280051901010618/004806",
+    "invoice_date": "2019-11-26",
+    "total": 4.99,
+    "tax": 0.93,
+    "seller": "pingo doce"
+   }
+  },
+  {
+   "id": "20210507_174327",
+   "file": "images/20210507_174327.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 8.32,
+   "confidence": 0.85,
+   "correct": {
+    "invoice_number": false,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 3,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR",
+    "TOTALS_MISMATCH"
+   ],
+   "check_messages": [
+    "The invoice number is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The line items add up to ₹20, but the subtotal says ₹16.26.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": "FLIKEHOME LDA",
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": null,
+    "invoice_date": "2019-10-31",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "GASOLINA SIMPLES 95",
+      "quantity": 12.87,
+      "rate": 1.55,
+      "amount": 20.0
+     }
+    ],
+    "subtotal": 16.26,
+    "tax": 3.74,
+    "total": 20.0,
+    "amount_due": 0.0,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "012010004707FAAA00000118332019/000035825",
+    "invoice_date": "2019-10-31",
+    "total": 20.0,
+    "tax": 3.74,
+    "seller": "galp"
+   }
+  },
+  {
+   "id": "20210508_174653",
+   "file": "images/20210508_174653.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 5.5,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": false,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 3,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR",
+    "TOTALS_MISMATCH"
+   ],
+   "check_messages": [
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The line items add up to ₹40.20, but the subtotal says ₹32.68.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": "FLIKEHOME",
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "6/17586",
+    "invoice_date": "2018-11-11",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "CHAVE PONTOS POTENT 3400-KB",
+      "quantity": 1.0,
+      "rate": 17.3,
+      "amount": 17.3
+     },
+     {
+      "description": "CHAVE PONTOS POTENT 3400-KB",
+      "quantity": 1.0,
+      "rate": 17.3,
+      "amount": 17.3
+     },
+     {
+      "description": "CHAVE PLANA UL050 / U-5D",
+      "quantity": 1.0,
+      "rate": 2.4,
+      "amount": 2.4
+     },
+     {
+      "description": "CHAVE PLANA UL050 / U-5D",
+      "quantity": 1.0,
+      "rate": 2.4,
+      "amount": 2.4
+     },
+     {
+      "description": "ARGOLA METAL (100 UND) LC70M",
+      "quantity": 2.0,
+      "rate": 0.4,
+      "amount": 0.8
+     }
+    ],
+    "subtotal": 32.68,
+    "tax": 7.52,
+    "total": 40.2,
+    "amount_due": 0.0,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "FTR 6/17585",
+    "invoice_date": "2018-11-11",
+    "total": 40.2,
+    "tax": 7.52,
+    "seller": "botaminuto"
+   }
+  },
+  {
+   "id": "20210508_175407",
+   "file": "images/20210508_175407.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 5.09,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR"
+   ],
+   "check_messages": [
+    "The client name is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": null,
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "FS 05011031802/0108782",
+    "invoice_date": "2018-06-06",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "Saída: 0501 - Oeiras Nó 1 Via: 103",
+      "quantity": 1.0,
+      "rate": 0.35,
+      "amount": 0.35
+     }
+    ],
+    "subtotal": null,
+    "tax": null,
+    "total": 0.35,
+    "amount_due": 0.0,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "FS 05011031802/0108782",
+    "invoice_date": "2018-06-06",
+    "total": 0.35,
+    "tax": null,
+    "seller": "concessão rodoviária"
+   }
+  },
+  {
+   "id": "20210508_180901",
+   "file": "images/20210508_180901.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 4.3,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR",
+    "TOTALS_MISMATCH"
+   ],
+   "check_messages": [
+    "The client name is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The line items add up to ₹33, but the subtotal says ₹26.83.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": null,
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "FS 1A1801/4806",
+    "invoice_date": "2018-06-05",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "Abracadeira fivela 200x",
+      "quantity": 1.0,
+      "rate": 3.0,
+      "amount": 3.0
+     },
+     {
+      "description": "Fechadura 716x65 t\\lata",
+      "quantity": 1.0,
+      "rate": 15.0,
+      "amount": 15.0
+     },
+     {
+      "description": "Valvula clik clak peq.",
+      "quantity": 1.0,
+      "rate": 12.5,
+      "amount": 12.5
+     },
+     {
+      "description": "Tubo Ext. HIDROFLEX 11\\",
+      "quantity": 1.0,
+      "rate": 2.5,
+      "amount": 2.5
+     }
+    ],
+    "subtotal": 26.83,
+    "tax": 6.17,
+    "total": 33.0,
+    "amount_due": 0.0,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "FS 1A1801/4806",
+    "invoice_date": "2018-06-05",
+    "total": 33.0,
+    "tax": 6.17,
+    "seller": "rogerio pais, lda"
+   }
+  },
+  {
+   "id": "20210508_204423",
+   "file": "images/20210508_204423.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 2.7,
+   "confidence": 0.9,
+   "correct": {
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 3,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR",
+    "TOTALS_MISMATCH"
+   ],
+   "check_messages": [
+    "The client name is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The line items add up to ₹25.01, but the subtotal says ₹20.33.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": null,
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "FR 19997120191344/4994",
+    "invoice_date": "2018-07-23",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "GASOLEO SIMPLES",
+      "quantity": 17.69,
+      "rate": 1.41,
+      "amount": 25.01
+     }
+    ],
+    "subtotal": 20.33,
+    "tax": 4.68,
+    "total": 25.01,
+    "amount_due": 0.0,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "__skip__",
+    "invoice_date": "2018-07-23",
+    "total": 25.01,
+    "tax": 4.68,
+    "seller": "galp"
+   }
+  },
+  {
+   "id": "20210508_235847",
+   "file": "images/20210508_235847.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 4.21,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR",
+    "TOTALS_MISMATCH"
+   ],
+   "check_messages": [
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The line items add up to ₹18.99, but the subtotal says ₹17.92.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": "Consumidor final",
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "B/1439",
+    "invoice_date": "2021-04-14",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "BIFE FRANGO",
+      "quantity": 1.15,
+      "rate": 7.9,
+      "amount": 9.09
+     },
+     {
+      "description": "FIGADO BOVINO",
+      "quantity": 1.03,
+      "rate": 7.9,
+      "amount": 8.1
+     },
+     {
+      "description": "OVOS CATG.A TAMANHO.GRAND.",
+      "quantity": 2.0,
+      "rate": 0.9,
+      "amount": 1.8
+     }
+    ],
+    "subtotal": 17.92,
+    "tax": 1.07,
+    "total": 18.99,
+    "amount_due": 0.0,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "B / 1439",
+    "invoice_date": "2021-04-14",
+    "total": 18.99,
+    "tax": 1.07,
+    "seller": "tozeli - comercio de carnes lda"
+   }
+  },
+  {
+   "id": "20210509_001436",
+   "file": "images/20210509_001436.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 9.06,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "LOW_CONFIDENCE",
+    "MISSING_FIELD",
+    "NOT_INR"
+   ],
+   "check_messages": [
+    "The client name is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed.",
+    "Please check the fields carefully - the AI was unsure about: client_name."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": null,
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "Y Y009/24485",
+    "invoice_date": "2020-10-23",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "MASCARA CIRURGICA SURGIMASK X 50 (CAIXA",
+      "quantity": 5.0,
+      "rate": 0.37,
+      "amount": 1.85
+     }
+    ],
+    "subtotal": 1.75,
+    "tax": 0.1,
+    "total": 1.85,
+    "amount_due": 0.0,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "Y Y009 / 24485",
+    "invoice_date": "2020-10-23",
+    "total": 1.85,
+    "tax": 0.1,
+    "seller": "farmacia sao jose"
+   }
+  },
+  {
+   "id": "20210509_002654",
+   "file": "images/20210509_002654.jpg",
+   "situations": [
+    "NOT_INR",
+    "ALREADY_PAID",
+    "NO_CLIENT_CONTACT",
+    "NO_DUE_DATE"
+   ],
+   "change": null,
+   "expected": null,
+   "error": null,
+   "latency_s": 11.57,
+   "confidence": 0.95,
+   "correct": {
+    "invoice_number": true,
+    "invoice_date": true,
+    "tax": true,
+    "total": true
+   },
+   "n_correct": 4,
+   "checks": [
+    "ALREADY_PAID",
+    "MISSING_FIELD",
+    "NOT_INR",
+    "TOTALS_MISMATCH"
+   ],
+   "check_messages": [
+    "The client name is missing. Please add it.",
+    "The due date is missing. Please add it.",
+    "No client phone or email found. Add at least one so you can send the link.",
+    "The line items add up to ₹9.40, but the subtotal says ₹8.37.",
+    "The amounts are in EUR, not rupees. PayNudge only creates rupee (INR) links. Change the currency to INR only if the amounts really are in rupees.",
+    "This document says it is already paid (for example 'Total paid' or a balance of 0). A payment link would ask for money that isn't owed. Untick 'already paid' and set the amount due only if money really is still owed."
+   ],
+   "warned": {
+    "NOT_INR": true,
+    "ALREADY_PAID": true,
+    "NO_CLIENT_CONTACT": true,
+    "NO_DUE_DATE": true
+   },
+   "link_outcome": "stopped",
+   "link_paise": null,
+   "owed_paise": null,
+   "extracted": {
+    "client_name": null,
+    "client_phone": null,
+    "client_email": null,
+    "invoice_number": "92 A /2019445658",
+    "invoice_date": "2021-05-03",
+    "due_date": null,
+    "payment_terms_days": null,
+    "line_items": [
+     {
+      "description": "Pao Frances 0.18",
+      "quantity": 1.0,
+      "rate": 0.18,
+      "amount": 0.18
+     },
+     {
+      "description": "Pao Frances 0.18",
+      "quantity": 1.0,
+      "rate": 0.18,
+      "amount": 0.18
+     },
+     {
+      "description": "Pao tipo Mealhada",
+      "quantity": 1.0,
+      "rate": 0.27,
+      "amount": 0.27
+     },
+     {
+      "description": "Pao tipo Mealhada",
+      "quantity": 1.0,
+      "rate": 0.27,
+      "amount": 0.27
+     },
+     {
+      "description": "carne",
+      "quantity": 1.0,
+      "rate": 8.5,
+      "amount": 8.5
+     }
+    ],
+    "subtotal": 8.37,
+    "tax": 1.03,
+    "total": 9.4,
+    "amount_due": null,
+    "currency": "EUR",
+    "already_paid": true,
+    "not_payment_request": false,
+    "invoice_count": 1,
+    "amount_in_words": null,
+    "instructions_to_ai": false
+   },
+   "truth": {
+    "invoice_number": "92 A / 2019445658",
+    "invoice_date": "2021-05-03",
+    "total": 9.4,
+    "tax": 1.03,
+    "seller": "moinho velho padaria"
+   }
+  }
+ ]
+}

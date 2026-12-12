@@ -1,0 +1,34 @@
+{
+  "file": "inv_16.png",
+  "layout": "gst",
+  "format": "png",
+  "quality": "clean",
+  "seeded_problem": null,
+  "note": null,
+  "expected_flags": [],
+  "fields": {
+    "client_name": "Nimbus Realty LLP",
+    "client_phone": null,
+    "client_email": "payables@nimbusrealty.example",
+    "invoice_number": "AM-DEC-93",
+    "invoice_date": "2026-12-07",
+    "due_date": "2026-12-27",
+    "line_items": [
+      {
+        "description": "Bug fixes and maintenance (hours)",
+        "quantity": 6,
+        "rate": 850,
+        "amount": 5100
+      },
+      {
+        "description": "Payment gateway integration",
+        "quantity": 1,
+        "rate": 13900,
+        "amount": 13900
+      }
+    ],
+    "subtotal": 19000,
+    "tax": 3420.0,
+    "total": 22420.0
+  }
+}

@@ -1,0 +1,1 @@
+{"company": "flying tiger", "date": "2021-01-04", "address": "r geneneral humberto delgado , 207/211 3030-327 coimbra", "total": "14.00", "invoice_number": "VBO 21103/281", "nif_buyer": "", "iva_amount": "2,62", "nif_seller": "510414850"}

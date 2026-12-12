@@ -1,0 +1,28 @@
+{
+  "file": "inv_12.pdf",
+  "layout": "gst",
+  "format": "pdf",
+  "quality": "clean",
+  "seeded_problem": null,
+  "note": "exactly Rs 50,000: must NOT be flagged as high amount",
+  "expected_flags": [],
+  "fields": {
+    "client_name": "Bright Minds Coaching",
+    "client_phone": "91234 56780",
+    "client_email": "accounts@brightminds.example",
+    "invoice_number": "PS-DEC-167",
+    "invoice_date": "2026-12-01",
+    "due_date": "2027-01-20",
+    "line_items": [
+      {
+        "description": "Website redesign - fixed fee",
+        "quantity": 1,
+        "rate": 50000,
+        "amount": 50000
+      }
+    ],
+    "subtotal": 50000,
+    "tax": null,
+    "total": 50000
+  }
+}

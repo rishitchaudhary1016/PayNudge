@@ -1,0 +1,121 @@
+{
+  "sample_1_clean_invoice.pdf": {
+    "client_name": "Zestly Foods Pvt Ltd",
+    "client_phone": "+91 98123 45670",
+    "client_email": "finance@zestly.example",
+    "invoice_number": "PN-DEMO-001",
+    "invoice_date": "2026-11-22",
+    "due_date": "2027-03-26",
+    "line_items": [
+      {
+        "description": "Strategy consulting (hours)",
+        "quantity": 3,
+        "rate": 3800,
+        "amount": 11400
+      }
+    ],
+    "subtotal": 11400,
+    "tax": 2052.0,
+    "total": 13452.0
+  },
+  "sample_2_phone_photo.jpg": {
+    "client_name": "Pinewood Public School",
+    "client_phone": "94141 77665",
+    "client_email": "office@pinewoodschool.example",
+    "invoice_number": "PN-DEMO-002",
+    "invoice_date": "2026-12-02",
+    "due_date": "2027-04-01",
+    "line_items": [
+      {
+        "description": "Social media post designs",
+        "quantity": 10,
+        "rate": 1000,
+        "amount": 10000
+      }
+    ],
+    "subtotal": 10000,
+    "tax": null,
+    "total": 10000
+  },
+  "sample_3_whatsapp_text.txt": {
+    "client_name": "Meera Nair",
+    "client_phone": "90000 12345",
+    "client_email": "meera.nair@example.com",
+    "invoice_number": "WA-003",
+    "invoice_date": "2026-11-25",
+    "due_date": "2027-03-25",
+    "line_items": [
+      {
+        "description": "Social media post designs",
+        "quantity": 12,
+        "rate": 1000,
+        "amount": 12000
+      },
+      {
+        "description": "Logo design (3 concepts)",
+        "quantity": 1,
+        "rate": 14300,
+        "amount": 14300
+      },
+      {
+        "description": "Brand style guide",
+        "quantity": 1,
+        "rate": 11600,
+        "amount": 11600
+      }
+    ],
+    "subtotal": 37900,
+    "tax": null,
+    "total": 37900
+  },
+  "sample_4_totals_dont_add_up.pdf": {
+    "client_name": "Bright Minds Coaching",
+    "client_phone": "91234 56780",
+    "client_email": "accounts@brightminds.example",
+    "invoice_number": "PN-DEMO-004",
+    "invoice_date": "2026-11-23",
+    "due_date": "2027-03-24",
+    "line_items": [
+      {
+        "description": "Workshop facilitation (half day)",
+        "quantity": 1,
+        "rate": 18500,
+        "amount": 18500
+      }
+    ],
+    "subtotal": 18500,
+    "tax": 3330.0,
+    "total": 22730.0
+  },
+  "sample_5_large_amount.png": {
+    "client_name": "Pinewood Public School",
+    "client_phone": "94141 77665",
+    "client_email": "office@pinewoodschool.example",
+    "invoice_number": "PN-DEMO-005",
+    "invoice_date": "2026-11-25",
+    "due_date": "2027-04-04",
+    "line_items": [
+      {
+        "description": "Strategy consulting (hours)",
+        "quantity": 1,
+        "rate": 79500,
+        "amount": 79500
+      },
+      {
+        "description": "SEO audit",
+        "quantity": 1,
+        "rate": 10600,
+        "amount": 10600
+      },
+      {
+        "description": "Blog articles (1,000 words)",
+        "quantity": 3,
+        "rate": 2400,
+        "amount": 7200
+      }
+    ],
+    "subtotal": 97300,
+    "tax": 17514.0,
+    "total": 114814.0
+  }
+}

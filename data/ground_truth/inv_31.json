@@ -1,0 +1,28 @@
+{
+  "file": "inv_31.pdf",
+  "layout": "classic",
+  "format": "scan",
+  "quality": "medium",
+  "seeded_problem": null,
+  "note": null,
+  "expected_flags": [],
+  "fields": {
+    "client_name": "UrbanNest Interiors",
+    "client_phone": "99200 31415",
+    "client_email": "accounts@urbannest.example",
+    "invoice_number": "INV-2026-129",
+    "invoice_date": "2026-12-03",
+    "due_date": "2026-12-28",
+    "line_items": [
+      {
+        "description": "Reel editing",
+        "quantity": 5,
+        "rate": 1700,
+        "amount": 8500
+      }
+    ],
+    "subtotal": 8500,
+    "tax": null,
+    "total": 8500
+  }
+}

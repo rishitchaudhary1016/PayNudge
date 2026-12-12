@@ -1,0 +1,34 @@
+{
+  "file": "inv_02.pdf",
+  "layout": "minimal",
+  "format": "pdf",
+  "quality": "clean",
+  "seeded_problem": null,
+  "note": null,
+  "expected_flags": [],
+  "fields": {
+    "client_name": "Bright Minds Coaching",
+    "client_phone": "91234 56780",
+    "client_email": "accounts@brightminds.example",
+    "invoice_number": "#0084",
+    "invoice_date": "2026-12-02",
+    "due_date": "2027-01-06",
+    "line_items": [
+      {
+        "description": "Brand style guide",
+        "quantity": 1,
+        "rate": 12000,
+        "amount": 12000
+      },
+      {
+        "description": "Social media post designs",
+        "quantity": 9,
+        "rate": 750,
+        "amount": 6750
+      }
+    ],
+    "subtotal": 18750,
+    "tax": null,
+    "total": 18750
+  }
+}
