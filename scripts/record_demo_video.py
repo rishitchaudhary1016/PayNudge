@@ -1,5 +1,5 @@
 """Record a real end-to-end demo video: invoice -> AI reading -> rule checks -> confirm -> real Razorpay TEST-mode
-payment link -> test payment on Razorpay's checkout -> status refreshed from Razorpay -> Paid.
+payment link -> how-to-pay pop-up -> test card payment on Razorpay's checkout -> status refreshed from Razorpay -> Paid.
 
 Needs Razorpay TEST keys and an AI key in .env (no real money moves). Starts its own Streamlit server on port 8503
 with a fresh database, drives Microsoft Edge with Playwright and records the browser viewport (no address bar, so no
@@ -53,7 +53,8 @@ END = CARD.format(body="""
 <ul style="font-size:24px;line-height:1.7;margin-top:18px">
 <li>Gemini read the invoice; plain-code rules checked totals, dates and amount</li>
 <li>No link until the user confirmed the exact amount</li>
-<li>A real Razorpay test-mode Payment Link, paid on Razorpay's test checkout</li>
+<li>A real Razorpay test-mode Payment Link, paid on Razorpay's test checkout with its test card</li>
+<li>An in-app guide so testers know which test details Razorpay accepts</li>
 <li>"Paid" came from the Razorpay API, never from the AI</li></ul>
 <div style="font-size:20px;margin-top:26px;opacity:.9">Built as a product prototype for Indian freelancers &middot;
 the evaluation and the tests on real invoices are in the repository docs</div>""")
@@ -159,10 +160,26 @@ def record(page):
     page.wait_for_timeout(1200)
     page.get_by_text("Save invoice and create payment link").click()
     caption(page, "Creating a real Razorpay Payment Link (test mode)...")
+    dialog = page.get_by_role("dialog")
+    dialog.wait_for(timeout=90000)
+    wait_idle(page, 0.8)
+
+    # 5b. The pop-up: how to pay a TEST link (Razorpay accepts only its own test details)
+    caption(page, "Link created. A pop-up explains how to pay a TEST link: Razorpay accepts only its test details", 4.5)
+    caption(page, "Card: random card numbers won't work, so Razorpay's test card is right here, with a copy button", 4.5)
+    dialog.get_by_role("tab", name="UPI").click()
+    page.wait_for_timeout(600)
+    caption(page, "UPI: don't scan the QR with a real UPI app; a test-mode QR can't take real money", 4.0)
+    dialog.get_by_role("tab", name="Pay Later").click()
+    page.wait_for_timeout(600)
+    caption(page, "Pay Later needs a real OTP, so the guide says so instead of letting testers get stuck", 3.5)
+    dialog.get_by_role("tab", name="Card (credit / debit)").click()
+    page.wait_for_timeout(600)
+    caption(page, "")
+    dialog.get_by_role("button", name="Got it - proceed").click()
     wait_idle(page, 1.0)
     link = page.locator("a[href^='https://rzp.io/']").first.get_attribute("href")
-    page.get_by_text("Step 3 of 3", exact=False).scroll_into_view_if_needed()
-    caption(page, "Step 3: real Razorpay link created, and a WhatsApp message drafted. You press Send yourself", 5.0)
+    caption(page, "Step 3: the page starts at the top: the real Razorpay link and a WhatsApp message. You press Send", 5.0)
     page.get_by_text("Hinglish", exact=True).first.click()
     wait_idle(page, 0.5)
     caption(page, "Same message in Hinglish, checked by code to contain the exact link and amount", 4.0)
@@ -175,15 +192,25 @@ def record(page):
     phone = in_any_frame(page, lambda f: f.get_by_placeholder("Mobile number"))
     phone.click()
     phone.type("9000090000", delay=90)
-    caption(page, "Paying with Razorpay's test details (no real money)")
+    caption(page, "Paying with Razorpay's test details from the pop-up (no real money)")
     in_any_frame(page, lambda f: f.get_by_role("button", name="Continue")).click()
     page.wait_for_timeout(3000)
-    in_any_frame(page, lambda f: f.get_by_text("Netbanking", exact=True)).click()
+    in_any_frame(page, lambda f: f.get_by_text("Cards", exact=True)).click()
     page.wait_for_timeout(1500)
-    in_any_frame(page, lambda f: f.get_by_text("PNB", exact=True)).click()
-    page.wait_for_timeout(2500)
-    try:   # some checkout versions go straight to the bank page after choosing a bank, others need Continue
-        in_any_frame(page, lambda f: f.get_by_role("button", name="Continue"), timeout=3000).click()
+    caption(page, "Card: Razorpay's test Visa card, any future expiry, any CVV")
+    num = in_any_frame(page, lambda f: f.get_by_placeholder("Card Number"))
+    num.click()
+    num.type("4100280000001007", delay=70)
+    exp = in_any_frame(page, lambda f: f.get_by_placeholder("MM / YY"))
+    exp.click()
+    exp.type("1230", delay=90)
+    cvv = in_any_frame(page, lambda f: f.get_by_placeholder("CVV"))
+    cvv.click()
+    cvv.type("123", delay=90)
+    page.wait_for_timeout(800)
+    in_any_frame(page, lambda f: f.get_by_role("button", name="Continue")).click()
+    try:   # Razorpay may offer to save the card (RBI tokenisation): decline it
+        in_any_frame(page, lambda f: f.get_by_text("Maybe later", exact=True), timeout=8000).click()
     except (TimeoutError, Exception):
         pass
     success = in_any_frame(page, lambda f: f.get_by_text("Success", exact=True), timeout=45000)

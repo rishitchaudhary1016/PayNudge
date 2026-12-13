@@ -15,7 +15,8 @@ it yourself. Then it tracks payment status from Razorpay and drafts reminders th
 gentle at +3 days, firm at +7 days.
 
 **Demo video (2 min):** [`demo/PayNudge_demo.webm`](demo/PayNudge_demo.webm) - a real run with Razorpay test-mode keys:
-invoice → AI reading → rule checks → confirm → Razorpay payment link → test payment → status "Paid" read from Razorpay.
+invoice → AI reading → rule checks → confirm → Razorpay payment link → "How to pay this test link" pop-up →
+payment with Razorpay's test card → status "Paid" read from Razorpay.
 
 ![Review screen: AI-read fields, rule checks, confirm before creating a link](docs/images/shot_02_review_clean.png)
 
