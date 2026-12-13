@@ -135,14 +135,14 @@ def _guide_body() -> None:
         st.markdown("Choose **Wallet** → **Mobikwik**. When it asks for an email, any address works (for example "
                     "`test@example.com`). When it asks for an OTP, type any 6 digits, e.g. `123456`.")
     with upi:
-        st.markdown("Razorpay's checkout here shows UPI **only as a QR code**, with no box to type a UPI ID. "
-                    "**Don't scan the QR** with Paytm, GPay, PhonePe or any real UPI app: a test-mode QR can't "
-                    "take a real payment. Use **Card**, **Netbanking** or **Wallet** instead.")
+        st.warning("**Don't scan the UPI QR code** with Paytm, GPay, PhonePe or any real UPI app. In test mode "
+                   "Razorpay shows UPI only as a QR code (no box to type a UPI ID), and a test-mode QR can't take a "
+                   "real payment. Use **Card**, **Netbanking** or **Wallet** instead.", icon="⚠️")
         st.caption("If your checkout does show a box for a UPI ID, Razorpay's test UPI ID is `success@razorpay` "
                    "(or `failure@razorpay` for a failed payment).")
     with later:
-        st.markdown("Pay Later (LazyPay, Amazon Pay Later) asks for a real OTP even in test mode, so it can't be "
-                    "tried here. Use **Card**, **Netbanking** or **Wallet** instead.")
+        st.warning("**Pay Later won't work in test mode.** LazyPay and Amazon Pay Later ask for a real OTP, and "
+                   "random OTPs are rejected. Use **Card**, **Netbanking** or **Wallet** instead.", icon="⚠️")
     st.caption("After paying, open **Invoices & reminders** and click **Refresh payment status**: PayNudge asks "
                "Razorpay and shows **Paid**. In live mode, a real customer would simply pay with any of these "
                "methods, UPI QR included.")
