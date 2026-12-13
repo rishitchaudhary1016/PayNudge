@@ -101,3 +101,46 @@ def sidebar() -> None:
         new = st.text_input("Your name (used to sign messages)", value=sender, placeholder="e.g. Priya Sharma")
         if new != sender:
             db.set_setting(conn(), "sender_name", new)
+
+
+RAZORPAY_TEST_CARDS_URL = "https://razorpay.com/docs/payments/payments/test-card-details/"
+
+
+def test_payment_guide(expanded: bool = True, key: str = "guide") -> None:
+    """How to pay a Razorpay test-mode link with each payment method, using Razorpay's own test details.
+
+    Shown only with real Razorpay test keys. (Demo mode has its own simulated checkout page.) Nothing here moves money.
+    """
+    if settings().payments_mode != "test":
+        return
+    with st.expander("🧪 How to pay this test link (no real money moves)", expanded=expanded):
+        st.markdown("This link is in Razorpay **test mode**. Use Razorpay's **test details** below, never your real "
+                    "UPI app, card or bank account. Razorpay may first ask for a mobile number; nothing is charged.")
+        upi, card, nb, wallet, later = st.tabs(["UPI", "Credit / debit card", "Netbanking", "Wallet", "Pay Later"])
+        with upi:
+            st.markdown("**UPI ID (works in test mode).** Choose **UPI**, pick the option to enter a UPI ID, and type "
+                        "this test UPI ID to make the payment **succeed**:")
+            st.code("success@razorpay", language=None)
+            st.markdown("To see a **failed** payment instead:")
+            st.code("failure@razorpay", language=None)
+            st.markdown("**QR code: don't scan it** with Paytm, GPay, PhonePe or any real UPI app. A test-mode QR "
+                        "can't take a real payment. Use the UPI ID above instead.")
+        with card:
+            st.markdown("Choose **Card**. Copy a **test card number** from Razorpay's list (Visa debit, Mastercard "
+                        "credit, RuPay, Amex and Diners are listed), then:\n"
+                        "- **Expiry:** any future month and year, for example `12/30`\n"
+                        "- **CVV:** any 3 digits\n"
+                        "- On Razorpay's test bank page, enter **any OTP of 4 to 10 digits** to make it succeed "
+                        "(fewer than 4 digits makes it fail).")
+            st.link_button("Open Razorpay's test card numbers ↗", RAZORPAY_TEST_CARDS_URL)
+        with nb:
+            st.markdown("Choose **Netbanking**, pick **any bank**, and on Razorpay's demo bank page click "
+                        "**Success** (or **Failure** to see a failed payment).")
+        with wallet:
+            st.markdown("Choose **Wallet** and pick any wallet. In test mode Razorpay shows its demo page: click "
+                        "**Success**. If a wallet asks for a real login, go back and use the UPI ID or Netbanking.")
+        with later:
+            st.markdown("Pay Later may not be switched on for Razorpay test accounts. If it shows an error or asks "
+                        "for real details, go back and use the **UPI ID** or **Netbanking**.")
+        st.caption("After paying, open **Invoices & reminders** and click **Refresh payment status**: PayNudge asks "
+                   "Razorpay and shows **Paid**.")

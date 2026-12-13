@@ -78,6 +78,9 @@ checked = [i["status_checked_at"] for i in invoices if i.get("status_checked_at"
 c2.caption(f"Status source: {'Razorpay API (test mode)' if common.settings().payments_mode == 'test' else 'mock Razorpay (demo)'}"
            + (f" · last checked {max(checked).replace('T', ' ')}" if checked else ""))
 
+if any(i.get("plink_id") and i.get("plink_status") not in ("paid", "cancelled", "expired") for i in invoices):
+    common.test_payment_guide(expanded=False)
+
 facts = summary_facts(conn, today)
 m1, m2, m3 = st.columns(3)
 m1.metric("Unpaid", facts["unpaid_amount"], f"{facts['unpaid_count']} invoice(s)", delta_color="off")

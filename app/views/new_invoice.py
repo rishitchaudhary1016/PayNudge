@@ -78,6 +78,7 @@ if ss.get("created_id"):
     c1.link_button("Open WhatsApp with this message ↗", whatsapp_link(inv["client_phone"], text),
                    type="primary", use_container_width=True)
     c2.link_button("Open the payment link ↗", inv["plink_url"], use_container_width=True)
+    common.test_payment_guide(expanded=True)
     st.info("PayNudge never sends messages for you. WhatsApp opens with the text typed in; you check it and press Send.")
     if st.button("Start a new invoice"):
         reset()
