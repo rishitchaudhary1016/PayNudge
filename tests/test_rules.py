@@ -219,6 +219,46 @@ def test_wrong_amount_from_gateway_cancels_link():
     assert db.get_invoice(conn, inv_id)["plink_id"] is None
 
 
+def test_public_demo_link_cap(monkeypatch):
+    from paynudge.limits import DailyLimitReached
+    conn = db.connect(":memory:")
+    client = MockRazorpayClient(conn)
+    ids = [db.insert_invoice(conn, {"invoice_number": f"CAP-{i}", "invoice_number_norm": f"cap{i}",
+                                    "client_name": "Asha", "total_paise": 100000}) for i in range(3)]
+    monkeypatch.setenv("PAYNUDGE_DAILY_LINK_LIMIT", "2")
+    for i in ids[:2]:
+        create_payment_link(client, conn, db.get_invoice(conn, i), 100000)
+    with pytest.raises(DailyLimitReached):
+        create_payment_link(client, conn, db.get_invoice(conn, ids[2]), 100000)
+    assert db.get_invoice(conn, ids[2])["plink_id"] is None
+    monkeypatch.delenv("PAYNUDGE_DAILY_LINK_LIMIT")        # no setting = no cap (local runs)
+    create_payment_link(client, conn, db.get_invoice(conn, ids[2]), 100000)
+
+
+def test_public_demo_ai_cap_falls_back_to_rule_reader(monkeypatch):
+    from paynudge import limits
+    from paynudge.llm import GeminiAI
+    from paynudge.readers import ReadInput
+
+    class FakeGemini(GeminiAI):
+        def __init__(self):
+            self.name, self.calls = "gemini:fake", 0
+
+        def raw_extract(self, inp):
+            self.calls += 1
+            return {"invoice_number": "G-1", "total": 100}
+
+    monkeypatch.setattr(limits, "_ai_calls", {"day": "", "count": 0})
+    monkeypatch.setenv("PAYNUDGE_DAILY_AI_LIMIT", "1")
+    ai = FakeGemini()
+    inp = ReadInput(kind="text", text="Invoice No: T-9\nTotal: Rs 500")
+    assert ai.extract(inp).data.invoice_number == "G-1"
+    capped = ai.extract(inp)
+    assert ai.calls == 1 and "AI requests for today" in capped.notes[0]
+    with pytest.raises(limits.DailyLimitReached):
+        ai.complete_text("hi")
+
+
 def test_greeting_name():
     from paynudge.messages import greeting_name
     assert greeting_name("Meera Nair") == "Meera"

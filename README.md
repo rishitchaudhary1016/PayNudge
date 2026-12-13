@@ -78,7 +78,7 @@ Mac/Linux: `./run.sh`. Full step-by-step guide with screenshots, test payment de
 Other commands (from the project folder):
 
 ```
-.venv\Scripts\python -m pytest                       # 65 rule tests
+.venv\Scripts\python -m pytest                       # 67 rule tests
 .venv\Scripts\python eval\run_eval.py --extractor baseline
 .venv\Scripts\python eval\run_eval.py --extractor ai  # needs an AI key
 ```

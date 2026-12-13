@@ -116,7 +116,7 @@ Each change follows the project's rule (decision D3): the AI only **reads** fact
 | 9 | After the multi-page change, two correct invoices were wrongly flagged "totals don't add up": real GST invoices list CGST/SGST as rows of the items table, and some print the rate *including* GST | The totals rule ignores tax rows (CGST, SGST, IGST, round-off) and accepts a rate that equals amount × (1 + the invoice's own tax rate). A unit test checks that a genuine line error is still caught |
 | 10 | Microsoft invoices: the AI took the **Order ID** (the same on every invoice) as the invoice number, which caused a false "duplicate" warning | Not fixed in code. With the full document (page 2 now included) the AI picked the right reference on 3 of 4. Logged as a known weakness: "Payment Ref" vs "Order ID" is ambiguous |
 
-New tests: 23 (39 → 62 unit tests; 65 now), covering words-to-amount, every new rule, multi-page reading and GST rows.
+New tests: 23 (39 → 62 unit tests; 67 now), covering words-to-amount, every new rule, multi-page reading and GST rows.
 
 ---
 

@@ -20,7 +20,7 @@ import string
 
 import os
 
-from . import db
+from . import db, limits
 from .config import LiveKeyError
 from .messages import normalize_phone
 
@@ -145,6 +145,7 @@ def create_payment_link(client, conn, inv: dict, confirmed_total_paise: int) -> 
         raise AmountMismatchError("The amount you confirmed differs from the saved invoice. Nothing was created.")
     if inv.get("plink_id"):
         raise ValueError("A payment link already exists for this invoice.")
+    limits.check_link_quota(conn)
     payload = build_link_payload(inv)
     link = client.create_link(payload)
     if int(link.get("amount", -1)) != payload["amount"]:

@@ -12,6 +12,7 @@ from paynudge.dates import iso, parse_date
 from paynudge.messages import build_facts, draft_message, whatsapp_link
 from paynudge.models import InvoiceData, LineItem
 from paynudge.money import format_inr, rupees_to_paise
+from paynudge.limits import DailyLimitReached
 from paynudge.payments import AmountMismatchError, create_payment_link
 from paynudge.pipeline import extract_and_check, recheck, save_confirmed
 from paynudge.readers import IMAGE_TYPES, read_bytes, read_text
@@ -204,7 +205,7 @@ if st.button("Save invoice and create payment link", type="primary", disabled=no
     inv = db.get_invoice(conn, inv_id)
     try:
         create_payment_link(common.payments(), conn, inv, confirmed_total_paise=rupees_to_paise(request))
-    except AmountMismatchError as exc:
+    except (AmountMismatchError, DailyLimitReached) as exc:
         st.error(str(exc))
         st.stop()
     except Exception as exc:  # e.g. wrong keys or no internet

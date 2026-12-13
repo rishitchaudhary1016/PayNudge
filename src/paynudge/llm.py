@@ -17,6 +17,7 @@ import json
 import time
 from pathlib import Path
 
+from . import limits
 from .config import DATA_DIR, Settings
 from .models import ExtractionResult, InvoiceData
 from .readers import ReadInput
@@ -242,10 +243,21 @@ class GeminiAI(BaseAI):
             contents = [EXTRACTION_PROMPT + "\n\nInvoice text:\n<<<\n" + inp.text + "\n>>>"]
         return json.loads(self._generate(contents, EXTRACTION_SCHEMA))
 
+    def extract(self, inp: ReadInput, key: str | None = None) -> ExtractionResult:
+        try:
+            limits.take_ai_call()
+        except limits.DailyLimitReached as exc:  # public demo cap: fall back, don't fail
+            res = DemoAI().extract(inp, key)
+            res.notes.insert(0, str(exc))
+            return res
+        return super().extract(inp, key)
+
     def complete_json(self, prompt: str, schema: dict) -> dict:
+        limits.take_ai_call()
         return json.loads(self._generate([prompt], schema))
 
     def complete_text(self, prompt: str) -> str:
+        limits.take_ai_call()
         return self._generate([prompt], None).strip()
 
 
