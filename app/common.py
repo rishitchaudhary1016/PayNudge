@@ -120,9 +120,11 @@ def _guide_body() -> None:
     st.code("9000090000", language=None)
     card, nb, wallet, upi, later = st.tabs(["Card (credit / debit)", "Netbanking", "Wallet", "UPI", "Pay Later"])
     with card:
-        st.markdown("Choose **Cards** and enter Razorpay's test Visa card:")
+        st.warning("**Random card numbers won't work.** Razorpay's test checkout accepts only its own test cards. "
+                   "Copy this one:", icon="⚠️")
         st.code("4100 2800 0000 1007", language=None)
-        st.markdown("- **Expiry:** any future month, e.g. `12/30` · **CVV:** any 3 digits, e.g. `123`\n"
+        st.markdown("- Choose **Cards** on Razorpay's page and paste the number above\n"
+                    "- **Expiry:** any future month, e.g. `12/30` · **CVV:** any 3 digits, e.g. `123`\n"
                     "- If it offers to save the card, click **Maybe later**\n"
                     "- On Razorpay's demo bank page, click **Success** (or **Failure** to see a failed payment)")
         st.link_button("More Razorpay test cards (Mastercard, RuPay, Amex, Diners) ↗", RAZORPAY_TEST_CARDS_URL)

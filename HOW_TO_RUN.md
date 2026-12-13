@@ -137,7 +137,7 @@ Click **Open the payment link**.
 
 | Method | What to enter | Result | Checked 13 Dec 2026 |
 |---|---|---|---|
-| Card (Visa test card) | `4100 2800 0000 1007`, any future expiry (e.g. 12/30), any CVV (e.g. 123); click **Maybe later** if asked to save the card | A demo bank page appears; click **Success** (or **Failure**) | Yes, paid |
+| Card (Visa test card) | `4100 2800 0000 1007` (⚠️ random card numbers are rejected: Razorpay's test checkout accepts only its test cards), any future expiry (e.g. 12/30), any CVV (e.g. 123); click **Maybe later** if asked to save the card | A demo bank page appears; click **Success** (or **Failure**) | Yes, paid |
 | Other test cards | Mastercard, RuPay, Amex, Diners: see Razorpay's *Test card details* page | Same as above | Not tried |
 | Netbanking | Pick any bank | A demo bank page appears; click **Success** | Yes, paid |
 | Wallet | **Mobikwik**; any email (e.g. `test@example.com`); any 6-digit OTP (e.g. `123456`) | Payment succeeds | Yes, paid |
