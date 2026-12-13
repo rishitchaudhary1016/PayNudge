@@ -135,17 +135,17 @@ Click **Open the payment link**.
 **With Razorpay test keys** you see Razorpay's real checkout in test mode. Pay with any of these test details
 (from Razorpay docs: *Test UPI details* and *Test card details*):
 
-| Method | What to enter | Result |
-|---|---|---|
-| UPI | UPI ID `success@razorpay` | Payment succeeds |
-| UPI | UPI ID `failure@razorpay` | Payment fails |
-| Card (Visa) | `4100 2800 0000 1007`, any future expiry (e.g. 12/30), any CVV (e.g. 123), any name | On the mock bank page enter any OTP of 4-10 digits → succeeds |
-| Card (Mastercard) | `5555 5100 0008 1006`, any future expiry, any CVV | Same as above |
-| Netbanking | Pick any bank | A mock bank page appears; click **Success** |
+| Method | What to enter | Result | Checked 13 Dec 2026 |
+|---|---|---|---|
+| Card (Visa test card) | `4100 2800 0000 1007`, any future expiry (e.g. 12/30), any CVV (e.g. 123); click **Maybe later** if asked to save the card | A demo bank page appears; click **Success** (or **Failure**) | Yes, paid |
+| Other test cards | Mastercard, RuPay, Amex, Diners: see Razorpay's *Test card details* page | Same as above | Not tried |
+| Netbanking | Pick any bank | A demo bank page appears; click **Success** | Yes, paid |
+| Wallet | **Mobikwik**; any email (e.g. `test@example.com`); any 6-digit OTP (e.g. `123456`) | Payment succeeds | Yes, paid |
+| UPI | The checkout shows UPI only as a **QR code** (no box for a UPI ID). Don't scan it with a real UPI app. If a UPI ID box ever appears, Razorpay's test IDs are `success@razorpay` / `failure@razorpay` | - | QR only |
+| Pay Later | LazyPay / Amazon Pay Later ask for a real OTP, so they can't be tested | - | Not possible |
 
-If the checkout shows only a UPI QR code (no box to type a UPI ID), use **Netbanking**: it is the quickest, and it is
-what was used when this flow was checked. The checkout first asks for a mobile number; any valid-looking test number
-works (Razorpay's docs use `9000090000`).
+The checkout first asks for a mobile number: Razorpay's test number `9000090000` works (made-up numbers such as
+`9999999999` are rejected). The app shows all of this under **How to pay this test link** after a link is created.
 
 No real money moves. (Test mode allows a limited number of payment links per account - about 30 according to Razorpay's docs - so use demo mode for repeated rehearsals.)
 

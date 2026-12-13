@@ -3,9 +3,10 @@
 **Turn the invoice you already sent into a Razorpay payment link, a polite WhatsApp message, and well-timed reminders.**
 
 **Try it live: https://paynudge.streamlit.app** - runs with real Gemini AI and Razorpay **test mode** (no real money moves).
-Pick *Try a sample invoice* or upload your own. To pay a test link, choose **Netbanking** → any bank → **Success** on Razorpay's
-demo bank page (don't scan the UPI QR code with a real UPI app). The public site has daily limits; after that it uses the
-rule-based reader. If the site has been idle, click the wake-up button and wait about 30 seconds.
+No invoice needed: open the *Try a sample invoice* tab (or paste a few lines of text). After a payment link is created,
+the app shows **How to pay this test link** with Razorpay's test details for each method: a test card, Netbanking or a
+wallet (mobile number `9000090000`). Don't scan the UPI QR code with a real UPI app. The public site has daily limits;
+after that it uses the rule-based reader. If the site has been idle, click the wake-up button and wait about 30 seconds.
 
 PayNudge is a portfolio prototype for Indian freelancers and solo service providers who spend too much time chasing payments.
 You upload an invoice (PDF, phone photo or pasted WhatsApp/email text). AI reads it, plain rules check it, and only after you
