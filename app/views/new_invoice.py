@@ -60,9 +60,13 @@ def run_extraction(data: bytes | None, text: str | None, name: str):
 # ------------------------------------------------------------------ step 3: send
 if ss.get("created_id"):
     inv = db.get_invoice(conn, ss.created_id)
+    if ss.get("scrolled_for") != ss.created_id or ss.pop("scroll_top", False):
+        ss.scrolled_for = ss.created_id  # start step 3 at the top: link and message first, not the old scroll spot
+        common.scroll_to_top()
     st.success(f"Payment link created for **{format_inr(inv['total_paise'])}** "
                f"({'Razorpay test mode' if common.settings().payments_mode == 'test' else 'demo link'}).")
     st.markdown(f"**Step 3 of 3 - Send it yourself.** Link: [{inv['plink_url']}]({inv['plink_url']})")
+    common.test_payment_guide(popup_key=f"created_{ss.created_id}")
     lang = st.radio("Message language", ["English", "Hinglish"], horizontal=True, key="lang_new")
     lang_code = "en" if lang == "English" else "hinglish"
     msg_key = (ss.created_id, lang_code)
@@ -78,7 +82,6 @@ if ss.get("created_id"):
     c1.link_button("Open WhatsApp with this message ↗", whatsapp_link(inv["client_phone"], text),
                    type="primary", use_container_width=True)
     c2.link_button("Open the payment link ↗", inv["plink_url"], use_container_width=True)
-    common.test_payment_guide(expanded=True)
     st.info("PayNudge never sends messages for you. WhatsApp opens with the text typed in; you check it and press Send.")
     if st.button("Start a new invoice"):
         reset()

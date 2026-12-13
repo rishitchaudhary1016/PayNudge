@@ -79,7 +79,7 @@ c2.caption(f"Status source: {'Razorpay API (test mode)' if common.settings().pay
            + (f" · last checked {max(checked).replace('T', ' ')}" if checked else ""))
 
 if any(i.get("plink_id") and i.get("plink_status") not in ("paid", "cancelled", "expired") for i in invoices):
-    common.test_payment_guide(expanded=False)
+    common.test_payment_guide()
 
 facts = summary_facts(conn, today)
 m1, m2, m3 = st.columns(3)
