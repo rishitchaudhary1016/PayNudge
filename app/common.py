@@ -1,6 +1,7 @@
 """Shared helpers for all Streamlit pages: settings, database, AI and payment clients, sidebar."""
 from __future__ import annotations
 
+import hashlib
 import sys
 from pathlib import Path
 
@@ -18,13 +19,18 @@ from paynudge.payments import get_payment_client  # noqa: E402
 SAMPLES_DIR = ROOT / "data" / "samples"
 
 
-@st.cache_resource
-def _settings():
-    return config.load_settings()
-
-
 def settings():
-    return _settings()
+    """Read the settings on every run (it is cheap), so keys added later take effect without restarting the app.
+
+    On Streamlit Community Cloud the keys live in the app's Secrets; loading them puts each top-level secret into the
+    environment, where config.load_settings() reads it like a line of .env. On a laptop there is no secrets file and
+    this does nothing.
+    """
+    try:
+        st.secrets.load_if_toml_exists()
+    except Exception:
+        pass
+    return config.load_settings()
 
 
 @st.cache_resource
@@ -37,12 +43,14 @@ def conn():
 
 
 @st.cache_resource
-def _ai(mode: str):
+def _ai(mode: str, model: str, key_id: str):
     return get_ai(settings())
 
 
 def ai():
-    return _ai(settings().ai_mode)
+    s = settings()
+    # A new key or model gets a new client; key_id is a short fingerprint, never the key itself.
+    return _ai(s.ai_mode, s.gemini_model, hashlib.sha256(s.gemini_api_key.encode()).hexdigest()[:12])
 
 
 def payments():
